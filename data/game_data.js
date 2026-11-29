@@ -1,227 +1,172 @@
 // Arquivo gerado automaticamente por scripts/daily_shuffle.py
 window.GUESS_THE_CAR_DATA = {
   "daily": {
-    "date": "2026-11-28",
-    "roundNumber": 22,
-    "updatedAt": "2026-11-28T11:29:24",
+    "date": "2026-11-29",
+    "roundNumber": 23,
+    "updatedAt": "2026-11-29T11:41:18",
     "carsPerDay": 3,
     "totalCatalogCars": 102,
-    "remainingInDeck": 6,
+    "remainingInDeck": 0,
     "todayIds": [
-      17317,
-      17344,
-      17322
+      18724,
+      19693,
+      233798
     ],
     "todayCars": [
       {
-        "id": 17317,
-        "slug": "c200-amg-line-1-5",
-        "name": "Mercedes-Benz C200 AMG Line 1.5",
-        "title": "Mercedes-Benz C200 AMG Line 1.5",
-        "brand": "Mercedes-Benz",
-        "year": "2024",
-        "powertrain": "Híbrido",
-        "bodyType": "Sedã",
-        "seats": "4",
-        "traction": "Traseira",
-        "transmission": "Automático (9 marchas)",
-        "power": "20 cv",
-        "torque": "20,4 kgfm",
-        "range": "733 Km",
-        "battery": "N/I",
-        "topSpeed": "246 Km/h",
-        "weight": "1650 Kg",
-        "trunk": "455 L",
-        "image": "data/images/17317-c200-amg-line-1-5.jpg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/mercedes.jpg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/mercedes-benz/tudo-sobre-c200-amg-line-1-5/",
+        "id": 18724,
+        "slug": "7-pro-phev",
+        "name": "Caoa Chery Tiggo 7 Pro PHEV",
+        "title": "Tiggo 7 Pro PHEV",
+        "brand": "Caoa Chery",
+        "year": "2025",
+        "powertrain": "Híbrido Plug-in",
+        "bodyType": "SUV",
+        "seats": "5",
+        "traction": "Dianteira",
+        "transmission": "CVT de 1 marcha",
+        "power": "317 cv cv",
+        "torque": "56,6 kgfm kgfm",
+        "range": "60 Km",
+        "battery": "19.3 kWh",
+        "topSpeed": "190 Km/h",
+        "weight": "1704 Kg",
+        "trunk": "475 L",
+        "image": "data/images/18724-7-pro-phev.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/08/tiggo.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/sem-fabricante/tudo-sobre-7-pro-phev/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "Mercedes-Benz C200 AMG Line 1.5",
-            "Ano": "2024",
-            "Carroceria": "Sedã",
-            "Motorização": "Híbrido",
-            "Lugares": "4",
-            "Plataforma": "MRA",
-            "Série": "W206"
+            "Fabricante/Modelo": "Tiggo 7 Pro PHEV",
+            "Ano": "2025",
+            "Carroceria": "SUV",
+            "Lugares": "5",
+            "Plataforma": "T1X"
           },
           "Dimensões": {
-            "Peso": "1650 Kg",
-            "Comprimento": "4752 mm",
-            "Largura": "1820 mm",
-            "Altura": "1438 mm",
-            "Entre-eixos": "2865 mm",
-            "Bitola dianteira": "1582 mm",
-            "Bitola traseira": "1594 mm",
-            "Porta-malas": "455 L"
+            "Peso": "1704 Kg",
+            "Comprimento": "4513 mm",
+            "Largura": "1862 mm",
+            "Altura": "1696 mm",
+            "Entre-eixos": "2670 mm",
+            "Bitola dianteira": "1550 mm",
+            "Bitola traseira": "1550 mm",
+            "Porta-malas": "475 L"
           },
           "Especificações": {
-            "Tração": "Traseira",
-            "Câmbio": "Automático (9 marchas)",
-            "Suspensão Dianteira": "Independente",
-            "Suspensão Traseira": "Independente",
+            "Tração": "Dianteira",
+            "Câmbio": "CVT de 1 marcha",
+            "Suspensão Dianteira": "Independente, McPherson",
+            "Suspensão Traseira": "Independente,  multibraço",
             "Freio Dianteiro": "Disco ventilado",
             "Freio Traseiro": "Disco sólido",
             "Direção": "Elétrica"
           },
           "Motor Elétrico": {
-            "Potência": "20 cv",
-            "Torque": "20,4 kgfm",
-            "Autonomia": "733 Km",
-            "Velocidade Máxima": "246 Km/h"
+            "Potência": "317 cv cv",
+            "Capacidade": "19.3 kWh",
+            "Torque": "56,6 kgfm kgfm",
+            "Autonomia": "60 Km",
+            "Velocidade Máxima": "190 Km/h",
+            "Potência de recarga": "7 kW/h AC AC/DC"
           },
           "Motor Combustão": {
-            "Potência": "204 cv 5800 rpm cv",
-            "Torque": "30,6 Kgfm 1800 rpm kgfm",
+            "Potência": "147 cv cv",
+            "Torque": "22,5 kgfm kgfm",
             "Cilindros": "4 em linha",
-            "Cilindrada": "374",
+            "Cilindrada": "375",
             "Aspiração": "Turbocompressor",
-            "Alimentação": "Injeção direta",
-            "Consumo Cidade": "11.1 Km/L",
-            "Consumo Estrada": "13.9 Km/L"
+            "Alimentação": "Injeção multiponto",
+            "Consumo Cidade": "12.3 Km/L",
+            "Consumo Estrada": "11.9 Km/L"
           }
         },
         "sourceSite": "Canal VE"
       },
       {
-        "id": 17344,
-        "slug": "xc60-ultimate-dark-t8-2-0",
-        "name": "Volvo XC60 Ultimate Dark T8 2.0",
-        "title": "Volvo XC60 Ultimate Dark T8 2.0",
-        "brand": "Volvo",
-        "year": "2024",
+        "id": 19693,
+        "slug": "wey-07",
+        "name": "GWM Wey 07",
+        "title": "GWM Wey 07",
+        "brand": "GWM",
+        "year": "2025",
         "powertrain": "Híbrido Plug-in",
         "bodyType": "SUV",
-        "seats": "5",
-        "traction": "Integral sob demanda",
-        "transmission": "Automático (8 marchas)",
-        "power": "145  cv",
-        "torque": "31,5 kgfm",
-        "range": "55 Km",
-        "battery": "18.8 kWh",
-        "topSpeed": "180 Km/h",
-        "weight": "2174 Kg",
-        "trunk": "468 L",
-        "image": "data/images/17344-xc60-ultimate-dark-t8-2-0.png",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/volvaralhasther-1.png",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/volvo/tudo-sobre-xc60-ultimate-dark-t8-2-0/",
+        "seats": "6",
+        "traction": "4x4",
+        "transmission": "Automático",
+        "power": "517 cv cv",
+        "torque": "820 Nm kgfm",
+        "range": "128 Km",
+        "battery": "42.5 kWh",
+        "topSpeed": "190 Km/h",
+        "weight": "3.075 Kg",
+        "trunk": "239 L",
+        "image": "data/images/19693-wey-07.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/10/Ficha-tecnica.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/gwm/tudo-sobre-wey-07/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "Volvo XC60 Ultimate Dark T8 2.0",
-            "Ano": "2024",
+            "Fabricante/Modelo": "GWM Wey 07",
+            "Ano": "2025",
             "Carroceria": "SUV",
             "Motorização": "Híbrido Plug-in",
-            "Lugares": "5",
-            "Plataforma": "SPA"
+            "Lugares": "6"
           },
           "Dimensões": {
-            "Peso": "2174 Kg",
-            "Comprimento": "4708 mm",
-            "Largura": "1902 mm",
-            "Altura": "1651 mm",
-            "Entre-eixos": "2865 mm",
-            "Bitola dianteira": "1655 mm",
-            "Bitola traseira": "1659 mm",
-            "Porta-malas": "468 L"
+            "Peso": "3.075 Kg",
+            "Comprimento": "5156 mm",
+            "Largura": "1.980 mm",
+            "Altura": "1.805 mm",
+            "Entre-eixos": "3.050 mm",
+            "Porta-malas": "239 L"
           },
           "Especificações": {
-            "Tração": "Integral sob demanda",
-            "Câmbio": "Automático (8 marchas)",
-            "Suspensão Dianteira": "Independente",
-            "Suspensão Traseira": "Independente",
-            "Freio Dianteiro": "Disco ventilado",
-            "Freio Traseiro": "Disco ventilado",
-            "Direção": "Elétrica"
+            "Tração": "4x4",
+            "Câmbio": "Automático",
+            "Direção": "Assistida dinâmica"
           },
           "Motor Elétrico": {
-            "Potência": "145  cv",
-            "Capacidade": "18.8 kWh",
-            "Torque": "31,5 kgfm",
-            "Autonomia": "55 Km",
-            "Velocidade Máxima": "180 Km/h"
+            "Potência": "517 cv cv",
+            "Capacidade": "42.5 kWh",
+            "Torque": "820 Nm kgfm",
+            "Autonomia": "128 Km",
+            "Velocidade Máxima": "190 Km/h",
+            "Potência de recarga": "6,6 KW AC e 60 KW DC AC/DC"
           },
           "Motor Combustão": {
-            "Potência": "310 cv 6000 rpm cv",
-            "Torque": "310 cv 6000 rpm kgfm",
-            "Cilindros": "4 em linha",
-            "Cilindrada": "493",
-            "Aspiração": "Turbocompressor",
-            "Alimentação": "Injeção direta",
-            "Consumo Cidade": "10.1 Km/L",
-            "Consumo Estrada": "11.2 Km/L"
+            "Potência": "517 cv",
+            "Torque": "820 Nm kgfm",
+            "Cilindros": "4",
+            "Alimentação": "Injeção direta"
           }
         },
         "sourceSite": "Canal VE"
       },
       {
-        "id": 17322,
-        "slug": "q5-sportback-performance-2-0-tfsi",
-        "name": "Audi Q5 Sportback Performance 2.0 TFSI",
-        "title": "Audi Q5 Sportback Performance 2.0 TFSI",
-        "brand": "Audi",
-        "year": "2023",
-        "powertrain": "Híbrido",
-        "bodyType": "SUV",
+        "id": 233798,
+        "slug": "ic-volkswagen-golf",
+        "name": "Volkswagen Golf 2.0 TSI GTI",
+        "title": "Volkswagen Golf 2.0 TSI GTI DSG 2026",
+        "brand": "Volkswagen",
+        "year": "2026",
+        "powertrain": "Combustão (Gasolina)",
+        "bodyType": "Hatch",
         "seats": "5",
-        "traction": "Integral sob demanda",
-        "transmission": "Automatizado (7 marchas)",
-        "power": "143  cv",
-        "torque": "35,7 kgfm",
-        "range": "30 Km",
-        "battery": "17.9 kWh",
-        "topSpeed": "210 Km/h",
-        "weight": "2075 Kg",
-        "trunk": "455 L",
-        "image": "data/images/17322-q5-sportback-performance-2-0-tfsi.webp",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/Audi-Q5-Sportback-TFSIe.webp",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/audi/tudo-sobre-q5-sportback-performance-2-0-tfsi/",
-        "sections": {
-          "Identificação": {
-            "Fabricante/Modelo": "Audi Q5 Sportback Performance 2.0 TFSI",
-            "Ano": "2023",
-            "Carroceria": "SUV",
-            "Lugares": "5",
-            "Plataforma": "MLB Evo",
-            "Série": "FYT"
-          },
-          "Dimensões": {
-            "Peso": "2075 Kg",
-            "Comprimento": "4689 mm",
-            "Largura": "1893 mm",
-            "Altura": "1609 mm",
-            "Entre-eixos": "2819 mm",
-            "Bitola dianteira": "1616 mm",
-            "Bitola traseira": "1609 mm",
-            "Porta-malas": "455 L"
-          },
-          "Especificações": {
-            "Tração": "Integral sob demanda",
-            "Câmbio": "Automatizado (7 marchas)",
-            "Suspensão Dianteira": "Independente",
-            "Suspensão Traseira": "Independente",
-            "Freio Dianteiro": "Disco ventilado",
-            "Freio Traseiro": "Disco ventilado",
-            "Direção": "Elétrica"
-          },
-          "Motor Elétrico": {
-            "Potência": "143  cv",
-            "Capacidade": "17.9 kWh",
-            "Torque": "35,7 kgfm",
-            "Autonomia": "30 Km",
-            "Velocidade Máxima": "210 Km/h"
-          },
-          "Motor Combustão": {
-            "Potência": "252 cv 5250 rpm cv",
-            "Torque": "37,7 Kgfm 1600 rpm kgfm",
-            "Cilindros": "4 em linha",
-            "Cilindrada": "496",
-            "Aspiração": "Turbocompressor",
-            "Alimentação": "Injeção direta e indireta",
-            "Consumo Cidade": "8.6 Km/L",
-            "Consumo Estrada": "8.9 Km/L"
-          }
-        },
-        "sourceSite": "Canal VE"
+        "traction": "Dianteira",
+        "transmission": "Automático",
+        "power": "245 cv",
+        "torque": "37,7 kgfm",
+        "range": "N/I",
+        "battery": "N/I",
+        "topSpeed": "N/I",
+        "weight": "1460 Kg",
+        "trunk": "374 L",
+        "image": "data/images/ic-235198-volkswagen-golf.webp",
+        "sourceImageUrl": "https://img1.icarros.com/dbimg/galeriaimgmodelo/0/151536_1.jpg",
+        "sourceUrl": "https://www.icarros.com.br/catalogo/marcas/volkswagen/golf",
+        "sourceSite": "iCarros",
+        "sections": {}
       }
     ],
     "schedule": {
@@ -331,9 +276,9 @@ window.GUESS_THE_CAR_DATA = {
         17322
       ],
       "2026-11-29": [
-        17244,
-        22666,
-        270947
+        18724,
+        19693,
+        233798
       ],
       "2026-11-30": [
         23110,
@@ -479,6 +424,11 @@ window.GUESS_THE_CAR_DATA = {
         18670,
         21724,
         17292
+      ],
+      "2026-12-29": [
+        18790,
+        17316,
+        17247
       ]
     }
   },
