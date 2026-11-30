@@ -1,172 +1,197 @@
 // Arquivo gerado automaticamente por scripts/daily_shuffle.py
 window.GUESS_THE_CAR_DATA = {
   "daily": {
-    "date": "2026-11-29",
-    "roundNumber": 23,
-    "updatedAt": "2026-11-29T11:41:18",
+    "date": "2026-11-30",
+    "roundNumber": 24,
+    "updatedAt": "2026-11-30T13:12:41",
     "carsPerDay": 3,
     "totalCatalogCars": 102,
-    "remainingInDeck": 0,
+    "remainingInDeck": 96,
     "todayIds": [
-      18724,
-      19693,
-      233798
+      17279,
+      20310,
+      21221
     ],
     "todayCars": [
       {
-        "id": 18724,
-        "slug": "7-pro-phev",
-        "name": "Caoa Chery Tiggo 7 Pro PHEV",
-        "title": "Tiggo 7 Pro PHEV",
-        "brand": "Caoa Chery",
-        "year": "2025",
-        "powertrain": "Híbrido Plug-in",
+        "id": 17279,
+        "slug": "c40-8-ultimate",
+        "name": "Volvo C40 8 Ultimate",
+        "title": "Volvo C40 8 Ultimate",
+        "brand": "Volvo",
+        "year": "2023",
+        "powertrain": "Elétrico",
         "bodyType": "SUV",
         "seats": "5",
-        "traction": "Dianteira",
-        "transmission": "CVT de 1 marcha",
-        "power": "317 cv cv",
-        "torque": "56,6 kgfm kgfm",
-        "range": "60 Km",
-        "battery": "19.3 kWh",
-        "topSpeed": "190 Km/h",
-        "weight": "1704 Kg",
-        "trunk": "475 L",
-        "image": "data/images/18724-7-pro-phev.jpg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/08/tiggo.jpg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/sem-fabricante/tudo-sobre-7-pro-phev/",
+        "traction": "4x4",
+        "transmission": "Automático (1 marcha)",
+        "power": "204  cv",
+        "torque": "33,6  kgfm",
+        "range": "247 Km",
+        "battery": "78 kWh",
+        "topSpeed": "180 Km/h",
+        "weight": "2185 Kg",
+        "trunk": "414 L",
+        "image": "data/images/17279-c40-8-ultimate.webp",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/volvo-c40-jpg.webp",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/volvo/tudo-sobre-c40-8-ultimate/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "Tiggo 7 Pro PHEV",
-            "Ano": "2025",
+            "Fabricante/Modelo": "Volvo C40 8 Ultimate",
+            "Ano": "2023",
             "Carroceria": "SUV",
+            "Motorização": "Elétrico",
             "Lugares": "5",
-            "Plataforma": "T1X"
+            "Plataforma": "CMA"
           },
           "Dimensões": {
-            "Peso": "1704 Kg",
-            "Comprimento": "4513 mm",
-            "Largura": "1862 mm",
-            "Altura": "1696 mm",
-            "Entre-eixos": "2670 mm",
-            "Bitola dianteira": "1550 mm",
-            "Bitola traseira": "1550 mm",
-            "Porta-malas": "475 L"
+            "Peso": "2185 Kg",
+            "Comprimento": "4431 mm",
+            "Largura": "1850 mm",
+            "Altura": "1581 mm",
+            "Entre-eixos": "2702 mm",
+            "Bitola dianteira": "1598 mm",
+            "Bitola traseira": "1623 mm",
+            "Porta-malas": "414 L"
           },
           "Especificações": {
-            "Tração": "Dianteira",
-            "Câmbio": "CVT de 1 marcha",
-            "Suspensão Dianteira": "Independente, McPherson",
-            "Suspensão Traseira": "Independente,  multibraço",
+            "Tração": "4x4",
+            "Câmbio": "Automático (1 marcha)",
+            "Suspensão Dianteira": "Independente",
+            "Suspensão Traseira": "Independente",
             "Freio Dianteiro": "Disco ventilado",
             "Freio Traseiro": "Disco sólido",
             "Direção": "Elétrica"
           },
           "Motor Elétrico": {
-            "Potência": "317 cv cv",
-            "Capacidade": "19.3 kWh",
-            "Torque": "56,6 kgfm kgfm",
-            "Autonomia": "60 Km",
-            "Velocidade Máxima": "190 Km/h",
-            "Potência de recarga": "7 kW/h AC AC/DC"
-          },
-          "Motor Combustão": {
-            "Potência": "147 cv cv",
-            "Torque": "22,5 kgfm kgfm",
-            "Cilindros": "4 em linha",
-            "Cilindrada": "375",
-            "Aspiração": "Turbocompressor",
-            "Alimentação": "Injeção multiponto",
-            "Consumo Cidade": "12.3 Km/L",
-            "Consumo Estrada": "11.9 Km/L"
+            "Potência": "204  cv",
+            "Capacidade": "78 kWh",
+            "Torque": "33,6  kgfm",
+            "Autonomia": "247 Km",
+            "Velocidade Máxima": "180 Km/h",
+            "Potência de recarga": "11 /150  AC/DC"
           }
         },
         "sourceSite": "Canal VE"
       },
       {
-        "id": 19693,
-        "slug": "wey-07",
-        "name": "GWM Wey 07",
-        "title": "GWM Wey 07",
-        "brand": "GWM",
+        "id": 20310,
+        "slug": "atto-8",
+        "name": "BYD Atto 8",
+        "title": "BYD Atto 8",
+        "brand": "BYD",
         "year": "2025",
         "powertrain": "Híbrido Plug-in",
         "bodyType": "SUV",
-        "seats": "6",
-        "traction": "4x4",
+        "seats": "7",
+        "traction": "Integral",
         "transmission": "Automático",
-        "power": "517 cv cv",
-        "torque": "820 Nm kgfm",
-        "range": "128 Km",
-        "battery": "42.5 kWh",
-        "topSpeed": "190 Km/h",
-        "weight": "3.075 Kg",
-        "trunk": "239 L",
-        "image": "data/images/19693-wey-07.jpg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/10/Ficha-tecnica.jpg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/gwm/tudo-sobre-wey-07/",
+        "power": "488  cv",
+        "torque": "32 e 27 kgfm",
+        "range": "152 Km",
+        "battery": "35.6 kWh",
+        "topSpeed": "200 Km/h",
+        "weight": "2.650 Kg",
+        "trunk": "270 L",
+        "image": "data/images/20310-atto-8.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/12/BYD-Atto-8-1.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-atto-8/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "GWM Wey 07",
+            "Fabricante/Modelo": "BYD Atto 8",
             "Ano": "2025",
             "Carroceria": "SUV",
             "Motorização": "Híbrido Plug-in",
-            "Lugares": "6"
+            "Lugares": "7",
+            "Plataforma": "DM-P"
           },
           "Dimensões": {
-            "Peso": "3.075 Kg",
-            "Comprimento": "5156 mm",
-            "Largura": "1.980 mm",
-            "Altura": "1.805 mm",
-            "Entre-eixos": "3.050 mm",
-            "Porta-malas": "239 L"
+            "Peso": "2.650 Kg",
+            "Comprimento": "5040 mm",
+            "Largura": "1.990 mm",
+            "Altura": "1.760 mm",
+            "Entre-eixos": "2.950 mm",
+            "Porta-malas": "270 L"
           },
           "Especificações": {
-            "Tração": "4x4",
+            "Tração": "Integral",
             "Câmbio": "Automático",
-            "Direção": "Assistida dinâmica"
+            "Suspensão Dianteira": "eletrônica DiSus-C",
+            "Suspensão Traseira": "eletrônica DiSus-C"
           },
           "Motor Elétrico": {
-            "Potência": "517 cv cv",
-            "Capacidade": "42.5 kWh",
-            "Torque": "820 Nm kgfm",
-            "Autonomia": "128 Km",
-            "Velocidade Máxima": "190 Km/h",
-            "Potência de recarga": "6,6 KW AC e 60 KW DC AC/DC"
+            "Potência": "488  cv",
+            "Capacidade": "35.6 kWh",
+            "Torque": "32 e 27 kgfm",
+            "Autonomia": "152 Km",
+            "Velocidade Máxima": "200 Km/h",
+            "Potência de recarga": "72 kW DC AC/DC"
           },
           "Motor Combustão": {
-            "Potência": "517 cv",
-            "Torque": "820 Nm kgfm",
-            "Cilindros": "4",
+            "Potência": "488 cv",
+            "Torque": "23 kgfm",
             "Alimentação": "Injeção direta"
           }
         },
         "sourceSite": "Canal VE"
       },
       {
-        "id": 233798,
-        "slug": "ic-volkswagen-golf",
-        "name": "Volkswagen Golf 2.0 TSI GTI",
-        "title": "Volkswagen Golf 2.0 TSI GTI DSG 2026",
-        "brand": "Volkswagen",
-        "year": "2026",
-        "powertrain": "Combustão (Gasolina)",
-        "bodyType": "Hatch",
+        "id": 21221,
+        "slug": "7-shs-p",
+        "name": "Omoda-Jaecoo Jaecoo 7 SHS-P",
+        "title": "Jaecoo 7 SHS-P",
+        "brand": "Omoda-Jaecoo",
+        "year": "2025",
+        "powertrain": "Híbrido Plug-in",
+        "bodyType": "SUV",
         "seats": "5",
         "traction": "Dianteira",
         "transmission": "Automático",
-        "power": "245 cv",
-        "torque": "37,7 kgfm",
-        "range": "N/I",
-        "battery": "N/I",
+        "power": "204 cv",
+        "torque": "31,6 kgfm",
+        "range": "1.200 Km",
+        "battery": "18.3 kWh",
         "topSpeed": "N/I",
-        "weight": "1460 Kg",
-        "trunk": "374 L",
-        "image": "data/images/ic-235198-volkswagen-golf.webp",
-        "sourceImageUrl": "https://img1.icarros.com/dbimg/galeriaimgmodelo/0/151536_1.jpg",
-        "sourceUrl": "https://www.icarros.com.br/catalogo/marcas/volkswagen/golf",
-        "sourceSite": "iCarros",
-        "sections": {}
+        "weight": "N/I",
+        "trunk": "500 L",
+        "image": "data/images/21221-7-shs-p.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/02/j7shsp.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/omoda-jaecoo/tudo-sobre-7-shs-p/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "Jaecoo 7 SHS-P",
+            "Ano": "2025",
+            "Carroceria": "SUV",
+            "Motorização": "Híbrido Plug-in",
+            "Lugares": "5"
+          },
+          "Dimensões": {
+            "Comprimento": "4500 mm",
+            "Largura": "1.865 mm",
+            "Altura": "1.670 mm",
+            "Entre-eixos": "2.672 mm",
+            "Porta-malas": "500 L"
+          },
+          "Especificações": {
+            "Tração": "Dianteira",
+            "Câmbio": "Automático"
+          },
+          "Motor Elétrico": {
+            "Potência": "204 cv",
+            "Capacidade": "18.3 kWh",
+            "Torque": "31,6 kgfm",
+            "Autonomia": "1.200 Km",
+            "Potência de recarga": "6,6 kW / 40 kW AC/DC"
+          },
+          "Motor Combustão": {
+            "Potência": "135 cv",
+            "Torque": "20,4 kgfm",
+            "Alimentação": "Injeção direta",
+            "Transmissão": "DHT",
+            "Consumo Cidade": "15.1 Km/L"
+          }
+        },
+        "sourceSite": "Canal VE"
       }
     ],
     "schedule": {
@@ -281,9 +306,9 @@ window.GUESS_THE_CAR_DATA = {
         233798
       ],
       "2026-11-30": [
-        23110,
-        151009,
-        18676
+        17279,
+        20310,
+        21221
       ],
       "2026-12-01": [
         17332,
@@ -429,6 +454,11 @@ window.GUESS_THE_CAR_DATA = {
         18790,
         17316,
         17247
+      ],
+      "2026-12-30": [
+        17331,
+        17344,
+        20318
       ]
     }
   },
