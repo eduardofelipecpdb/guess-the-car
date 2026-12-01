@@ -1,145 +1,23 @@
 // Arquivo gerado automaticamente por scripts/daily_shuffle.py
 window.GUESS_THE_CAR_DATA = {
   "daily": {
-    "date": "2026-11-30",
-    "roundNumber": 24,
-    "updatedAt": "2026-11-30T13:12:41",
+    "date": "2026-12-01",
+    "roundNumber": 25,
+    "updatedAt": "2026-12-01T20:42:08",
     "carsPerDay": 3,
     "totalCatalogCars": 102,
-    "remainingInDeck": 96,
+    "remainingInDeck": 90,
     "todayIds": [
-      17279,
-      20310,
-      21221
+      19830,
+      23213,
+      17321
     ],
     "todayCars": [
       {
-        "id": 17279,
-        "slug": "c40-8-ultimate",
-        "name": "Volvo C40 8 Ultimate",
-        "title": "Volvo C40 8 Ultimate",
-        "brand": "Volvo",
-        "year": "2023",
-        "powertrain": "Elétrico",
-        "bodyType": "SUV",
-        "seats": "5",
-        "traction": "4x4",
-        "transmission": "Automático (1 marcha)",
-        "power": "204  cv",
-        "torque": "33,6  kgfm",
-        "range": "247 Km",
-        "battery": "78 kWh",
-        "topSpeed": "180 Km/h",
-        "weight": "2185 Kg",
-        "trunk": "414 L",
-        "image": "data/images/17279-c40-8-ultimate.webp",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/volvo-c40-jpg.webp",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/volvo/tudo-sobre-c40-8-ultimate/",
-        "sections": {
-          "Identificação": {
-            "Fabricante/Modelo": "Volvo C40 8 Ultimate",
-            "Ano": "2023",
-            "Carroceria": "SUV",
-            "Motorização": "Elétrico",
-            "Lugares": "5",
-            "Plataforma": "CMA"
-          },
-          "Dimensões": {
-            "Peso": "2185 Kg",
-            "Comprimento": "4431 mm",
-            "Largura": "1850 mm",
-            "Altura": "1581 mm",
-            "Entre-eixos": "2702 mm",
-            "Bitola dianteira": "1598 mm",
-            "Bitola traseira": "1623 mm",
-            "Porta-malas": "414 L"
-          },
-          "Especificações": {
-            "Tração": "4x4",
-            "Câmbio": "Automático (1 marcha)",
-            "Suspensão Dianteira": "Independente",
-            "Suspensão Traseira": "Independente",
-            "Freio Dianteiro": "Disco ventilado",
-            "Freio Traseiro": "Disco sólido",
-            "Direção": "Elétrica"
-          },
-          "Motor Elétrico": {
-            "Potência": "204  cv",
-            "Capacidade": "78 kWh",
-            "Torque": "33,6  kgfm",
-            "Autonomia": "247 Km",
-            "Velocidade Máxima": "180 Km/h",
-            "Potência de recarga": "11 /150  AC/DC"
-          }
-        },
-        "sourceSite": "Canal VE"
-      },
-      {
-        "id": 20310,
-        "slug": "atto-8",
-        "name": "BYD Atto 8",
-        "title": "BYD Atto 8",
-        "brand": "BYD",
-        "year": "2025",
-        "powertrain": "Híbrido Plug-in",
-        "bodyType": "SUV",
-        "seats": "7",
-        "traction": "Integral",
-        "transmission": "Automático",
-        "power": "488  cv",
-        "torque": "32 e 27 kgfm",
-        "range": "152 Km",
-        "battery": "35.6 kWh",
-        "topSpeed": "200 Km/h",
-        "weight": "2.650 Kg",
-        "trunk": "270 L",
-        "image": "data/images/20310-atto-8.jpg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/12/BYD-Atto-8-1.jpg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-atto-8/",
-        "sections": {
-          "Identificação": {
-            "Fabricante/Modelo": "BYD Atto 8",
-            "Ano": "2025",
-            "Carroceria": "SUV",
-            "Motorização": "Híbrido Plug-in",
-            "Lugares": "7",
-            "Plataforma": "DM-P"
-          },
-          "Dimensões": {
-            "Peso": "2.650 Kg",
-            "Comprimento": "5040 mm",
-            "Largura": "1.990 mm",
-            "Altura": "1.760 mm",
-            "Entre-eixos": "2.950 mm",
-            "Porta-malas": "270 L"
-          },
-          "Especificações": {
-            "Tração": "Integral",
-            "Câmbio": "Automático",
-            "Suspensão Dianteira": "eletrônica DiSus-C",
-            "Suspensão Traseira": "eletrônica DiSus-C"
-          },
-          "Motor Elétrico": {
-            "Potência": "488  cv",
-            "Capacidade": "35.6 kWh",
-            "Torque": "32 e 27 kgfm",
-            "Autonomia": "152 Km",
-            "Velocidade Máxima": "200 Km/h",
-            "Potência de recarga": "72 kW DC AC/DC"
-          },
-          "Motor Combustão": {
-            "Potência": "488 cv",
-            "Torque": "23 kgfm",
-            "Alimentação": "Injeção direta"
-          }
-        },
-        "sourceSite": "Canal VE"
-      },
-      {
-        "id": 21221,
-        "slug": "7-shs-p",
-        "name": "Omoda-Jaecoo Jaecoo 7 SHS-P",
-        "title": "Jaecoo 7 SHS-P",
+        "id": 19830,
+        "slug": "7-phev",
+        "name": "Omoda-Jaecoo Omoda 7 PHEV",
+        "title": "Omoda 7 PHEV",
         "brand": "Omoda-Jaecoo",
         "year": "2025",
         "powertrain": "Híbrido Plug-in",
@@ -147,48 +25,186 @@ window.GUESS_THE_CAR_DATA = {
         "seats": "5",
         "traction": "Dianteira",
         "transmission": "Automático",
-        "power": "204 cv",
-        "torque": "31,6 kgfm",
+        "power": "204  cv",
+        "torque": "31,6  kgfm",
         "range": "1.200 Km",
-        "battery": "18.3 kWh",
-        "topSpeed": "N/I",
-        "weight": "N/I",
-        "trunk": "500 L",
-        "image": "data/images/21221-7-shs-p.jpg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/02/j7shsp.jpg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/omoda-jaecoo/tudo-sobre-7-shs-p/",
+        "battery": "18.4 kWh",
+        "topSpeed": "180 Km/h",
+        "weight": "2.362 Kg",
+        "trunk": "590 L",
+        "image": "data/images/19830-7-phev.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/11/Omoda7_1920x1080_FotoAutonomia.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/omoda-jaecoo/tudo-sobre-7-phev/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "Jaecoo 7 SHS-P",
+            "Fabricante/Modelo": "Omoda 7 PHEV",
             "Ano": "2025",
             "Carroceria": "SUV",
             "Motorização": "Híbrido Plug-in",
             "Lugares": "5"
           },
           "Dimensões": {
-            "Comprimento": "4500 mm",
-            "Largura": "1.865 mm",
-            "Altura": "1.670 mm",
-            "Entre-eixos": "2.672 mm",
-            "Porta-malas": "500 L"
+            "Peso": "2.362 Kg",
+            "Comprimento": "4660 mm",
+            "Largura": "1875 mm",
+            "Altura": "1670 mm",
+            "Entre-eixos": "2720 mm",
+            "Porta-malas": "590 L"
           },
           "Especificações": {
             "Tração": "Dianteira",
-            "Câmbio": "Automático"
+            "Câmbio": "Automático",
+            "Suspensão Dianteira": "McPherson",
+            "Suspensão Traseira": "Multi-link",
+            "Direção": "Assistência elétrica"
           },
           "Motor Elétrico": {
-            "Potência": "204 cv",
-            "Capacidade": "18.3 kWh",
-            "Torque": "31,6 kgfm",
+            "Potência": "204  cv",
+            "Capacidade": "18.4 kWh",
+            "Torque": "31,6  kgfm",
             "Autonomia": "1.200 Km",
-            "Potência de recarga": "6,6 kW / 40 kW AC/DC"
+            "Velocidade Máxima": "180 Km/h",
+            "Potência de recarga": "6,6 KW AC e 40 KW DC AC/DC"
           },
           "Motor Combustão": {
-            "Potência": "135 cv",
-            "Torque": "20,4 kgfm",
+            "Potência": "135  cv",
+            "Torque": "20,4  kgfm",
+            "Cilindros": "4",
             "Alimentação": "Injeção direta",
-            "Transmissão": "DHT",
-            "Consumo Cidade": "15.1 Km/L"
+            "Consumo Cidade": "14 Km/L",
+            "Consumo Estrada": "11.9 Km/L"
+          }
+        },
+        "sourceSite": "Canal VE"
+      },
+      {
+        "id": 23213,
+        "slug": "song-pro-flex-gs",
+        "name": "BYD Song Pro Flex GS",
+        "title": "BYD Song Pro Flex GS",
+        "brand": "BYD",
+        "year": "2027",
+        "powertrain": "Híbrido Plug-in flex",
+        "bodyType": "SUV",
+        "seats": "5",
+        "traction": "Dianteira",
+        "transmission": "Automático",
+        "power": "219 cv",
+        "torque": "30,59 kgfm",
+        "range": "72 Km",
+        "battery": "18.3 kWh",
+        "topSpeed": "180 Km/h",
+        "weight": "2170 Kg",
+        "trunk": "530 L",
+        "image": "data/images/23213-song-pro-flex-gs.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/08/RDUR1038.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-song-pro-flex-gs/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "BYD Song Pro Flex GS",
+            "Ano": "2027",
+            "Carroceria": "SUV",
+            "Motorização": "Híbrido Plug-in flex",
+            "Lugares": "5"
+          },
+          "Dimensões": {
+            "Peso": "2170 Kg",
+            "Comprimento": "4740 mm",
+            "Largura": "1860 mm",
+            "Altura": "1710 mm",
+            "Entre-eixos": "2710 mm",
+            "Porta-malas": "530 L"
+          },
+          "Especificações": {
+            "Tração": "Dianteira",
+            "Câmbio": "Automático",
+            "Suspensão Dianteira": "McPherson",
+            "Suspensão Traseira": "Multilink",
+            "Freio Dianteiro": "Disco ventilado",
+            "Freio Traseiro": "Disco sólido",
+            "Direção": "C-EPS"
+          },
+          "Motor Elétrico": {
+            "Potência": "219 cv",
+            "Capacidade": "18.3 kWh",
+            "Torque": "30,59 kgfm",
+            "Autonomia": "72 Km",
+            "Velocidade Máxima": "180 Km/h",
+            "Potência de recarga": "6,6 kW AC AC/DC"
+          },
+          "Motor Combustão": {
+            "Potência": "219 cv",
+            "Torque": "30,59 kgfm"
+          }
+        },
+        "sourceSite": "Canal VE"
+      },
+      {
+        "id": 17321,
+        "slug": "haval-h6-premium-1-5",
+        "name": "GWM Haval H6 Premium 1.5",
+        "title": "GWM Haval H6 Premium 1.5",
+        "brand": "GWM",
+        "year": "2024",
+        "powertrain": "Híbrido",
+        "bodyType": "SUV",
+        "seats": "5",
+        "traction": "Dianteira",
+        "transmission": "Automatizado (2 marchas)",
+        "power": "177  cv",
+        "torque": "30,6 kgfm",
+        "range": "828 Km",
+        "battery": "1.6 kWh",
+        "topSpeed": "175 Km/h",
+        "weight": "1699 Kg",
+        "trunk": "560 L",
+        "image": "data/images/17321-haval-h6-premium-1-5.jpeg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-18-at-14.36.12.jpeg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/gwm/tudo-sobre-haval-h6-premium-1-5/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "GWM Haval H6 Premium 1.5",
+            "Ano": "2024",
+            "Carroceria": "SUV",
+            "Motorização": "Híbrido",
+            "Lugares": "5",
+            "Plataforma": "LEMON"
+          },
+          "Dimensões": {
+            "Peso": "1699 Kg",
+            "Comprimento": "4683 mm",
+            "Largura": "1886 mm",
+            "Altura": "1730 mm",
+            "Entre-eixos": "2738 mm",
+            "Bitola dianteira": "1731 mm",
+            "Bitola traseira": "1740 mm",
+            "Porta-malas": "560 L"
+          },
+          "Especificações": {
+            "Tração": "Dianteira",
+            "Câmbio": "Automatizado (2 marchas)",
+            "Suspensão Dianteira": "Independente",
+            "Suspensão Traseira": "Independente",
+            "Freio Dianteiro": "Disco ventilado",
+            "Freio Traseiro": "Disco sólido",
+            "Direção": "Elétrica"
+          },
+          "Motor Elétrico": {
+            "Potência": "177  cv",
+            "Capacidade": "1.6 kWh",
+            "Torque": "30,6 kgfm",
+            "Autonomia": "828 Km",
+            "Velocidade Máxima": "175 Km/h"
+          },
+          "Motor Combustão": {
+            "Potência": "150 cv 5500 rpm cv",
+            "Torque": "23,4 Kgfm 1500 rpm kgfm",
+            "Cilindros": "4 em linha",
+            "Cilindrada": "375",
+            "Aspiração": "Turbocompressor",
+            "Alimentação": "Injeção direta",
+            "Consumo Cidade": "13.8 Km/L",
+            "Consumo Estrada": "12 Km/L"
           }
         },
         "sourceSite": "Canal VE"
@@ -311,9 +327,9 @@ window.GUESS_THE_CAR_DATA = {
         21221
       ],
       "2026-12-01": [
-        17332,
-        19744,
-        17247
+        19830,
+        23213,
+        17321
       ],
       "2026-12-02": [
         21263,
@@ -459,6 +475,11 @@ window.GUESS_THE_CAR_DATA = {
         17331,
         17344,
         20318
+      ],
+      "2026-12-31": [
+        19937,
+        208408,
+        151919
       ]
     }
   },
