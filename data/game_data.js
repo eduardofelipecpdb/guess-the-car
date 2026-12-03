@@ -1,188 +1,120 @@
 // Arquivo gerado automaticamente por scripts/daily_shuffle.py
 window.GUESS_THE_CAR_DATA = {
   "daily": {
-    "date": "2026-12-01",
-    "roundNumber": 25,
-    "updatedAt": "2026-12-01T20:42:08",
+    "date": "2026-12-03",
+    "roundNumber": 26,
+    "updatedAt": "2026-12-03T01:52:37",
     "carsPerDay": 3,
     "totalCatalogCars": 102,
-    "remainingInDeck": 90,
+    "remainingInDeck": 81,
     "todayIds": [
-      19830,
-      23213,
-      17321
+      19958,
+      17338,
+      152317
     ],
     "todayCars": [
       {
-        "id": 19830,
-        "slug": "7-phev",
-        "name": "Omoda-Jaecoo Omoda 7 PHEV",
-        "title": "Omoda 7 PHEV",
-        "brand": "Omoda-Jaecoo",
+        "id": 19958,
+        "slug": "dolphin-gs-2026",
+        "name": "BYD Dolphin GS 2026",
+        "title": "BYD Dolphin GS 2026",
+        "brand": "BYD",
+        "year": "2026",
+        "powertrain": "Elétrico",
+        "bodyType": "Hatch",
+        "seats": "5",
+        "traction": "Dianteira",
+        "transmission": "Automático",
+        "power": "95 cv",
+        "torque": "18,36 kgfm",
+        "range": "291 Km",
+        "battery": "44.9 kWh",
+        "topSpeed": "158 Km/h",
+        "weight": "1.815 Kg",
+        "trunk": "375 L",
+        "image": "data/images/19958-dolphin-gs-2026.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/11/GS-1.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-dolphin-gs-2026/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "BYD Dolphin GS 2026",
+            "Ano": "2026",
+            "Carroceria": "Hatch",
+            "Motorização": "Elétrico",
+            "Lugares": "5"
+          },
+          "Dimensões": {
+            "Peso": "1.815 Kg",
+            "Comprimento": "4125 mm",
+            "Largura": "1770 mm",
+            "Altura": "1570 mm",
+            "Entre-eixos": "2700 mm",
+            "Bitola dianteira": "1350 mm",
+            "Bitola traseira": "1350 mm",
+            "Porta-malas": "375 L"
+          },
+          "Especificações": {
+            "Tração": "Dianteira",
+            "Câmbio": "Automático",
+            "Suspensão Dianteira": "McPherson",
+            "Suspensão Traseira": "Eixo de torção",
+            "Freio Dianteiro": "Discos ventilados",
+            "Freio Traseiro": "Discos sólidos",
+            "Direção": "Elétrica"
+          },
+          "Motor Elétrico": {
+            "Potência": "95 cv",
+            "Capacidade": "44.9 kWh",
+            "Torque": "18,36 kgfm",
+            "Autonomia": "291 Km",
+            "Velocidade Máxima": "158 Km/h",
+            "Potência de recarga": "6,6 KW / 60 KW  AC/DC"
+          }
+        },
+        "sourceSite": "Canal VE"
+      },
+      {
+        "id": 17338,
+        "slug": "tank-300-2-0",
+        "name": "GWM Tank 300 2.0",
+        "title": "GWM Tank 300 2.0",
+        "brand": "GWM",
         "year": "2025",
         "powertrain": "Híbrido Plug-in",
-        "bodyType": "SUV",
+        "bodyType": "Jipe",
         "seats": "5",
-        "traction": "Dianteira",
-        "transmission": "Automático",
-        "power": "204  cv",
-        "torque": "31,6  kgfm",
-        "range": "1.200 Km",
-        "battery": "18.4 kWh",
-        "topSpeed": "180 Km/h",
-        "weight": "2.362 Kg",
-        "trunk": "590 L",
-        "image": "data/images/19830-7-phev.jpg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/11/Omoda7_1920x1080_FotoAutonomia.jpg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/omoda-jaecoo/tudo-sobre-7-phev/",
+        "traction": "Integral temporária",
+        "transmission": "Automático (9 marchas)",
+        "power": "163  cv",
+        "torque": "32,6 kgfm",
+        "range": "75 Km",
+        "battery": "37.1 kWh",
+        "topSpeed": "170 Km/h",
+        "weight": "2313 Kg",
+        "trunk": "400 L",
+        "image": "data/images/17338-tank-300-2-0.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/Tank-300.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/gwm/tudo-sobre-tank-300-2-0/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "Omoda 7 PHEV",
+            "Fabricante/Modelo": "GWM Tank 300 2.0",
             "Ano": "2025",
-            "Carroceria": "SUV",
+            "Carroceria": "Jipe",
             "Motorização": "Híbrido Plug-in",
-            "Lugares": "5"
-          },
-          "Dimensões": {
-            "Peso": "2.362 Kg",
-            "Comprimento": "4660 mm",
-            "Largura": "1875 mm",
-            "Altura": "1670 mm",
-            "Entre-eixos": "2720 mm",
-            "Porta-malas": "590 L"
-          },
-          "Especificações": {
-            "Tração": "Dianteira",
-            "Câmbio": "Automático",
-            "Suspensão Dianteira": "McPherson",
-            "Suspensão Traseira": "Multi-link",
-            "Direção": "Assistência elétrica"
-          },
-          "Motor Elétrico": {
-            "Potência": "204  cv",
-            "Capacidade": "18.4 kWh",
-            "Torque": "31,6  kgfm",
-            "Autonomia": "1.200 Km",
-            "Velocidade Máxima": "180 Km/h",
-            "Potência de recarga": "6,6 KW AC e 40 KW DC AC/DC"
-          },
-          "Motor Combustão": {
-            "Potência": "135  cv",
-            "Torque": "20,4  kgfm",
-            "Cilindros": "4",
-            "Alimentação": "Injeção direta",
-            "Consumo Cidade": "14 Km/L",
-            "Consumo Estrada": "11.9 Km/L"
-          }
-        },
-        "sourceSite": "Canal VE"
-      },
-      {
-        "id": 23213,
-        "slug": "song-pro-flex-gs",
-        "name": "BYD Song Pro Flex GS",
-        "title": "BYD Song Pro Flex GS",
-        "brand": "BYD",
-        "year": "2027",
-        "powertrain": "Híbrido Plug-in flex",
-        "bodyType": "SUV",
-        "seats": "5",
-        "traction": "Dianteira",
-        "transmission": "Automático",
-        "power": "219 cv",
-        "torque": "30,59 kgfm",
-        "range": "72 Km",
-        "battery": "18.3 kWh",
-        "topSpeed": "180 Km/h",
-        "weight": "2170 Kg",
-        "trunk": "530 L",
-        "image": "data/images/23213-song-pro-flex-gs.jpg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/08/RDUR1038.jpg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-song-pro-flex-gs/",
-        "sections": {
-          "Identificação": {
-            "Fabricante/Modelo": "BYD Song Pro Flex GS",
-            "Ano": "2027",
-            "Carroceria": "SUV",
-            "Motorização": "Híbrido Plug-in flex",
-            "Lugares": "5"
-          },
-          "Dimensões": {
-            "Peso": "2170 Kg",
-            "Comprimento": "4740 mm",
-            "Largura": "1860 mm",
-            "Altura": "1710 mm",
-            "Entre-eixos": "2710 mm",
-            "Porta-malas": "530 L"
-          },
-          "Especificações": {
-            "Tração": "Dianteira",
-            "Câmbio": "Automático",
-            "Suspensão Dianteira": "McPherson",
-            "Suspensão Traseira": "Multilink",
-            "Freio Dianteiro": "Disco ventilado",
-            "Freio Traseiro": "Disco sólido",
-            "Direção": "C-EPS"
-          },
-          "Motor Elétrico": {
-            "Potência": "219 cv",
-            "Capacidade": "18.3 kWh",
-            "Torque": "30,59 kgfm",
-            "Autonomia": "72 Km",
-            "Velocidade Máxima": "180 Km/h",
-            "Potência de recarga": "6,6 kW AC AC/DC"
-          },
-          "Motor Combustão": {
-            "Potência": "219 cv",
-            "Torque": "30,59 kgfm"
-          }
-        },
-        "sourceSite": "Canal VE"
-      },
-      {
-        "id": 17321,
-        "slug": "haval-h6-premium-1-5",
-        "name": "GWM Haval H6 Premium 1.5",
-        "title": "GWM Haval H6 Premium 1.5",
-        "brand": "GWM",
-        "year": "2024",
-        "powertrain": "Híbrido",
-        "bodyType": "SUV",
-        "seats": "5",
-        "traction": "Dianteira",
-        "transmission": "Automatizado (2 marchas)",
-        "power": "177  cv",
-        "torque": "30,6 kgfm",
-        "range": "828 Km",
-        "battery": "1.6 kWh",
-        "topSpeed": "175 Km/h",
-        "weight": "1699 Kg",
-        "trunk": "560 L",
-        "image": "data/images/17321-haval-h6-premium-1-5.jpeg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-18-at-14.36.12.jpeg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/gwm/tudo-sobre-haval-h6-premium-1-5/",
-        "sections": {
-          "Identificação": {
-            "Fabricante/Modelo": "GWM Haval H6 Premium 1.5",
-            "Ano": "2024",
-            "Carroceria": "SUV",
-            "Motorização": "Híbrido",
             "Lugares": "5",
-            "Plataforma": "LEMON"
+            "Plataforma": "Tank"
           },
           "Dimensões": {
-            "Peso": "1699 Kg",
-            "Comprimento": "4683 mm",
-            "Largura": "1886 mm",
-            "Altura": "1730 mm",
-            "Entre-eixos": "2738 mm",
-            "Bitola dianteira": "1731 mm",
-            "Bitola traseira": "1740 mm",
-            "Porta-malas": "560 L"
+            "Peso": "2313 Kg",
+            "Comprimento": "4760 mm",
+            "Largura": "1930 mm",
+            "Altura": "1903 mm",
+            "Entre-eixos": "2750 mm",
+            "Porta-malas": "400 L"
           },
           "Especificações": {
-            "Tração": "Dianteira",
-            "Câmbio": "Automatizado (2 marchas)",
+            "Tração": "Integral temporária",
+            "Câmbio": "Automático (9 marchas)",
             "Suspensão Dianteira": "Independente",
             "Suspensão Traseira": "Independente",
             "Freio Dianteiro": "Disco ventilado",
@@ -190,24 +122,47 @@ window.GUESS_THE_CAR_DATA = {
             "Direção": "Elétrica"
           },
           "Motor Elétrico": {
-            "Potência": "177  cv",
-            "Capacidade": "1.6 kWh",
-            "Torque": "30,6 kgfm",
-            "Autonomia": "828 Km",
-            "Velocidade Máxima": "175 Km/h"
+            "Potência": "163  cv",
+            "Capacidade": "37.1 kWh",
+            "Torque": "32,6 kgfm",
+            "Autonomia": "75 Km",
+            "Velocidade Máxima": "170 Km/h"
           },
           "Motor Combustão": {
-            "Potência": "150 cv 5500 rpm cv",
-            "Torque": "23,4 Kgfm 1500 rpm kgfm",
+            "Potência": "245 cv 5500 rpm cv",
+            "Torque": "38,7 Kgfm 1700 rpm kgfm",
             "Cilindros": "4 em linha",
-            "Cilindrada": "375",
             "Aspiração": "Turbocompressor",
             "Alimentação": "Injeção direta",
-            "Consumo Cidade": "13.8 Km/L",
-            "Consumo Estrada": "12 Km/L"
+            "Consumo Cidade": "10.4 Km/L"
           }
         },
         "sourceSite": "Canal VE"
+      },
+      {
+        "id": 152317,
+        "slug": "cnw-52317-volkswagen-saveiro-robust-etanol-1-6-cs",
+        "name": "Volkswagen Saveiro Robust Etanol 1.6 CS",
+        "title": "Volkswagen Saveiro Robust Etanol 1.6 CS",
+        "brand": "Volkswagen",
+        "year": "2027",
+        "powertrain": "Combustão (Flex)",
+        "bodyType": "Picape",
+        "seats": "2",
+        "traction": "Dianteira",
+        "transmission": "Manual",
+        "power": "116 cv",
+        "torque": "16,1 kgfm",
+        "range": "490 km",
+        "battery": "N/I",
+        "topSpeed": "181 km/h",
+        "weight": "1075 Kg",
+        "trunk": "924 L",
+        "image": "data/images/cnw-52317-volkswagen-saveiro-robust-etanol-1-6-cs.jpg",
+        "sourceImageUrl": "https://www.carrosnaweb.com.br/imagensbd007/saveiro-robust-cs-2024-1.jpg",
+        "sourceUrl": "https://www.carrosnaweb.com.br/fichadetalhe.asp?codigo=52317",
+        "sourceSite": "Carros na Web",
+        "sections": {}
       }
     ],
     "schedule": {
@@ -337,9 +292,9 @@ window.GUESS_THE_CAR_DATA = {
         222257
       ],
       "2026-12-03": [
-        17281,
-        17336,
-        277887
+        19958,
+        17338,
+        152317
       ],
       "2026-12-04": [
         19905,
@@ -480,6 +435,16 @@ window.GUESS_THE_CAR_DATA = {
         19937,
         208408,
         151919
+      ],
+      "2027-01-01": [
+        17332,
+        19905,
+        17343
+      ],
+      "2027-01-02": [
+        17333,
+        17291,
+        17317
       ]
     }
   },
