@@ -1,120 +1,132 @@
 // Arquivo gerado automaticamente por scripts/daily_shuffle.py
 window.GUESS_THE_CAR_DATA = {
   "daily": {
-    "date": "2026-12-03",
-    "roundNumber": 26,
-    "updatedAt": "2026-12-03T01:52:37",
+    "date": "2026-12-04",
+    "roundNumber": 27,
+    "updatedAt": "2026-12-04T04:01:41",
     "carsPerDay": 3,
     "totalCatalogCars": 102,
-    "remainingInDeck": 81,
+    "remainingInDeck": 75,
     "todayIds": [
-      19958,
-      17338,
-      152317
+      17330,
+      17316,
+      17322
     ],
     "todayCars": [
       {
-        "id": 19958,
-        "slug": "dolphin-gs-2026",
-        "name": "BYD Dolphin GS 2026",
-        "title": "BYD Dolphin GS 2026",
+        "id": 17330,
+        "slug": "king-gl-dm",
+        "name": "BYD King GL DM",
+        "title": "BYD King GL DM",
         "brand": "BYD",
-        "year": "2026",
-        "powertrain": "Elétrico",
-        "bodyType": "Hatch",
+        "year": "2025",
+        "powertrain": "Híbrido Plug-in",
+        "bodyType": "Sedã",
         "seats": "5",
         "traction": "Dianteira",
-        "transmission": "Automático",
-        "power": "95 cv",
-        "torque": "18,36 kgfm",
-        "range": "291 Km",
-        "battery": "44.9 kWh",
-        "topSpeed": "158 Km/h",
-        "weight": "1.815 Kg",
-        "trunk": "375 L",
-        "image": "data/images/19958-dolphin-gs-2026.jpg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/11/GS-1.jpg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-dolphin-gs-2026/",
+        "transmission": "Automático (1 marcha)",
+        "power": "179  cv",
+        "torque": "32,2 kgfm",
+        "range": "32 Km",
+        "battery": "8.3 kWh",
+        "topSpeed": "185 Km/h",
+        "weight": "1515 Kg",
+        "trunk": "450 L",
+        "image": "data/images/17330-king-gl-dm.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/byd-e-.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-king-gl-dm/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "BYD Dolphin GS 2026",
-            "Ano": "2026",
-            "Carroceria": "Hatch",
-            "Motorização": "Elétrico",
-            "Lugares": "5"
+            "Fabricante/Modelo": "BYD King GL DM",
+            "Ano": "2025",
+            "Carroceria": "Sedã",
+            "Lugares": "5",
+            "Plataforma": "e-Platform 3.0",
+            "Série": "Dynasty"
           },
           "Dimensões": {
-            "Peso": "1.815 Kg",
-            "Comprimento": "4125 mm",
-            "Largura": "1770 mm",
-            "Altura": "1570 mm",
-            "Entre-eixos": "2700 mm",
-            "Bitola dianteira": "1350 mm",
-            "Bitola traseira": "1350 mm",
-            "Porta-malas": "375 L"
+            "Peso": "1515 Kg",
+            "Comprimento": "4780 mm",
+            "Largura": "1837 mm",
+            "Altura": "1495 mm",
+            "Entre-eixos": "2718 mm",
+            "Bitola dianteira": "1580 mm",
+            "Bitola traseira": "1590 mm",
+            "Porta-malas": "450 L"
           },
           "Especificações": {
             "Tração": "Dianteira",
-            "Câmbio": "Automático",
-            "Suspensão Dianteira": "McPherson",
+            "Câmbio": "Automático (1 marcha)",
+            "Suspensão Dianteira": "Independente",
             "Suspensão Traseira": "Eixo de torção",
-            "Freio Dianteiro": "Discos ventilados",
-            "Freio Traseiro": "Discos sólidos",
+            "Freio Dianteiro": "Disco ventilado",
+            "Freio Traseiro": "Disco sólido",
             "Direção": "Elétrica"
           },
           "Motor Elétrico": {
-            "Potência": "95 cv",
-            "Capacidade": "44.9 kWh",
-            "Torque": "18,36 kgfm",
-            "Autonomia": "291 Km",
-            "Velocidade Máxima": "158 Km/h",
-            "Potência de recarga": "6,6 KW / 60 KW  AC/DC"
+            "Potência": "179  cv",
+            "Capacidade": "8.3 kWh",
+            "Torque": "32,2 kgfm",
+            "Autonomia": "32 Km",
+            "Velocidade Máxima": "185 Km/h",
+            "Potência de recarga": "3,3 AC/DC"
+          },
+          "Motor Combustão": {
+            "Potência": "110 cv 6000 rpm cv",
+            "Torque": "13,8 Kgfm 4500 rpm kgfm",
+            "Cilindros": "4 em linha",
+            "Aspiração": "Aspirado naturalmente",
+            "Alimentação": "Injeção multiponto",
+            "Consumo Cidade": "16.3 Km/L",
+            "Consumo Estrada": "14.3 Km/L"
           }
         },
         "sourceSite": "Canal VE"
       },
       {
-        "id": 17338,
-        "slug": "tank-300-2-0",
-        "name": "GWM Tank 300 2.0",
-        "title": "GWM Tank 300 2.0",
-        "brand": "GWM",
-        "year": "2025",
-        "powertrain": "Híbrido Plug-in",
-        "bodyType": "Jipe",
+        "id": 17316,
+        "slug": "ux-250h-luxury",
+        "name": "Lexus UX 250h Luxury",
+        "title": "Lexus UX 250h Luxury",
+        "brand": "Lexus",
+        "year": "2023",
+        "powertrain": "Híbrido",
+        "bodyType": "SUV",
         "seats": "5",
-        "traction": "Integral temporária",
-        "transmission": "Automático (9 marchas)",
-        "power": "163  cv",
-        "torque": "32,6 kgfm",
-        "range": "75 Km",
-        "battery": "37.1 kWh",
-        "topSpeed": "170 Km/h",
-        "weight": "2313 Kg",
-        "trunk": "400 L",
-        "image": "data/images/17338-tank-300-2-0.jpg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/Tank-300.jpg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/gwm/tudo-sobre-tank-300-2-0/",
+        "traction": "Dianteira",
+        "transmission": "CVT (6 marchas)",
+        "power": "109  cv",
+        "torque": "20,2 kgfm",
+        "range": "714 Km",
+        "battery": "1.3 kWh",
+        "topSpeed": "176 Km/h",
+        "weight": "1610 Kg",
+        "trunk": "234 L",
+        "image": "data/images/17316-ux-250h-luxury.png",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/lexus-e.png",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/lexus/tudo-sobre-ux-250h-luxury/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "GWM Tank 300 2.0",
-            "Ano": "2025",
-            "Carroceria": "Jipe",
-            "Motorização": "Híbrido Plug-in",
+            "Fabricante/Modelo": "Lexus UX 250h Luxury",
+            "Ano": "2023",
+            "Carroceria": "SUV",
+            "Motorização": "Híbrido",
             "Lugares": "5",
-            "Plataforma": "Tank"
+            "Plataforma": "TNGA"
           },
           "Dimensões": {
-            "Peso": "2313 Kg",
-            "Comprimento": "4760 mm",
-            "Largura": "1930 mm",
-            "Altura": "1903 mm",
-            "Entre-eixos": "2750 mm",
-            "Porta-malas": "400 L"
+            "Peso": "1610 Kg",
+            "Comprimento": "4495 mm",
+            "Largura": "1840 mm",
+            "Altura": "1520 mm",
+            "Entre-eixos": "2640 mm",
+            "Bitola dianteira": "1560 mm",
+            "Bitola traseira": "1560 mm",
+            "Porta-malas": "234 L"
           },
           "Especificações": {
-            "Tração": "Integral temporária",
-            "Câmbio": "Automático (9 marchas)",
+            "Tração": "Dianteira",
+            "Câmbio": "CVT (6 marchas)",
             "Suspensão Dianteira": "Independente",
             "Suspensão Traseira": "Independente",
             "Freio Dianteiro": "Disco ventilado",
@@ -122,47 +134,93 @@ window.GUESS_THE_CAR_DATA = {
             "Direção": "Elétrica"
           },
           "Motor Elétrico": {
-            "Potência": "163  cv",
-            "Capacidade": "37.1 kWh",
-            "Torque": "32,6 kgfm",
-            "Autonomia": "75 Km",
-            "Velocidade Máxima": "170 Km/h"
+            "Potência": "109  cv",
+            "Capacidade": "1.3 kWh",
+            "Torque": "20,2 kgfm",
+            "Autonomia": "714 Km",
+            "Velocidade Máxima": "176 Km/h"
           },
           "Motor Combustão": {
-            "Potência": "245 cv 5500 rpm cv",
-            "Torque": "38,7 Kgfm 1700 rpm kgfm",
+            "Potência": "145 cv 6000 rpm cv",
+            "Torque": "18,8 Kgfm 5200 rpm kgfm",
             "Cilindros": "4 em linha",
-            "Aspiração": "Turbocompressor",
-            "Alimentação": "Injeção direta",
-            "Consumo Cidade": "10.4 Km/L"
+            "Cilindrada": "497",
+            "Aspiração": "Aspirado naturalmente",
+            "Alimentação": "Injeção multiponto",
+            "Consumo Cidade": "14.7 Km/L"
           }
         },
         "sourceSite": "Canal VE"
       },
       {
-        "id": 152317,
-        "slug": "cnw-52317-volkswagen-saveiro-robust-etanol-1-6-cs",
-        "name": "Volkswagen Saveiro Robust Etanol 1.6 CS",
-        "title": "Volkswagen Saveiro Robust Etanol 1.6 CS",
-        "brand": "Volkswagen",
-        "year": "2027",
-        "powertrain": "Combustão (Flex)",
-        "bodyType": "Picape",
-        "seats": "2",
-        "traction": "Dianteira",
-        "transmission": "Manual",
-        "power": "116 cv",
-        "torque": "16,1 kgfm",
-        "range": "490 km",
-        "battery": "N/I",
-        "topSpeed": "181 km/h",
-        "weight": "1075 Kg",
-        "trunk": "924 L",
-        "image": "data/images/cnw-52317-volkswagen-saveiro-robust-etanol-1-6-cs.jpg",
-        "sourceImageUrl": "https://www.carrosnaweb.com.br/imagensbd007/saveiro-robust-cs-2024-1.jpg",
-        "sourceUrl": "https://www.carrosnaweb.com.br/fichadetalhe.asp?codigo=52317",
-        "sourceSite": "Carros na Web",
-        "sections": {}
+        "id": 17322,
+        "slug": "q5-sportback-performance-2-0-tfsi",
+        "name": "Audi Q5 Sportback Performance 2.0 TFSI",
+        "title": "Audi Q5 Sportback Performance 2.0 TFSI",
+        "brand": "Audi",
+        "year": "2023",
+        "powertrain": "Híbrido",
+        "bodyType": "SUV",
+        "seats": "5",
+        "traction": "Integral sob demanda",
+        "transmission": "Automatizado (7 marchas)",
+        "power": "143  cv",
+        "torque": "35,7 kgfm",
+        "range": "30 Km",
+        "battery": "17.9 kWh",
+        "topSpeed": "210 Km/h",
+        "weight": "2075 Kg",
+        "trunk": "455 L",
+        "image": "data/images/17322-q5-sportback-performance-2-0-tfsi.webp",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/Audi-Q5-Sportback-TFSIe.webp",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/audi/tudo-sobre-q5-sportback-performance-2-0-tfsi/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "Audi Q5 Sportback Performance 2.0 TFSI",
+            "Ano": "2023",
+            "Carroceria": "SUV",
+            "Lugares": "5",
+            "Plataforma": "MLB Evo",
+            "Série": "FYT"
+          },
+          "Dimensões": {
+            "Peso": "2075 Kg",
+            "Comprimento": "4689 mm",
+            "Largura": "1893 mm",
+            "Altura": "1609 mm",
+            "Entre-eixos": "2819 mm",
+            "Bitola dianteira": "1616 mm",
+            "Bitola traseira": "1609 mm",
+            "Porta-malas": "455 L"
+          },
+          "Especificações": {
+            "Tração": "Integral sob demanda",
+            "Câmbio": "Automatizado (7 marchas)",
+            "Suspensão Dianteira": "Independente",
+            "Suspensão Traseira": "Independente",
+            "Freio Dianteiro": "Disco ventilado",
+            "Freio Traseiro": "Disco ventilado",
+            "Direção": "Elétrica"
+          },
+          "Motor Elétrico": {
+            "Potência": "143  cv",
+            "Capacidade": "17.9 kWh",
+            "Torque": "35,7 kgfm",
+            "Autonomia": "30 Km",
+            "Velocidade Máxima": "210 Km/h"
+          },
+          "Motor Combustão": {
+            "Potência": "252 cv 5250 rpm cv",
+            "Torque": "37,7 Kgfm 1600 rpm kgfm",
+            "Cilindros": "4 em linha",
+            "Cilindrada": "496",
+            "Aspiração": "Turbocompressor",
+            "Alimentação": "Injeção direta e indireta",
+            "Consumo Cidade": "8.6 Km/L",
+            "Consumo Estrada": "8.9 Km/L"
+          }
+        },
+        "sourceSite": "Canal VE"
       }
     ],
     "schedule": {
@@ -297,9 +355,9 @@ window.GUESS_THE_CAR_DATA = {
         152317
       ],
       "2026-12-04": [
-        19905,
-        19693,
-        18781
+        17330,
+        17316,
+        17322
       ],
       "2026-12-05": [
         18668,
@@ -445,6 +503,11 @@ window.GUESS_THE_CAR_DATA = {
         17333,
         17291,
         17317
+      ],
+      "2027-01-03": [
+        18668,
+        17325,
+        23122
       ]
     }
   },
