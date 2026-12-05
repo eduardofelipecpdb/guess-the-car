@@ -1,223 +1,181 @@
 // Arquivo gerado automaticamente por scripts/daily_shuffle.py
 window.GUESS_THE_CAR_DATA = {
   "daily": {
-    "date": "2026-12-04",
-    "roundNumber": 27,
-    "updatedAt": "2026-12-04T04:01:41",
+    "date": "2026-12-05",
+    "roundNumber": 28,
+    "updatedAt": "2026-12-05T11:39:56",
     "carsPerDay": 3,
     "totalCatalogCars": 102,
-    "remainingInDeck": 75,
+    "remainingInDeck": 69,
     "todayIds": [
-      17330,
-      17316,
-      17322
+      22666,
+      20313,
+      22297
     ],
     "todayCars": [
       {
-        "id": 17330,
-        "slug": "king-gl-dm",
-        "name": "BYD King GL DM",
-        "title": "BYD King GL DM",
-        "brand": "BYD",
+        "id": 22666,
+        "slug": "ora-5",
+        "name": "GWM Ora 5",
+        "title": "GWM Ora 5",
+        "brand": "GWM",
+        "year": "2027",
+        "powertrain": "Elétrico",
+        "bodyType": "SUV",
+        "seats": "5",
+        "traction": "Dianteira",
+        "transmission": "Automático",
+        "power": "204 cv",
+        "torque": "26,5 kgfm",
+        "range": "349 Km",
+        "battery": "58.3 kWh",
+        "topSpeed": "170 Km/h",
+        "weight": "1.685 Kg",
+        "trunk": "362 L",
+        "image": "data/images/22666-ora-5.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/06/Ora-5.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/gwm/tudo-sobre-ora-5/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "GWM Ora 5",
+            "Ano": "2027",
+            "Carroceria": "SUV",
+            "Motorização": "Elétrico",
+            "Lugares": "5"
+          },
+          "Dimensões": {
+            "Peso": "1.685 Kg",
+            "Comprimento": "4471 mm",
+            "Largura": "1833 mm",
+            "Altura": "1641 mm",
+            "Entre-eixos": "2720 mm",
+            "Porta-malas": "362 L"
+          },
+          "Especificações": {
+            "Tração": "Dianteira",
+            "Suspensão Dianteira": "McPherson independente",
+            "Suspensão Traseira": "Multi-Link independente",
+            "Freio Dianteiro": "Discos ventilados",
+            "Freio Traseiro": "Discos sólidos"
+          },
+          "Motor Elétrico": {
+            "Potência": "204 cv",
+            "Capacidade": "58.3 kWh",
+            "Torque": "26,5 kgfm",
+            "Autonomia": "349 Km",
+            "Velocidade Máxima": "170 Km/h",
+            "Potência de recarga": "11 kW / 120 kW AC/DC"
+          }
+        },
+        "sourceSite": "Canal VE"
+      },
+      {
+        "id": 20313,
+        "slug": "cyberster",
+        "name": "MG Cyberster",
+        "title": "MG Cyberster",
+        "brand": "MG Motors",
         "year": "2025",
-        "powertrain": "Híbrido Plug-in",
-        "bodyType": "Sedã",
-        "seats": "5",
-        "traction": "Dianteira",
-        "transmission": "Automático (1 marcha)",
-        "power": "179  cv",
-        "torque": "32,2 kgfm",
-        "range": "32 Km",
-        "battery": "8.3 kWh",
-        "topSpeed": "185 Km/h",
-        "weight": "1515 Kg",
-        "trunk": "450 L",
-        "image": "data/images/17330-king-gl-dm.jpg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/byd-e-.jpg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-king-gl-dm/",
-        "sections": {
-          "Identificação": {
-            "Fabricante/Modelo": "BYD King GL DM",
-            "Ano": "2025",
-            "Carroceria": "Sedã",
-            "Lugares": "5",
-            "Plataforma": "e-Platform 3.0",
-            "Série": "Dynasty"
-          },
-          "Dimensões": {
-            "Peso": "1515 Kg",
-            "Comprimento": "4780 mm",
-            "Largura": "1837 mm",
-            "Altura": "1495 mm",
-            "Entre-eixos": "2718 mm",
-            "Bitola dianteira": "1580 mm",
-            "Bitola traseira": "1590 mm",
-            "Porta-malas": "450 L"
-          },
-          "Especificações": {
-            "Tração": "Dianteira",
-            "Câmbio": "Automático (1 marcha)",
-            "Suspensão Dianteira": "Independente",
-            "Suspensão Traseira": "Eixo de torção",
-            "Freio Dianteiro": "Disco ventilado",
-            "Freio Traseiro": "Disco sólido",
-            "Direção": "Elétrica"
-          },
-          "Motor Elétrico": {
-            "Potência": "179  cv",
-            "Capacidade": "8.3 kWh",
-            "Torque": "32,2 kgfm",
-            "Autonomia": "32 Km",
-            "Velocidade Máxima": "185 Km/h",
-            "Potência de recarga": "3,3 AC/DC"
-          },
-          "Motor Combustão": {
-            "Potência": "110 cv 6000 rpm cv",
-            "Torque": "13,8 Kgfm 4500 rpm kgfm",
-            "Cilindros": "4 em linha",
-            "Aspiração": "Aspirado naturalmente",
-            "Alimentação": "Injeção multiponto",
-            "Consumo Cidade": "16.3 Km/L",
-            "Consumo Estrada": "14.3 Km/L"
-          }
-        },
-        "sourceSite": "Canal VE"
-      },
-      {
-        "id": 17316,
-        "slug": "ux-250h-luxury",
-        "name": "Lexus UX 250h Luxury",
-        "title": "Lexus UX 250h Luxury",
-        "brand": "Lexus",
-        "year": "2023",
-        "powertrain": "Híbrido",
-        "bodyType": "SUV",
-        "seats": "5",
-        "traction": "Dianteira",
-        "transmission": "CVT (6 marchas)",
-        "power": "109  cv",
-        "torque": "20,2 kgfm",
-        "range": "714 Km",
-        "battery": "1.3 kWh",
-        "topSpeed": "176 Km/h",
-        "weight": "1610 Kg",
-        "trunk": "234 L",
-        "image": "data/images/17316-ux-250h-luxury.png",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/lexus-e.png",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/lexus/tudo-sobre-ux-250h-luxury/",
-        "sections": {
-          "Identificação": {
-            "Fabricante/Modelo": "Lexus UX 250h Luxury",
-            "Ano": "2023",
-            "Carroceria": "SUV",
-            "Motorização": "Híbrido",
-            "Lugares": "5",
-            "Plataforma": "TNGA"
-          },
-          "Dimensões": {
-            "Peso": "1610 Kg",
-            "Comprimento": "4495 mm",
-            "Largura": "1840 mm",
-            "Altura": "1520 mm",
-            "Entre-eixos": "2640 mm",
-            "Bitola dianteira": "1560 mm",
-            "Bitola traseira": "1560 mm",
-            "Porta-malas": "234 L"
-          },
-          "Especificações": {
-            "Tração": "Dianteira",
-            "Câmbio": "CVT (6 marchas)",
-            "Suspensão Dianteira": "Independente",
-            "Suspensão Traseira": "Independente",
-            "Freio Dianteiro": "Disco ventilado",
-            "Freio Traseiro": "Disco sólido",
-            "Direção": "Elétrica"
-          },
-          "Motor Elétrico": {
-            "Potência": "109  cv",
-            "Capacidade": "1.3 kWh",
-            "Torque": "20,2 kgfm",
-            "Autonomia": "714 Km",
-            "Velocidade Máxima": "176 Km/h"
-          },
-          "Motor Combustão": {
-            "Potência": "145 cv 6000 rpm cv",
-            "Torque": "18,8 Kgfm 5200 rpm kgfm",
-            "Cilindros": "4 em linha",
-            "Cilindrada": "497",
-            "Aspiração": "Aspirado naturalmente",
-            "Alimentação": "Injeção multiponto",
-            "Consumo Cidade": "14.7 Km/L"
-          }
-        },
-        "sourceSite": "Canal VE"
-      },
-      {
-        "id": 17322,
-        "slug": "q5-sportback-performance-2-0-tfsi",
-        "name": "Audi Q5 Sportback Performance 2.0 TFSI",
-        "title": "Audi Q5 Sportback Performance 2.0 TFSI",
-        "brand": "Audi",
-        "year": "2023",
-        "powertrain": "Híbrido",
-        "bodyType": "SUV",
-        "seats": "5",
+        "powertrain": "Elétrico",
+        "bodyType": "Roadster",
+        "seats": "2",
         "traction": "Integral sob demanda",
-        "transmission": "Automatizado (7 marchas)",
-        "power": "143  cv",
-        "torque": "35,7 kgfm",
-        "range": "30 Km",
-        "battery": "17.9 kWh",
-        "topSpeed": "210 Km/h",
-        "weight": "2075 Kg",
-        "trunk": "455 L",
-        "image": "data/images/17322-q5-sportback-performance-2-0-tfsi.webp",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/Audi-Q5-Sportback-TFSIe.webp",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/audi/tudo-sobre-q5-sportback-performance-2-0-tfsi/",
+        "transmission": "Automático",
+        "power": "510 cv",
+        "torque": "74 kgfm",
+        "range": "342 Km",
+        "battery": "77 kWh",
+        "topSpeed": "200 Km/h",
+        "weight": "N/I",
+        "trunk": "N/I",
+        "image": "data/images/20313-cyberster.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/11/mg-cyberster-doors-1.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/mg-motors/tudo-sobre-cyberster/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "Audi Q5 Sportback Performance 2.0 TFSI",
-            "Ano": "2023",
-            "Carroceria": "SUV",
-            "Lugares": "5",
-            "Plataforma": "MLB Evo",
-            "Série": "FYT"
+            "Fabricante/Modelo": "MG Cyberster",
+            "Ano": "2025",
+            "Carroceria": "Roadster",
+            "Motorização": "Elétrico",
+            "Lugares": "2"
           },
           "Dimensões": {
-            "Peso": "2075 Kg",
-            "Comprimento": "4689 mm",
-            "Largura": "1893 mm",
-            "Altura": "1609 mm",
-            "Entre-eixos": "2819 mm",
-            "Bitola dianteira": "1616 mm",
-            "Bitola traseira": "1609 mm",
-            "Porta-malas": "455 L"
+            "Comprimento": "4535 mm",
+            "Largura": "1913 mm",
+            "Altura": "1329 mm",
+            "Entre-eixos": "2690 mm"
           },
           "Especificações": {
             "Tração": "Integral sob demanda",
-            "Câmbio": "Automatizado (7 marchas)",
-            "Suspensão Dianteira": "Independente",
-            "Suspensão Traseira": "Independente",
-            "Freio Dianteiro": "Disco ventilado",
-            "Freio Traseiro": "Disco ventilado",
-            "Direção": "Elétrica"
+            "Câmbio": "Automático",
+            "Freio Dianteiro": "Brembo",
+            "Freio Traseiro": "Brembo"
           },
           "Motor Elétrico": {
-            "Potência": "143  cv",
-            "Capacidade": "17.9 kWh",
-            "Torque": "35,7 kgfm",
-            "Autonomia": "30 Km",
-            "Velocidade Máxima": "210 Km/h"
+            "Potência": "510 cv",
+            "Capacidade": "77 kWh",
+            "Torque": "74 kgfm",
+            "Autonomia": "342 Km",
+            "Velocidade Máxima": "200 Km/h",
+            "Potência de recarga": "11 / 150 AC/DC"
+          }
+        },
+        "sourceSite": "Canal VE"
+      },
+      {
+        "id": 22297,
+        "slug": "sealion-7",
+        "name": "BYD Sealion 7",
+        "title": "BYD Sealion 7",
+        "brand": "BYD",
+        "year": "2027",
+        "powertrain": "Elétrico",
+        "bodyType": "SUV",
+        "seats": "5",
+        "traction": "Integral",
+        "transmission": "Automático",
+        "power": "531 cv",
+        "torque": "70 kgfm",
+        "range": "360 Km",
+        "battery": "82.5 kWh",
+        "topSpeed": "215 Km/h",
+        "weight": "2.750 Kg",
+        "trunk": "500 L",
+        "image": "data/images/22297-sealion-7.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/05/BYD-SEALION-7-costas.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-sealion-7/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "BYD Sealion 7",
+            "Ano": "2027",
+            "Carroceria": "SUV",
+            "Motorização": "Elétrico",
+            "Lugares": "5"
           },
-          "Motor Combustão": {
-            "Potência": "252 cv 5250 rpm cv",
-            "Torque": "37,7 Kgfm 1600 rpm kgfm",
-            "Cilindros": "4 em linha",
-            "Cilindrada": "496",
-            "Aspiração": "Turbocompressor",
-            "Alimentação": "Injeção direta e indireta",
-            "Consumo Cidade": "8.6 Km/L",
-            "Consumo Estrada": "8.9 Km/L"
+          "Dimensões": {
+            "Peso": "2.750 Kg",
+            "Comprimento": "4830 mm",
+            "Largura": "1920 mm",
+            "Altura": "1620 mm",
+            "Entre-eixos": "2930 mm",
+            "Porta-malas": "500 L"
+          },
+          "Especificações": {
+            "Tração": "Integral",
+            "Câmbio": "Automático",
+            "Suspensão Dianteira": "Double Wishbone",
+            "Suspensão Traseira": "Multilink",
+            "Freio Dianteiro": "Disco ventilado / Perfurado",
+            "Freio Traseiro": "Disco ventilado",
+            "Direção": "C-EPS"
+          },
+          "Motor Elétrico": {
+            "Potência": "531 cv",
+            "Capacidade": "82.5 kWh",
+            "Torque": "70 kgfm",
+            "Autonomia": "360 Km",
+            "Velocidade Máxima": "215 Km/h",
+            "Potência de recarga": "11 kW / 150 kW AC/DC"
           }
         },
         "sourceSite": "Canal VE"
@@ -360,9 +318,9 @@ window.GUESS_THE_CAR_DATA = {
         17322
       ],
       "2026-12-05": [
-        18668,
-        17246,
-        17259
+        22666,
+        20313,
+        22297
       ],
       "2026-12-06": [
         17241,
@@ -508,6 +466,11 @@ window.GUESS_THE_CAR_DATA = {
         18668,
         17325,
         23122
+      ],
+      "2027-01-04": [
+        205486,
+        18827,
+        18732
       ]
     }
   },
