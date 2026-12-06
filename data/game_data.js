@@ -1,184 +1,166 @@
 // Arquivo gerado automaticamente por scripts/daily_shuffle.py
 window.GUESS_THE_CAR_DATA = {
   "daily": {
-    "date": "2026-12-05",
-    "roundNumber": 28,
-    "updatedAt": "2026-12-05T11:39:56",
+    "date": "2026-12-06",
+    "roundNumber": 29,
+    "updatedAt": "2026-12-06T11:36:38",
     "carsPerDay": 3,
     "totalCatalogCars": 102,
-    "remainingInDeck": 69,
+    "remainingInDeck": 63,
     "todayIds": [
-      22666,
-      20313,
-      22297
+      17259,
+      17242,
+      277887
     ],
     "todayCars": [
       {
-        "id": 22666,
-        "slug": "ora-5",
-        "name": "GWM Ora 5",
-        "title": "GWM Ora 5",
-        "brand": "GWM",
-        "year": "2027",
+        "id": 17259,
+        "slug": "03-gt-bev-63",
+        "name": "ORA 03 GT BEV 63",
+        "title": "ORA 03 GT BEV 63",
+        "brand": "ORA",
+        "year": "2024",
         "powertrain": "Elétrico",
-        "bodyType": "SUV",
+        "bodyType": "Hatch",
+        "seats": "5",
+        "traction": "Dianteira",
+        "transmission": "Automático (1 marcha)",
+        "power": "171  cv",
+        "torque": "25,5  kgfm",
+        "range": "319 Km",
+        "battery": "63 kWh",
+        "topSpeed": "160 Km/h",
+        "weight": "1591 Kg",
+        "trunk": "228 L",
+        "image": "data/images/17259-03-gt-bev-63.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/ora-e.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/ora/tudo-sobre-03-gt-bev-63/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "ORA 03 GT BEV 63",
+            "Ano": "2024",
+            "Carroceria": "Hatchback",
+            "Motorização": "Elétrico",
+            "Lugares": "5",
+            "Plataforma": "LEMON",
+            "Série": "ES11"
+          },
+          "Dimensões": {
+            "Peso": "1591 Kg",
+            "Comprimento": "4254 mm",
+            "Largura": "1848 mm",
+            "Altura": "1603 mm",
+            "Entre-eixos": "2650 mm",
+            "Bitola dianteira": "1593 mm",
+            "Bitola traseira": "1573 mm",
+            "Porta-malas": "228 L"
+          },
+          "Especificações": {
+            "Tração": "Dianteira",
+            "Câmbio": "Automático (1 marcha)",
+            "Suspensão Dianteira": "Independente",
+            "Suspensão Traseira": "Eixo de torção",
+            "Freio Dianteiro": "Disco ventilado",
+            "Freio Traseiro": "Disco sólido",
+            "Direção": "Elétrica"
+          },
+          "Motor Elétrico": {
+            "Potência": "171  cv",
+            "Capacidade": "63 kWh",
+            "Torque": "25,5  kgfm",
+            "Autonomia": "319 Km",
+            "Velocidade Máxima": "160 Km/h",
+            "Potência de recarga": "11/67  AC/DC"
+          }
+        },
+        "sourceSite": "Canal VE"
+      },
+      {
+        "id": 17242,
+        "slug": "dolphin-plus-310",
+        "name": "BYD Dolphin Plus 310",
+        "title": "BYD Dolphin Plus 310",
+        "brand": "BYD",
+        "year": "2024",
+        "powertrain": "Elétrico",
+        "bodyType": "Hatch",
+        "seats": "5",
+        "traction": "Dianteira",
+        "transmission": "Automático (1 marcha)",
+        "power": "204  cv",
+        "torque": "31,6  kgfm",
+        "range": "330 Km",
+        "battery": "60.5 kWh",
+        "topSpeed": "159 Km/h",
+        "weight": "1658 Kg",
+        "trunk": "345 L",
+        "image": "data/images/17242-dolphin-plus-310.webp",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/dolphin-plus-byd-jpg.webp",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-dolphin-plus-310/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "BYD Dolphin Plus 310",
+            "Ano": "2024",
+            "Carroceria": "Hatchback",
+            "Motorização": "Elétrico",
+            "Lugares": "5",
+            "Plataforma": "e-Platform 3.0",
+            "Série": "Ocean"
+          },
+          "Dimensões": {
+            "Peso": "1658 Kg",
+            "Comprimento": "4290 mm",
+            "Largura": "1770 mm",
+            "Altura": "1570 mm",
+            "Entre-eixos": "2700 mm",
+            "Bitola dianteira": "1530 mm",
+            "Bitola traseira": "1530 mm",
+            "Porta-malas": "345 L"
+          },
+          "Especificações": {
+            "Tração": "Dianteira",
+            "Câmbio": "Automático (1 marcha)",
+            "Suspensão Dianteira": "Independente",
+            "Suspensão Traseira": "Independente",
+            "Freio Dianteiro": "Disco ventilado",
+            "Freio Traseiro": "Disco sólido",
+            "Direção": "Elétrica"
+          },
+          "Motor Elétrico": {
+            "Potência": "204  cv",
+            "Capacidade": "60.5 kWh",
+            "Torque": "31,6  kgfm",
+            "Autonomia": "330 Km",
+            "Velocidade Máxima": "159 Km/h",
+            "Potência de recarga": "7 /80  AC/DC"
+          }
+        },
+        "sourceSite": "Canal VE"
+      },
+      {
+        "id": 277887,
+        "slug": "ic-toyota-hilux-cabine-dupla",
+        "name": "Toyota Hilux Cabine Dupla 2.8",
+        "title": "Toyota Hilux Cabine Dupla 2.8 TDI CD SRX Auto 4x4 4wd 2026",
+        "brand": "Toyota",
+        "year": "2026",
+        "powertrain": "Diesel",
+        "bodyType": "Picape",
         "seats": "5",
         "traction": "Dianteira",
         "transmission": "Automático",
         "power": "204 cv",
-        "torque": "26,5 kgfm",
-        "range": "349 Km",
-        "battery": "58.3 kWh",
-        "topSpeed": "170 Km/h",
-        "weight": "1.685 Kg",
-        "trunk": "362 L",
-        "image": "data/images/22666-ora-5.jpg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/06/Ora-5.jpg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/gwm/tudo-sobre-ora-5/",
-        "sections": {
-          "Identificação": {
-            "Fabricante/Modelo": "GWM Ora 5",
-            "Ano": "2027",
-            "Carroceria": "SUV",
-            "Motorização": "Elétrico",
-            "Lugares": "5"
-          },
-          "Dimensões": {
-            "Peso": "1.685 Kg",
-            "Comprimento": "4471 mm",
-            "Largura": "1833 mm",
-            "Altura": "1641 mm",
-            "Entre-eixos": "2720 mm",
-            "Porta-malas": "362 L"
-          },
-          "Especificações": {
-            "Tração": "Dianteira",
-            "Suspensão Dianteira": "McPherson independente",
-            "Suspensão Traseira": "Multi-Link independente",
-            "Freio Dianteiro": "Discos ventilados",
-            "Freio Traseiro": "Discos sólidos"
-          },
-          "Motor Elétrico": {
-            "Potência": "204 cv",
-            "Capacidade": "58.3 kWh",
-            "Torque": "26,5 kgfm",
-            "Autonomia": "349 Km",
-            "Velocidade Máxima": "170 Km/h",
-            "Potência de recarga": "11 kW / 120 kW AC/DC"
-          }
-        },
-        "sourceSite": "Canal VE"
-      },
-      {
-        "id": 20313,
-        "slug": "cyberster",
-        "name": "MG Cyberster",
-        "title": "MG Cyberster",
-        "brand": "MG Motors",
-        "year": "2025",
-        "powertrain": "Elétrico",
-        "bodyType": "Roadster",
-        "seats": "2",
-        "traction": "Integral sob demanda",
-        "transmission": "Automático",
-        "power": "510 cv",
-        "torque": "74 kgfm",
-        "range": "342 Km",
-        "battery": "77 kWh",
-        "topSpeed": "200 Km/h",
-        "weight": "N/I",
+        "torque": "50,9 kgfm",
+        "range": "9,3 km/l",
+        "battery": "N/I",
+        "topSpeed": "N/I",
+        "weight": "2125 Kg",
         "trunk": "N/I",
-        "image": "data/images/20313-cyberster.jpg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/11/mg-cyberster-doors-1.jpg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/mg-motors/tudo-sobre-cyberster/",
-        "sections": {
-          "Identificação": {
-            "Fabricante/Modelo": "MG Cyberster",
-            "Ano": "2025",
-            "Carroceria": "Roadster",
-            "Motorização": "Elétrico",
-            "Lugares": "2"
-          },
-          "Dimensões": {
-            "Comprimento": "4535 mm",
-            "Largura": "1913 mm",
-            "Altura": "1329 mm",
-            "Entre-eixos": "2690 mm"
-          },
-          "Especificações": {
-            "Tração": "Integral sob demanda",
-            "Câmbio": "Automático",
-            "Freio Dianteiro": "Brembo",
-            "Freio Traseiro": "Brembo"
-          },
-          "Motor Elétrico": {
-            "Potência": "510 cv",
-            "Capacidade": "77 kWh",
-            "Torque": "74 kgfm",
-            "Autonomia": "342 Km",
-            "Velocidade Máxima": "200 Km/h",
-            "Potência de recarga": "11 / 150 AC/DC"
-          }
-        },
-        "sourceSite": "Canal VE"
-      },
-      {
-        "id": 22297,
-        "slug": "sealion-7",
-        "name": "BYD Sealion 7",
-        "title": "BYD Sealion 7",
-        "brand": "BYD",
-        "year": "2027",
-        "powertrain": "Elétrico",
-        "bodyType": "SUV",
-        "seats": "5",
-        "traction": "Integral",
-        "transmission": "Automático",
-        "power": "531 cv",
-        "torque": "70 kgfm",
-        "range": "360 Km",
-        "battery": "82.5 kWh",
-        "topSpeed": "215 Km/h",
-        "weight": "2.750 Kg",
-        "trunk": "500 L",
-        "image": "data/images/22297-sealion-7.jpg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/05/BYD-SEALION-7-costas.jpg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-sealion-7/",
-        "sections": {
-          "Identificação": {
-            "Fabricante/Modelo": "BYD Sealion 7",
-            "Ano": "2027",
-            "Carroceria": "SUV",
-            "Motorização": "Elétrico",
-            "Lugares": "5"
-          },
-          "Dimensões": {
-            "Peso": "2.750 Kg",
-            "Comprimento": "4830 mm",
-            "Largura": "1920 mm",
-            "Altura": "1620 mm",
-            "Entre-eixos": "2930 mm",
-            "Porta-malas": "500 L"
-          },
-          "Especificações": {
-            "Tração": "Integral",
-            "Câmbio": "Automático",
-            "Suspensão Dianteira": "Double Wishbone",
-            "Suspensão Traseira": "Multilink",
-            "Freio Dianteiro": "Disco ventilado / Perfurado",
-            "Freio Traseiro": "Disco ventilado",
-            "Direção": "C-EPS"
-          },
-          "Motor Elétrico": {
-            "Potência": "531 cv",
-            "Capacidade": "82.5 kWh",
-            "Torque": "70 kgfm",
-            "Autonomia": "360 Km",
-            "Velocidade Máxima": "215 Km/h",
-            "Potência de recarga": "11 kW / 150 kW AC/DC"
-          }
-        },
-        "sourceSite": "Canal VE"
+        "image": "data/images/ic-217630-toyota-hilux-cabine-dupla.webp",
+        "sourceImageUrl": "https://img1.icarros.com/dbimg/galeriaimgmodelo/0/153568_1.jpg",
+        "sourceUrl": "https://www.icarros.com.br/catalogo/marcas/toyota/hilux-cabine-dupla",
+        "sourceSite": "iCarros",
+        "sections": {}
       }
     ],
     "schedule": {
@@ -323,9 +305,9 @@ window.GUESS_THE_CAR_DATA = {
         22297
       ],
       "2026-12-06": [
-        17241,
-        17302,
-        19937
+        17259,
+        17242,
+        277887
       ],
       "2026-12-07": [
         17325,
@@ -471,6 +453,11 @@ window.GUESS_THE_CAR_DATA = {
         205486,
         18827,
         18732
+      ],
+      "2027-01-05": [
+        17244,
+        18705,
+        18781
       ]
     }
   },
