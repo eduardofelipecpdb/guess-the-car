@@ -1,57 +1,179 @@
 {
-  "date": "2026-12-06",
-  "roundNumber": 29,
-  "updatedAt": "2026-12-06T11:36:38",
+  "date": "2026-12-07",
+  "roundNumber": 30,
+  "updatedAt": "2026-12-07T12:55:53",
   "carsPerDay": 3,
   "totalCatalogCars": 102,
-  "remainingInDeck": 63,
+  "remainingInDeck": 57,
   "todayIds": [
-    17259,
-    17242,
-    277887
+    21724,
+    18074,
+    17273
   ],
   "todayCars": [
     {
-      "id": 17259,
-      "slug": "03-gt-bev-63",
-      "name": "ORA 03 GT BEV 63",
-      "title": "ORA 03 GT BEV 63",
-      "brand": "ORA",
-      "year": "2024",
+      "id": 21724,
+      "slug": "yuan-plus-2027",
+      "name": "BYD Yuan Plus 2027",
+      "title": "BYD Yuan Plus 2027",
+      "brand": "BYD",
+      "year": "2027",
       "powertrain": "Elétrico",
-      "bodyType": "Hatch",
+      "bodyType": "SUV",
       "seats": "5",
-      "traction": "Dianteira",
-      "transmission": "Automático (1 marcha)",
-      "power": "171  cv",
-      "torque": "25,5  kgfm",
-      "range": "319 Km",
-      "battery": "63 kWh",
-      "topSpeed": "160 Km/h",
-      "weight": "1591 Kg",
-      "trunk": "228 L",
-      "image": "data/images/17259-03-gt-bev-63.jpg",
-      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/ora-e.jpg",
-      "sourceUrl": "https://canalve.com.br/ficha-tecnica/ora/tudo-sobre-03-gt-bev-63/",
+      "traction": "Integral (AWD)",
+      "transmission": "Automático",
+      "power": "449 cv",
+      "torque": "57,1 kgfm",
+      "range": "N/I",
+      "battery": "74.88 kWh",
+      "topSpeed": "200 Km/h",
+      "weight": "2520 Kg",
+      "trunk": "490 L",
+      "image": "data/images/21724-yuan-plus-2027.jpg",
+      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/04/yp27.jpg",
+      "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-yuan-plus-2027/",
       "sections": {
         "Identificação": {
-          "Fabricante/Modelo": "ORA 03 GT BEV 63",
-          "Ano": "2024",
-          "Carroceria": "Hatchback",
+          "Fabricante/Modelo": "BYD Yuan Plus 2027",
+          "Ano": "2027",
+          "Carroceria": "SUV",
           "Motorização": "Elétrico",
-          "Lugares": "5",
-          "Plataforma": "LEMON",
-          "Série": "ES11"
+          "Lugares": "5"
         },
         "Dimensões": {
-          "Peso": "1591 Kg",
-          "Comprimento": "4254 mm",
-          "Largura": "1848 mm",
-          "Altura": "1603 mm",
-          "Entre-eixos": "2650 mm",
-          "Bitola dianteira": "1593 mm",
-          "Bitola traseira": "1573 mm",
-          "Porta-malas": "228 L"
+          "Peso": "2520 Kg",
+          "Comprimento": "4455 mm",
+          "Largura": "1875 mm",
+          "Altura": "1615 mm",
+          "Entre-eixos": "2720 mm",
+          "Porta-malas": "490 L"
+        },
+        "Especificações": {
+          "Tração": "Integral (AWD)",
+          "Suspensão Dianteira": "McPherson",
+          "Suspensão Traseira": "Multi-link",
+          "Freio Dianteiro": "Disco ventilado",
+          "Freio Traseiro": "Disco ventilado"
+        },
+        "Motor Elétrico": {
+          "Potência": "449 cv",
+          "Capacidade": "74.88 kWh",
+          "Torque": "57,1 kgfm",
+          "Velocidade Máxima": "200 Km/h",
+          "Potência de recarga": "11 kW / 205 kW AC/DC"
+        }
+      },
+      "sourceSite": "Canal VE"
+    },
+    {
+      "id": 18074,
+      "slug": "xc90-ultimate-t8",
+      "name": "Volvo XC90 Ultimate T8",
+      "title": "Volvo XC90 Ultimate T8",
+      "brand": "Volvo",
+      "year": "2024",
+      "powertrain": "Híbrido Plug-in",
+      "bodyType": "SUV",
+      "seats": "7",
+      "traction": "Integral sob demanda",
+      "transmission": "Automático (8 marchas)",
+      "power": "145  cv",
+      "torque": "31,5 kgfm",
+      "range": "49 Km",
+      "battery": "18.8 kWh",
+      "topSpeed": "180 Km/h",
+      "weight": "2354 Kg",
+      "trunk": "500 L",
+      "image": "data/images/18074-xc90-ultimate-t8.webp",
+      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/volvo-e.webp",
+      "sourceUrl": "https://canalve.com.br/ficha-tecnica/volvo/tudo-sobre-xc90-ultimate-t8/",
+      "sections": {
+        "Identificação": {
+          "Fabricante/Modelo": "Volvo XC90 Ultimate T8",
+          "Ano": "2024",
+          "Carroceria": "SUV",
+          "Motorização": "Híbrido Plug-in",
+          "Lugares": "7",
+          "Plataforma": "SPA"
+        },
+        "Dimensões": {
+          "Peso": "2354 Kg",
+          "Comprimento": "4953 mm",
+          "Largura": "1923 mm",
+          "Altura": "1767 mm",
+          "Entre-eixos": "2984 mm",
+          "Bitola dianteira": "1664 mm",
+          "Bitola traseira": "1667 mm",
+          "Porta-malas": "500 L"
+        },
+        "Especificações": {
+          "Tração": "Integral sob demanda",
+          "Câmbio": "Automático (8 marchas)",
+          "Suspensão Dianteira": "Independente",
+          "Suspensão Traseira": "Independente",
+          "Freio Dianteiro": "Disco ventilado",
+          "Freio Traseiro": "Disco ventilado",
+          "Direção": "Elétrica"
+        },
+        "Motor Elétrico": {
+          "Potência": "145  cv",
+          "Capacidade": "18.8 kWh",
+          "Torque": "31,5 kgfm",
+          "Autonomia": "49 Km",
+          "Velocidade Máxima": "180 Km/h"
+        },
+        "Motor Combustão": {
+          "Potência": "310 cv 6000 rpm cv",
+          "Torque": "40,8 Kgfm 2200 rpm kgfm",
+          "Cilindros": "4 em linha",
+          "Cilindrada": "492",
+          "Aspiração": "Turbocompressor",
+          "Alimentação": "Injeção direta",
+          "Consumo Cidade": "10.3 Km/L",
+          "Consumo Estrada": "10.3 Km/L"
+        }
+      },
+      "sourceSite": "Canal VE"
+    },
+    {
+      "id": 17273,
+      "slug": "kwid-e-tech-intense",
+      "name": "Renault Kwid E-Tech Intense",
+      "title": "Renault Kwid E-Tech Intense",
+      "brand": "Renault",
+      "year": "2023",
+      "powertrain": "Elétrico",
+      "bodyType": "Hatch",
+      "seats": "4",
+      "traction": "Dianteira",
+      "transmission": "Automático (1 marcha)",
+      "power": "65  cv",
+      "torque": "11,5  kgfm",
+      "range": "186 Km",
+      "battery": "26.8 kWh",
+      "topSpeed": "130 Km/h",
+      "weight": "977 Kg",
+      "trunk": "290 L",
+      "image": "data/images/17273-kwid-e-tech-intense.webp",
+      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/renault-kwid-e-tech-c-jpg.webp",
+      "sourceUrl": "https://canalve.com.br/ficha-tecnica/renault/tudo-sobre-kwid-e-tech-intense/",
+      "sections": {
+        "Identificação": {
+          "Fabricante/Modelo": "Renault Kwid E-Tech Intense",
+          "Ano": "2023",
+          "Carroceria": "Hatchback",
+          "Motorização": "Elétrico",
+          "Lugares": "4",
+          "Plataforma": "CMF-A"
+        },
+        "Dimensões": {
+          "Peso": "977 Kg",
+          "Comprimento": "3734 mm",
+          "Largura": "1579 mm",
+          "Altura": "1500 mm",
+          "Entre-eixos": "2423 mm",
+          "Porta-malas": "290 L"
         },
         "Especificações": {
           "Tração": "Dianteira",
@@ -59,106 +181,19 @@
           "Suspensão Dianteira": "Independente",
           "Suspensão Traseira": "Eixo de torção",
           "Freio Dianteiro": "Disco ventilado",
-          "Freio Traseiro": "Disco sólido",
+          "Freio Traseiro": "Tambor",
           "Direção": "Elétrica"
         },
         "Motor Elétrico": {
-          "Potência": "171  cv",
-          "Capacidade": "63 kWh",
-          "Torque": "25,5  kgfm",
-          "Autonomia": "319 Km",
-          "Velocidade Máxima": "160 Km/h",
-          "Potência de recarga": "11/67  AC/DC"
+          "Potência": "65  cv",
+          "Capacidade": "26.8 kWh",
+          "Torque": "11,5  kgfm",
+          "Autonomia": "186 Km",
+          "Velocidade Máxima": "130 Km/h",
+          "Potência de recarga": "7 /30  AC/DC"
         }
       },
       "sourceSite": "Canal VE"
-    },
-    {
-      "id": 17242,
-      "slug": "dolphin-plus-310",
-      "name": "BYD Dolphin Plus 310",
-      "title": "BYD Dolphin Plus 310",
-      "brand": "BYD",
-      "year": "2024",
-      "powertrain": "Elétrico",
-      "bodyType": "Hatch",
-      "seats": "5",
-      "traction": "Dianteira",
-      "transmission": "Automático (1 marcha)",
-      "power": "204  cv",
-      "torque": "31,6  kgfm",
-      "range": "330 Km",
-      "battery": "60.5 kWh",
-      "topSpeed": "159 Km/h",
-      "weight": "1658 Kg",
-      "trunk": "345 L",
-      "image": "data/images/17242-dolphin-plus-310.webp",
-      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/dolphin-plus-byd-jpg.webp",
-      "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-dolphin-plus-310/",
-      "sections": {
-        "Identificação": {
-          "Fabricante/Modelo": "BYD Dolphin Plus 310",
-          "Ano": "2024",
-          "Carroceria": "Hatchback",
-          "Motorização": "Elétrico",
-          "Lugares": "5",
-          "Plataforma": "e-Platform 3.0",
-          "Série": "Ocean"
-        },
-        "Dimensões": {
-          "Peso": "1658 Kg",
-          "Comprimento": "4290 mm",
-          "Largura": "1770 mm",
-          "Altura": "1570 mm",
-          "Entre-eixos": "2700 mm",
-          "Bitola dianteira": "1530 mm",
-          "Bitola traseira": "1530 mm",
-          "Porta-malas": "345 L"
-        },
-        "Especificações": {
-          "Tração": "Dianteira",
-          "Câmbio": "Automático (1 marcha)",
-          "Suspensão Dianteira": "Independente",
-          "Suspensão Traseira": "Independente",
-          "Freio Dianteiro": "Disco ventilado",
-          "Freio Traseiro": "Disco sólido",
-          "Direção": "Elétrica"
-        },
-        "Motor Elétrico": {
-          "Potência": "204  cv",
-          "Capacidade": "60.5 kWh",
-          "Torque": "31,6  kgfm",
-          "Autonomia": "330 Km",
-          "Velocidade Máxima": "159 Km/h",
-          "Potência de recarga": "7 /80  AC/DC"
-        }
-      },
-      "sourceSite": "Canal VE"
-    },
-    {
-      "id": 277887,
-      "slug": "ic-toyota-hilux-cabine-dupla",
-      "name": "Toyota Hilux Cabine Dupla 2.8",
-      "title": "Toyota Hilux Cabine Dupla 2.8 TDI CD SRX Auto 4x4 4wd 2026",
-      "brand": "Toyota",
-      "year": "2026",
-      "powertrain": "Diesel",
-      "bodyType": "Picape",
-      "seats": "5",
-      "traction": "Dianteira",
-      "transmission": "Automático",
-      "power": "204 cv",
-      "torque": "50,9 kgfm",
-      "range": "9,3 km/l",
-      "battery": "N/I",
-      "topSpeed": "N/I",
-      "weight": "2125 Kg",
-      "trunk": "N/I",
-      "image": "data/images/ic-217630-toyota-hilux-cabine-dupla.webp",
-      "sourceImageUrl": "https://img1.icarros.com/dbimg/galeriaimgmodelo/0/153568_1.jpg",
-      "sourceUrl": "https://www.icarros.com.br/catalogo/marcas/toyota/hilux-cabine-dupla",
-      "sourceSite": "iCarros",
-      "sections": {}
     }
   ],
   "schedule": {
@@ -308,9 +343,9 @@
       277887
     ],
     "2026-12-07": [
-      17325,
-      18303,
-      18751
+      21724,
+      18074,
+      17273
     ],
     "2026-12-08": [
       17313,
@@ -456,6 +491,11 @@
       17244,
       18705,
       18781
+    ],
+    "2027-01-06": [
+      17280,
+      17340,
+      17235
     ]
   }
 }
