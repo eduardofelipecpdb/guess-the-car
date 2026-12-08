@@ -1,198 +1,181 @@
 // Arquivo gerado automaticamente por scripts/daily_shuffle.py
 window.GUESS_THE_CAR_DATA = {
   "daily": {
-    "date": "2026-12-07",
-    "roundNumber": 30,
-    "updatedAt": "2026-12-07T12:55:53",
+    "date": "2026-12-08",
+    "roundNumber": 31,
+    "updatedAt": "2026-12-08T14:04:17",
     "carsPerDay": 3,
     "totalCatalogCars": 102,
-    "remainingInDeck": 57,
+    "remainingInDeck": 51,
     "todayIds": [
-      21724,
-      18074,
-      17273
+      17302,
+      222257,
+      17292
     ],
     "todayCars": [
       {
-        "id": 21724,
-        "slug": "yuan-plus-2027",
-        "name": "BYD Yuan Plus 2027",
-        "title": "BYD Yuan Plus 2027",
-        "brand": "BYD",
-        "year": "2027",
-        "powertrain": "Elétrico",
+        "id": 17302,
+        "slug": "niro-sx-1-6-prestige",
+        "name": "Kia Niro SX 1.6 Prestige",
+        "title": "Kia Niro SX 1.6 Prestige",
+        "brand": "KIA",
+        "year": "2024",
+        "powertrain": "Híbrido",
         "bodyType": "SUV",
         "seats": "5",
-        "traction": "Integral (AWD)",
-        "transmission": "Automático",
-        "power": "449 cv",
-        "torque": "57,1 kgfm",
-        "range": "N/I",
-        "battery": "74.88 kWh",
-        "topSpeed": "200 Km/h",
-        "weight": "2520 Kg",
-        "trunk": "490 L",
-        "image": "data/images/21724-yuan-plus-2027.jpg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/04/yp27.jpg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-yuan-plus-2027/",
+        "traction": "Dianteira",
+        "transmission": "Automatizado (6 marchas)",
+        "power": "44  cv",
+        "torque": "17,3  kgfm",
+        "range": "832 Km",
+        "battery": "1.56 kWh",
+        "topSpeed": "175 Km/h",
+        "weight": "1394 Kg",
+        "trunk": "425 L",
+        "image": "data/images/17302-niro-sx-1-6-prestige.png",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/image-1.png",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/kia/tudo-sobre-niro-sx-1-6-prestige/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "BYD Yuan Plus 2027",
-            "Ano": "2027",
-            "Carroceria": "SUV",
-            "Motorização": "Elétrico",
-            "Lugares": "5"
-          },
-          "Dimensões": {
-            "Peso": "2520 Kg",
-            "Comprimento": "4455 mm",
-            "Largura": "1875 mm",
-            "Altura": "1615 mm",
-            "Entre-eixos": "2720 mm",
-            "Porta-malas": "490 L"
-          },
-          "Especificações": {
-            "Tração": "Integral (AWD)",
-            "Suspensão Dianteira": "McPherson",
-            "Suspensão Traseira": "Multi-link",
-            "Freio Dianteiro": "Disco ventilado",
-            "Freio Traseiro": "Disco ventilado"
-          },
-          "Motor Elétrico": {
-            "Potência": "449 cv",
-            "Capacidade": "74.88 kWh",
-            "Torque": "57,1 kgfm",
-            "Velocidade Máxima": "200 Km/h",
-            "Potência de recarga": "11 kW / 205 kW AC/DC"
-          }
-        },
-        "sourceSite": "Canal VE"
-      },
-      {
-        "id": 18074,
-        "slug": "xc90-ultimate-t8",
-        "name": "Volvo XC90 Ultimate T8",
-        "title": "Volvo XC90 Ultimate T8",
-        "brand": "Volvo",
-        "year": "2024",
-        "powertrain": "Híbrido Plug-in",
-        "bodyType": "SUV",
-        "seats": "7",
-        "traction": "Integral sob demanda",
-        "transmission": "Automático (8 marchas)",
-        "power": "145  cv",
-        "torque": "31,5 kgfm",
-        "range": "49 Km",
-        "battery": "18.8 kWh",
-        "topSpeed": "180 Km/h",
-        "weight": "2354 Kg",
-        "trunk": "500 L",
-        "image": "data/images/18074-xc90-ultimate-t8.webp",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/volvo-e.webp",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/volvo/tudo-sobre-xc90-ultimate-t8/",
-        "sections": {
-          "Identificação": {
-            "Fabricante/Modelo": "Volvo XC90 Ultimate T8",
+            "Fabricante/Modelo": "Kia Niro SX 1.6 Prestige",
             "Ano": "2024",
             "Carroceria": "SUV",
-            "Motorização": "Híbrido Plug-in",
-            "Lugares": "7",
-            "Plataforma": "SPA"
+            "Motorização": "Híbrido",
+            "Lugares": "5",
+            "Plataforma": "K3",
+            "Série": "SG2"
           },
           "Dimensões": {
-            "Peso": "2354 Kg",
-            "Comprimento": "4953 mm",
-            "Largura": "1923 mm",
-            "Altura": "1767 mm",
-            "Entre-eixos": "2984 mm",
-            "Bitola dianteira": "1664 mm",
-            "Bitola traseira": "1667 mm",
-            "Porta-malas": "500 L"
-          },
-          "Especificações": {
-            "Tração": "Integral sob demanda",
-            "Câmbio": "Automático (8 marchas)",
-            "Suspensão Dianteira": "Independente",
-            "Suspensão Traseira": "Independente",
-            "Freio Dianteiro": "Disco ventilado",
-            "Freio Traseiro": "Disco ventilado",
-            "Direção": "Elétrica"
-          },
-          "Motor Elétrico": {
-            "Potência": "145  cv",
-            "Capacidade": "18.8 kWh",
-            "Torque": "31,5 kgfm",
-            "Autonomia": "49 Km",
-            "Velocidade Máxima": "180 Km/h"
-          },
-          "Motor Combustão": {
-            "Potência": "310 cv 6000 rpm cv",
-            "Torque": "40,8 Kgfm 2200 rpm kgfm",
-            "Cilindros": "4 em linha",
-            "Cilindrada": "492",
-            "Aspiração": "Turbocompressor",
-            "Alimentação": "Injeção direta",
-            "Consumo Cidade": "10.3 Km/L",
-            "Consumo Estrada": "10.3 Km/L"
-          }
-        },
-        "sourceSite": "Canal VE"
-      },
-      {
-        "id": 17273,
-        "slug": "kwid-e-tech-intense",
-        "name": "Renault Kwid E-Tech Intense",
-        "title": "Renault Kwid E-Tech Intense",
-        "brand": "Renault",
-        "year": "2023",
-        "powertrain": "Elétrico",
-        "bodyType": "Hatch",
-        "seats": "4",
-        "traction": "Dianteira",
-        "transmission": "Automático (1 marcha)",
-        "power": "65  cv",
-        "torque": "11,5  kgfm",
-        "range": "186 Km",
-        "battery": "26.8 kWh",
-        "topSpeed": "130 Km/h",
-        "weight": "977 Kg",
-        "trunk": "290 L",
-        "image": "data/images/17273-kwid-e-tech-intense.webp",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/renault-kwid-e-tech-c-jpg.webp",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/renault/tudo-sobre-kwid-e-tech-intense/",
-        "sections": {
-          "Identificação": {
-            "Fabricante/Modelo": "Renault Kwid E-Tech Intense",
-            "Ano": "2023",
-            "Carroceria": "Hatchback",
-            "Motorização": "Elétrico",
-            "Lugares": "4",
-            "Plataforma": "CMF-A"
-          },
-          "Dimensões": {
-            "Peso": "977 Kg",
-            "Comprimento": "3734 mm",
-            "Largura": "1579 mm",
-            "Altura": "1500 mm",
-            "Entre-eixos": "2423 mm",
-            "Porta-malas": "290 L"
+            "Peso": "1394 Kg",
+            "Comprimento": "4420 mm",
+            "Largura": "1825 mm",
+            "Altura": "1545 mm",
+            "Entre-eixos": "2720 mm",
+            "Bitola dianteira": "1573 mm",
+            "Bitola traseira": "1585 mm",
+            "Porta-malas": "425 L"
           },
           "Especificações": {
             "Tração": "Dianteira",
-            "Câmbio": "Automático (1 marcha)",
+            "Câmbio": "Automatizado (6 marchas)",
             "Suspensão Dianteira": "Independente",
-            "Suspensão Traseira": "Eixo de torção",
+            "Suspensão Traseira": "Independente",
             "Freio Dianteiro": "Disco ventilado",
-            "Freio Traseiro": "Tambor",
+            "Freio Traseiro": "Disco sólido",
             "Direção": "Elétrica"
           },
           "Motor Elétrico": {
-            "Potência": "65  cv",
-            "Capacidade": "26.8 kWh",
-            "Torque": "11,5  kgfm",
-            "Autonomia": "186 Km",
-            "Velocidade Máxima": "130 Km/h",
-            "Potência de recarga": "7 /30  AC/DC"
+            "Potência": "44  cv",
+            "Capacidade": "1.56 kWh",
+            "Torque": "17,3  kgfm",
+            "Autonomia": "832 Km",
+            "Velocidade Máxima": "175 Km/h"
+          },
+          "Motor Combustão": {
+            "Potência": "105 cv 5700 rpm cv",
+            "Torque": "14,7 Kgfm 4000 rpm kgfm",
+            "Cilindros": "4 em linha",
+            "Cilindrada": "395",
+            "Aspiração": "Aspirado naturalmente",
+            "Alimentação": "Injeção direta",
+            "Consumo Cidade": "19.8 Km/L",
+            "Consumo Estrada": "18.7 Km/L"
+          }
+        },
+        "sourceSite": "Canal VE"
+      },
+      {
+        "id": 222257,
+        "slug": "ic-volkswagen-jetta",
+        "name": "Volkswagen Jetta 2.0 350 TSI",
+        "title": "Volkswagen Jetta 2.0 350 TSI GLI DSG 2026",
+        "brand": "Volkswagen",
+        "year": "2026",
+        "powertrain": "Combustão (Gasolina)",
+        "bodyType": "Sedã",
+        "seats": "5",
+        "traction": "Dianteira",
+        "transmission": "Automático",
+        "power": "231 cv",
+        "torque": "35,7 kgfm",
+        "range": "9,9 km/l",
+        "battery": "N/I",
+        "topSpeed": "249 Km/h",
+        "weight": "1476 Kg",
+        "trunk": "510 L",
+        "image": "data/images/ic-239575-volkswagen-jetta.jpg",
+        "sourceImageUrl": "https://img0.icarros.com/dbimg/galeriaimgmodelo/0/152561_1.jpg",
+        "sourceUrl": "https://www.icarros.com.br/catalogo/marcas/volkswagen/jetta",
+        "sourceSite": "iCarros",
+        "sections": {}
+      },
+      {
+        "id": 17292,
+        "slug": "civic-hybrid-touring",
+        "name": "Honda Civic Hybrid Touring",
+        "title": "Honda Civic Hybrid Touring",
+        "brand": "Honda",
+        "year": "2024",
+        "powertrain": "Híbrido",
+        "bodyType": "Sedã",
+        "seats": "5",
+        "traction": "Dianteira",
+        "transmission": "CVT (1 marcha)",
+        "power": "184 cv",
+        "torque": "32,1  kgfm",
+        "range": "732 Km",
+        "battery": "1.05 kWh",
+        "topSpeed": "180 Km/h",
+        "weight": "1449 Kg",
+        "trunk": "495 L",
+        "image": "data/images/17292-civic-hybrid-touring.webp",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/honda-civid-hibrido-jpg.webp",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/honda/tudo-sobre-civic-hybrid-touring/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "Honda Civic Hybrid Touring",
+            "Ano": "2024",
+            "Carroceria": "Sedã",
+            "Motorização": "Híbrido",
+            "Lugares": "5",
+            "Plataforma": "Honda Architecture"
+          },
+          "Dimensões": {
+            "Peso": "1449 Kg",
+            "Comprimento": "4679 mm",
+            "Largura": "1802 mm",
+            "Altura": "1432 mm",
+            "Entre-eixos": "2735 mm",
+            "Bitola dianteira": "1543 mm",
+            "Bitola traseira": "1569 mm",
+            "Porta-malas": "495 L"
+          },
+          "Especificações": {
+            "Tração": "Dianteira",
+            "Câmbio": "CVT (1 marcha)",
+            "Suspensão Dianteira": "Independente",
+            "Suspensão Traseira": "Independente",
+            "Freio Dianteiro": "Disco ventilado",
+            "Freio Traseiro": "Disco sólido",
+            "Direção": "Elétrica"
+          },
+          "Motor Elétrico": {
+            "Potência": "184 cv",
+            "Capacidade": "1.05 kWh",
+            "Torque": "32,1  kgfm",
+            "Autonomia": "732 Km",
+            "Velocidade Máxima": "180 Km/h",
+            "Potência de recarga": "7,8  AC/DC"
+          },
+          "Motor Combustão": {
+            "Potência": "143 cv 6000 rpm cv",
+            "Torque": "19,1 Kgfm 4500 rpm kgfm",
+            "Cilindros": "4 em linha",
+            "Cilindrada": "498",
+            "Aspiração": "Aspirado naturalmente",
+            "Alimentação": "Injeção direta",
+            "Consumo Cidade": "18.3 Km/L",
+            "Consumo Estrada": "15.9 Km/L"
           }
         },
         "sourceSite": "Canal VE"
@@ -350,9 +333,9 @@ window.GUESS_THE_CAR_DATA = {
         17273
       ],
       "2026-12-08": [
-        17313,
-        19830,
-        17248
+        17302,
+        222257,
+        17292
       ],
       "2026-12-09": [
         17301,
@@ -498,6 +481,11 @@ window.GUESS_THE_CAR_DATA = {
         17280,
         17340,
         17235
+      ],
+      "2027-01-07": [
+        17301,
+        147796,
+        149061
       ]
     }
   },
