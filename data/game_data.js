@@ -1,61 +1,133 @@
 // Arquivo gerado automaticamente por scripts/daily_shuffle.py
 window.GUESS_THE_CAR_DATA = {
   "daily": {
-    "date": "2026-12-09",
-    "roundNumber": 32,
-    "updatedAt": "2026-12-09T16:11:52",
+    "date": "2026-12-10",
+    "roundNumber": 33,
+    "updatedAt": "2026-12-10T17:53:18",
     "carsPerDay": 3,
     "totalCatalogCars": 102,
-    "remainingInDeck": 45,
+    "remainingInDeck": 39,
     "todayIds": [
-      18333,
-      148669,
-      233798
+      17313,
+      17243,
+      21263
     ],
     "todayCars": [
       {
-        "id": 18333,
-        "slug": "tan",
-        "name": "BYD Tan",
-        "title": "BYD Tan",
-        "brand": "BYD",
-        "year": "2025",
-        "powertrain": "Elétrico",
+        "id": 17313,
+        "slug": "nx-350h-f-sport-2-5",
+        "name": "Lexus NX 350h F-Sport 2.5",
+        "title": "Lexus NX 350h F-Sport 2.5",
+        "brand": "Lexus",
+        "year": "2024",
+        "powertrain": "Híbrido",
         "bodyType": "SUV",
-        "seats": "7",
+        "seats": "5",
         "traction": "Integral sob demanda",
-        "transmission": "Automático (1 marcha)",
-        "power": "517 cv",
-        "torque": "71,4 kgfm",
-        "range": "430 Km",
-        "battery": "108.8 kWh",
-        "topSpeed": "190 Km/h",
-        "weight": "2630 Kg",
-        "trunk": "600 L",
-        "image": "data/images/18333-tan.png",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/07/byd-e-.png",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-tan/",
+        "transmission": "CVT (6 marchas)",
+        "power": "182/54 cv",
+        "torque": "27 /12,1 kgfm",
+        "range": "842 Km",
+        "battery": "1.6 kWh",
+        "topSpeed": "200 Km/h",
+        "weight": "1860 Kg",
+        "trunk": "521 L",
+        "image": "data/images/17313-nx-350h-f-sport-2-5.webp",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/lexus-nx-350h-fsport.webp",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/lexus/tudo-sobre-nx-350h-f-sport-2-5/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "BYD Tan",
-            "Ano": "2025",
+            "Fabricante/Modelo": "Lexus NX 350h F-Sport 2.5",
+            "Ano": "2024",
             "Carroceria": "SUV",
-            "Motorização": "Elétrico",
-            "Lugares": "7",
-            "Série": "Dynasty"
+            "Motorização": "Híbrido",
+            "Lugares": "5",
+            "Plataforma": "TNGA",
+            "Série": "AZ20"
           },
           "Dimensões": {
-            "Peso": "2630 Kg",
-            "Comprimento": "4970 mm",
-            "Largura": "1955 mm",
-            "Altura": "1745 mm",
-            "Entre-eixos": "2820 mm",
-            "Bitola dianteira": "1650 mm",
-            "Bitola traseira": "1630 mm",
-            "Porta-malas": "600 L"
+            "Peso": "1860 Kg",
+            "Comprimento": "4660 mm",
+            "Largura": "1865 mm",
+            "Altura": "1671 mm",
+            "Entre-eixos": "2690 mm",
+            "Bitola dianteira": "1605 mm",
+            "Bitola traseira": "1625 mm",
+            "Porta-malas": "521 L"
           },
           "Especificações": {
             "Tração": "Integral sob demanda",
+            "Câmbio": "CVT (6 marchas)",
+            "Suspensão Dianteira": "Independente",
+            "Suspensão Traseira": "Independente",
+            "Freio Dianteiro": "Disco ventilado",
+            "Freio Traseiro": "Disco ventilado",
+            "Direção": "Elétrica"
+          },
+          "Motor Elétrico": {
+            "Potência": "182/54 cv",
+            "Capacidade": "1.6 kWh",
+            "Torque": "27 /12,1 kgfm",
+            "Autonomia": "842 Km",
+            "Velocidade Máxima": "200 Km/h"
+          },
+          "Motor Combustão": {
+            "Potência": "192 cv 6000 rpm cv",
+            "Torque": "22,1 Kgfm 5200 rpm kgfm",
+            "Cilindros": "4 em linha",
+            "Cilindrada": "622",
+            "Aspiração": "Aspirado naturalmente",
+            "Alimentação": "Injeção direta e indireta",
+            "Transmissão": "Integral sob demanda",
+            "Consumo Cidade": "15.7 Km/L",
+            "Consumo Estrada": "13.8 Km/L"
+          }
+        },
+        "sourceSite": "Canal VE"
+      },
+      {
+        "id": 17243,
+        "slug": "seal-awd-gs",
+        "name": "BYD Seal AWD GS",
+        "title": "BYD Seal AWD GS",
+        "brand": "BYD",
+        "year": "2024",
+        "powertrain": "Elétrico",
+        "bodyType": "Sedã",
+        "seats": "5",
+        "traction": "4x4",
+        "transmission": "Automático (1 marcha)",
+        "power": "218 /313 cv",
+        "torque": "23,4/36,7 kgfm",
+        "range": "372 Km",
+        "battery": "82.5 kWh",
+        "topSpeed": "180 Km/h",
+        "weight": "2815 Kg",
+        "trunk": "400 L",
+        "image": "data/images/17243-seal-awd-gs.webp",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/BYD_Seal_RDUR0151xxx-jpg.webp",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-seal-awd-gs/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "BYD Seal AWD GS",
+            "Ano": "2024",
+            "Carroceria": "Sedã",
+            "Lugares": "5",
+            "Plataforma": "e-Platform 3.0",
+            "Série": "Ocean"
+          },
+          "Dimensões": {
+            "Peso": "2815 Kg",
+            "Comprimento": "4800 mm",
+            "Largura": "1875 mm",
+            "Altura": "1460 mm",
+            "Entre-eixos": "2920 mm",
+            "Bitola dianteira": "1620 mm",
+            "Bitola traseira": "1625 mm",
+            "Porta-malas": "400 L"
+          },
+          "Especificações": {
+            "Tração": "4x4",
             "Câmbio": "Automático (1 marcha)",
             "Suspensão Dianteira": "Independente",
             "Suspensão Traseira": "Independente",
@@ -64,64 +136,65 @@ window.GUESS_THE_CAR_DATA = {
             "Direção": "Elétrica"
           },
           "Motor Elétrico": {
-            "Potência": "517 cv",
-            "Capacidade": "108.8 kWh",
-            "Torque": "71,4 kgfm",
-            "Autonomia": "430 Km",
-            "Velocidade Máxima": "190 Km/h"
+            "Potência": "218 /313 cv",
+            "Capacidade": "82.5 kWh",
+            "Torque": "23,4/36,7 kgfm",
+            "Autonomia": "372 Km",
+            "Velocidade Máxima": "180 Km/h"
           }
         },
         "sourceSite": "Canal VE"
       },
       {
-        "id": 148669,
-        "slug": "cnw-48669-gac-aion-ut-elite",
-        "name": "GAC Aion UT Elite",
-        "title": "GAC Aion UT Elite",
-        "brand": "GAC",
-        "year": "2027",
-        "powertrain": "Elétrico",
-        "bodyType": "Hatch",
-        "seats": "5",
-        "traction": "Dianteira",
-        "transmission": "Automático",
-        "power": "136 cv",
-        "torque": "21,4 kgfm",
-        "range": "350 km",
-        "battery": "44 kWh",
-        "topSpeed": "150 km/h",
-        "weight": "1510 Kg",
-        "trunk": "440 L",
-        "image": "data/images/cnw-48669-gac-aion-ut-elite.jpg",
-        "sourceImageUrl": "https://www.carrosnaweb.com.br/imagensbd007/Aion-UT-2026-1.jpg",
-        "sourceUrl": "https://www.carrosnaweb.com.br/fichadetalhe.asp?codigo=48669",
-        "sourceSite": "Carros na Web",
-        "sections": {}
-      },
-      {
-        "id": 233798,
-        "slug": "ic-volkswagen-golf",
-        "name": "Volkswagen Golf 2.0 TSI GTI",
-        "title": "Volkswagen Golf 2.0 TSI GTI DSG 2026",
-        "brand": "Volkswagen",
+        "id": 21263,
+        "slug": "captiva-ev",
+        "name": "Chevrolet Captiva EV",
+        "title": "Chevrolet Captiva EV",
+        "brand": "Chevrolet",
         "year": "2026",
-        "powertrain": "Combustão (Gasolina)",
-        "bodyType": "Hatch",
+        "powertrain": "Elétrico",
+        "bodyType": "SUV",
         "seats": "5",
         "traction": "Dianteira",
         "transmission": "Automático",
-        "power": "245 cv",
-        "torque": "37,7 kgfm",
-        "range": "N/I",
-        "battery": "N/I",
+        "power": "201 cv",
+        "torque": "31,6 kgfm",
+        "range": "304 Km",
+        "battery": "60 kWh",
         "topSpeed": "N/I",
-        "weight": "1460 Kg",
-        "trunk": "374 L",
-        "image": "data/images/ic-235198-volkswagen-golf.webp",
-        "sourceImageUrl": "https://img1.icarros.com/dbimg/galeriaimgmodelo/0/151536_1.jpg",
-        "sourceUrl": "https://www.icarros.com.br/catalogo/marcas/volkswagen/golf",
-        "sourceSite": "iCarros",
-        "sections": {}
+        "weight": "N/I",
+        "trunk": "400 L",
+        "image": "data/images/21263-captiva-ev.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/02/GM_CaptivaEV_04_0004.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/chevrolet/tudo-sobre-captiva-ev/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "Chevrolet Captiva EV",
+            "Ano": "2026",
+            "Carroceria": "SUV",
+            "Motorização": "Elétrico",
+            "Lugares": "5"
+          },
+          "Dimensões": {
+            "Comprimento": "4740 mm",
+            "Largura": "1.980 mm",
+            "Altura": "1.650 mm",
+            "Entre-eixos": "2.800 mm",
+            "Porta-malas": "400 L"
+          },
+          "Especificações": {
+            "Tração": "Dianteira",
+            "Câmbio": "Automático"
+          },
+          "Motor Elétrico": {
+            "Potência": "201 cv",
+            "Capacidade": "60 kWh",
+            "Torque": "31,6 kgfm",
+            "Autonomia": "304 Km",
+            "Potência de recarga": "6,6 kW / 120 kW AC/DC"
+          }
+        },
+        "sourceSite": "Canal VE"
       }
     ],
     "schedule": {
@@ -286,9 +359,9 @@ window.GUESS_THE_CAR_DATA = {
         233798
       ],
       "2026-12-10": [
-        17318,
-        21722,
-        17302
+        17313,
+        17243,
+        21263
       ],
       "2026-12-11": [
         17336,
@@ -434,6 +507,11 @@ window.GUESS_THE_CAR_DATA = {
         17315,
         18751,
         17319
+      ],
+      "2027-01-09": [
+        17303,
+        239652,
+        20322
       ]
     }
   },
