@@ -1,195 +1,153 @@
 {
-  "date": "2026-12-10",
-  "roundNumber": 33,
-  "updatedAt": "2026-12-10T17:53:18",
+  "date": "2026-12-11",
+  "roundNumber": 34,
+  "updatedAt": "2026-12-11T19:12:07",
   "carsPerDay": 3,
   "totalCatalogCars": 102,
-  "remainingInDeck": 39,
+  "remainingInDeck": 33,
   "todayIds": [
-    17313,
-    17243,
-    21263
+    147777,
+    18726,
+    19744
   ],
   "todayCars": [
     {
-      "id": 17313,
-      "slug": "nx-350h-f-sport-2-5",
-      "name": "Lexus NX 350h F-Sport 2.5",
-      "title": "Lexus NX 350h F-Sport 2.5",
-      "brand": "Lexus",
-      "year": "2024",
-      "powertrain": "Híbrido",
-      "bodyType": "SUV",
-      "seats": "5",
-      "traction": "Integral sob demanda",
-      "transmission": "CVT (6 marchas)",
-      "power": "182/54 cv",
-      "torque": "27 /12,1 kgfm",
-      "range": "842 Km",
-      "battery": "1.6 kWh",
-      "topSpeed": "200 Km/h",
-      "weight": "1860 Kg",
-      "trunk": "521 L",
-      "image": "data/images/17313-nx-350h-f-sport-2-5.webp",
-      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/lexus-nx-350h-fsport.webp",
-      "sourceUrl": "https://canalve.com.br/ficha-tecnica/lexus/tudo-sobre-nx-350h-f-sport-2-5/",
-      "sections": {
-        "Identificação": {
-          "Fabricante/Modelo": "Lexus NX 350h F-Sport 2.5",
-          "Ano": "2024",
-          "Carroceria": "SUV",
-          "Motorização": "Híbrido",
-          "Lugares": "5",
-          "Plataforma": "TNGA",
-          "Série": "AZ20"
-        },
-        "Dimensões": {
-          "Peso": "1860 Kg",
-          "Comprimento": "4660 mm",
-          "Largura": "1865 mm",
-          "Altura": "1671 mm",
-          "Entre-eixos": "2690 mm",
-          "Bitola dianteira": "1605 mm",
-          "Bitola traseira": "1625 mm",
-          "Porta-malas": "521 L"
-        },
-        "Especificações": {
-          "Tração": "Integral sob demanda",
-          "Câmbio": "CVT (6 marchas)",
-          "Suspensão Dianteira": "Independente",
-          "Suspensão Traseira": "Independente",
-          "Freio Dianteiro": "Disco ventilado",
-          "Freio Traseiro": "Disco ventilado",
-          "Direção": "Elétrica"
-        },
-        "Motor Elétrico": {
-          "Potência": "182/54 cv",
-          "Capacidade": "1.6 kWh",
-          "Torque": "27 /12,1 kgfm",
-          "Autonomia": "842 Km",
-          "Velocidade Máxima": "200 Km/h"
-        },
-        "Motor Combustão": {
-          "Potência": "192 cv 6000 rpm cv",
-          "Torque": "22,1 Kgfm 5200 rpm kgfm",
-          "Cilindros": "4 em linha",
-          "Cilindrada": "622",
-          "Aspiração": "Aspirado naturalmente",
-          "Alimentação": "Injeção direta e indireta",
-          "Transmissão": "Integral sob demanda",
-          "Consumo Cidade": "15.7 Km/L",
-          "Consumo Estrada": "13.8 Km/L"
-        }
-      },
-      "sourceSite": "Canal VE"
-    },
-    {
-      "id": 17243,
-      "slug": "seal-awd-gs",
-      "name": "BYD Seal AWD GS",
-      "title": "BYD Seal AWD GS",
-      "brand": "BYD",
-      "year": "2024",
-      "powertrain": "Elétrico",
-      "bodyType": "Sedã",
-      "seats": "5",
-      "traction": "4x4",
-      "transmission": "Automático (1 marcha)",
-      "power": "218 /313 cv",
-      "torque": "23,4/36,7 kgfm",
-      "range": "372 Km",
-      "battery": "82.5 kWh",
-      "topSpeed": "180 Km/h",
-      "weight": "2815 Kg",
-      "trunk": "400 L",
-      "image": "data/images/17243-seal-awd-gs.webp",
-      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/BYD_Seal_RDUR0151xxx-jpg.webp",
-      "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-seal-awd-gs/",
-      "sections": {
-        "Identificação": {
-          "Fabricante/Modelo": "BYD Seal AWD GS",
-          "Ano": "2024",
-          "Carroceria": "Sedã",
-          "Lugares": "5",
-          "Plataforma": "e-Platform 3.0",
-          "Série": "Ocean"
-        },
-        "Dimensões": {
-          "Peso": "2815 Kg",
-          "Comprimento": "4800 mm",
-          "Largura": "1875 mm",
-          "Altura": "1460 mm",
-          "Entre-eixos": "2920 mm",
-          "Bitola dianteira": "1620 mm",
-          "Bitola traseira": "1625 mm",
-          "Porta-malas": "400 L"
-        },
-        "Especificações": {
-          "Tração": "4x4",
-          "Câmbio": "Automático (1 marcha)",
-          "Suspensão Dianteira": "Independente",
-          "Suspensão Traseira": "Independente",
-          "Freio Dianteiro": "Disco ventilado",
-          "Freio Traseiro": "Disco ventilado",
-          "Direção": "Elétrica"
-        },
-        "Motor Elétrico": {
-          "Potência": "218 /313 cv",
-          "Capacidade": "82.5 kWh",
-          "Torque": "23,4/36,7 kgfm",
-          "Autonomia": "372 Km",
-          "Velocidade Máxima": "180 Km/h"
-        }
-      },
-      "sourceSite": "Canal VE"
-    },
-    {
-      "id": 21263,
-      "slug": "captiva-ev",
-      "name": "Chevrolet Captiva EV",
-      "title": "Chevrolet Captiva EV",
-      "brand": "Chevrolet",
-      "year": "2026",
+      "id": 147777,
+      "slug": "cnw-47777-dongfeng-vigo-urban-plus",
+      "name": "Dongfeng Vigo Urban Plus",
+      "title": "Dongfeng Vigo Urban Plus",
+      "brand": "Dongfeng",
+      "year": "2027",
       "powertrain": "Elétrico",
       "bodyType": "SUV",
       "seats": "5",
       "traction": "Dianteira",
       "transmission": "Automático",
-      "power": "201 cv",
-      "torque": "31,6 kgfm",
-      "range": "304 Km",
-      "battery": "60 kWh",
-      "topSpeed": "N/I",
-      "weight": "N/I",
-      "trunk": "400 L",
-      "image": "data/images/21263-captiva-ev.jpg",
-      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/02/GM_CaptivaEV_04_0004.jpg",
-      "sourceUrl": "https://canalve.com.br/ficha-tecnica/chevrolet/tudo-sobre-captiva-ev/",
+      "power": "95 cv",
+      "torque": "16,3 kgfm",
+      "range": "300 km",
+      "battery": "42 kWh",
+      "topSpeed": "140 km/h",
+      "weight": "1380 Kg",
+      "trunk": "326 L",
+      "image": "data/images/cnw-47777-dongfeng-vigo-urban-plus.jpg",
+      "sourceImageUrl": "https://www.carrosnaweb.com.br/imagensbd007/Vigo-2026-1.jpg",
+      "sourceUrl": "https://www.carrosnaweb.com.br/fichadetalhe.asp?codigo=47777",
+      "sourceSite": "Carros na Web",
+      "sections": {}
+    },
+    {
+      "id": 18726,
+      "slug": "8-pro-phev",
+      "name": "Caoa Chery Tiggo 8 Pro PHEV",
+      "title": "Tiggo 8 Pro PHEV",
+      "brand": "Caoa Chery",
+      "year": "2025",
+      "powertrain": "Híbrido Plug-in",
+      "bodyType": "SUV",
+      "seats": "7",
+      "traction": "Dianteira",
+      "transmission": "CVT de 1 marcha",
+      "power": "317 cv",
+      "torque": "56,6 kgfm kgfm",
+      "range": "54 Km",
+      "battery": "19.3 kWh",
+      "topSpeed": "180 Km/h",
+      "weight": "1829 Kg",
+      "trunk": "889 L",
+      "image": "data/images/18726-8-pro-phev.jpg",
+      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/08/tiggo-8-pro-phev.jpg",
+      "sourceUrl": "https://canalve.com.br/ficha-tecnica/caoa-chery/tudo-sobre-8-pro-phev/",
       "sections": {
         "Identificação": {
-          "Fabricante/Modelo": "Chevrolet Captiva EV",
-          "Ano": "2026",
+          "Fabricante/Modelo": "Tiggo 8 Pro PHEV",
+          "Ano": "2025",
           "Carroceria": "SUV",
+          "Lugares": "7",
+          "Plataforma": "T1X"
+        },
+        "Dimensões": {
+          "Peso": "1829 Kg",
+          "Comprimento": "4722 mm",
+          "Largura": "1860 mm",
+          "Altura": "1747 mm",
+          "Entre-eixos": "2710 mm",
+          "Porta-malas": "889 L"
+        },
+        "Especificações": {
+          "Tração": "Dianteira",
+          "Câmbio": "CVT de 1 marcha",
+          "Suspensão Dianteira": "Independente, McPherson",
+          "Suspensão Traseira": "Independente,  multibraço",
+          "Freio Dianteiro": "Disco ventilado",
+          "Freio Traseiro": "Disco sólido",
+          "Direção": "Elétrica"
+        },
+        "Motor Elétrico": {
+          "Potência": "317 cv",
+          "Capacidade": "19.3 kWh",
+          "Torque": "56,6 kgfm kgfm",
+          "Autonomia": "54 Km",
+          "Velocidade Máxima": "180 Km/h"
+        },
+        "Motor Combustão": {
+          "Potência": "147 cv",
+          "Torque": "22,5 kgfm kgfm",
+          "Cilindros": "4 em linha",
+          "Cilindrada": "375",
+          "Aspiração": "Turbocompressor",
+          "Alimentação": "Injeção multiponto",
+          "Consumo Cidade": "11 Km/L",
+          "Consumo Estrada": "10.9 Km/L"
+        }
+      },
+      "sourceSite": "Canal VE"
+    },
+    {
+      "id": 19744,
+      "slug": "sq6-sportback-e-tron",
+      "name": "Audi SQ6 Sportback e-tron",
+      "title": "Audi SQ6 Sportback e-tron",
+      "brand": "Audi",
+      "year": "2025",
+      "powertrain": "Elétrico",
+      "bodyType": "Sedã",
+      "seats": "5",
+      "traction": "N/I",
+      "transmission": "Automático",
+      "power": "517 cv cv",
+      "torque": "795 Nm kgfm",
+      "range": "428 Km",
+      "battery": "N/I",
+      "topSpeed": "230 Km/h",
+      "weight": "N/I",
+      "trunk": "499 L",
+      "image": "data/images/19744-sq6-sportback-e-tron.jpg",
+      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/10/audi-capa-1.jpg",
+      "sourceUrl": "https://canalve.com.br/ficha-tecnica/audi/tudo-sobre-sq6-sportback-e-tron/",
+      "sections": {
+        "Identificação": {
+          "Fabricante/Modelo": "Audi SQ6 Sportback e-tron",
+          "Ano": "2025",
+          "Carroceria": "Sedã",
           "Motorização": "Elétrico",
           "Lugares": "5"
         },
         "Dimensões": {
-          "Comprimento": "4740 mm",
-          "Largura": "1.980 mm",
-          "Altura": "1.650 mm",
-          "Entre-eixos": "2.800 mm",
-          "Porta-malas": "400 L"
+          "Comprimento": "4771 mm",
+          "Largura": "2.193 mm",
+          "Altura": "1.628 mm",
+          "Entre-eixos": "2.893 mm",
+          "Porta-malas": "499 L"
         },
         "Especificações": {
-          "Tração": "Dianteira",
           "Câmbio": "Automático"
         },
         "Motor Elétrico": {
-          "Potência": "201 cv",
-          "Capacidade": "60 kWh",
-          "Torque": "31,6 kgfm",
-          "Autonomia": "304 Km",
-          "Potência de recarga": "6,6 kW / 120 kW AC/DC"
+          "Potência": "517 cv cv",
+          "Torque": "795 Nm kgfm",
+          "Autonomia": "428 Km",
+          "Velocidade Máxima": "230 Km/h"
         }
       },
       "sourceSite": "Canal VE"
@@ -362,9 +320,9 @@
       21263
     ],
     "2026-12-11": [
-      17336,
-      17264,
-      17319
+      147777,
+      18726,
+      19744
     ],
     "2026-12-12": [
       17313,
@@ -510,6 +468,11 @@
       17303,
       239652,
       20322
+    ],
+    "2027-01-10": [
+      17247,
+      17290,
+      17281
     ]
   }
 }
