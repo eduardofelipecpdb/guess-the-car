@@ -1,129 +1,214 @@
 // Arquivo gerado automaticamente por scripts/daily_shuffle.py
 window.GUESS_THE_CAR_DATA = {
   "daily": {
-    "date": "2026-12-13",
-    "roundNumber": 36,
-    "updatedAt": "2026-12-13T17:13:44",
+    "date": "2026-12-14",
+    "roundNumber": 37,
+    "updatedAt": "2026-12-14T18:49:38",
     "carsPerDay": 3,
     "totalCatalogCars": 102,
-    "remainingInDeck": 21,
+    "remainingInDeck": 15,
     "todayIds": [
-      17241,
-      224587,
-      271947
+      23110,
+      17300,
+      17346
     ],
     "todayCars": [
       {
-        "id": 17241,
-        "slug": "dolphin-mini-gs",
-        "name": "BYD Dolphin Mini GS",
-        "title": "BYD Dolphin Mini GS",
+        "id": 23110,
+        "slug": "atto-2-gs",
+        "name": "BYD Atto 2 GS",
+        "title": "BYD Atto 2 GS",
         "brand": "BYD",
-        "year": "2025",
-        "powertrain": "Elétrico",
-        "bodyType": "Hatch",
-        "seats": "4",
+        "year": "2027",
+        "powertrain": "Híbrido Plug-in flex",
+        "bodyType": "SUV",
+        "seats": "5",
         "traction": "Dianteira",
-        "transmission": "Automático (1 marcha)",
-        "power": "75  cv",
-        "torque": "13,8 kgfm",
-        "range": "280 Km",
-        "battery": "38 kWh",
-        "topSpeed": "130 Km/h",
-        "weight": "1239 Kg",
-        "trunk": "230 L",
-        "image": "data/images/17241-dolphin-mini-gs.png",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/byd-dolphin-mini.png",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-dolphin-mini-gs/",
+        "transmission": "Automático",
+        "power": "197 cv",
+        "torque": "30,59 kgfm",
+        "range": "1.045 Km",
+        "battery": "18.03 kWh",
+        "topSpeed": "180 Km/h",
+        "weight": "2.110 Kg",
+        "trunk": "455 L",
+        "image": "data/images/23110-atto-2-gs.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/08/banner-2-atto2-dm-i-pc2.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-atto-2-gs/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "BYD Dolphin Mini GS",
-            "Ano": "2025",
-            "Carroceria": "Hatchback",
-            "Motorização": "Elétrico",
-            "Lugares": "4",
-            "Plataforma": "e-Platform 3.0",
-            "Série": "Ocean"
+            "Fabricante/Modelo": "BYD Atto 2 GS",
+            "Ano": "2027",
+            "Carroceria": "SUV",
+            "Motorização": "Híbrido Plug-in flex",
+            "Lugares": "5"
           },
           "Dimensões": {
-            "Peso": "1239 Kg",
-            "Comprimento": "3780 mm",
-            "Largura": "1715 mm",
-            "Altura": "1580 mm",
-            "Entre-eixos": "2500 mm",
-            "Bitola dianteira": "1500 mm",
-            "Bitola traseira": "1500 mm",
-            "Porta-malas": "230 L"
+            "Peso": "2.110 Kg",
+            "Comprimento": "4330 mm",
+            "Largura": "1830 mm",
+            "Altura": "1670 mm",
+            "Entre-eixos": "2620 mm",
+            "Porta-malas": "455 L"
           },
           "Especificações": {
             "Tração": "Dianteira",
-            "Câmbio": "Automático (1 marcha)",
-            "Suspensão Dianteira": "Independente",
+            "Câmbio": "Automático",
+            "Suspensão Dianteira": "McPherson",
             "Suspensão Traseira": "Eixo de torção",
             "Freio Dianteiro": "Disco ventilado",
             "Freio Traseiro": "Disco sólido",
-            "Direção": "Elétrica"
+            "Direção": "C-EPS"
           },
           "Motor Elétrico": {
-            "Potência": "75  cv",
-            "Capacidade": "38 kWh",
-            "Torque": "13,8 kgfm",
-            "Autonomia": "280 Km",
-            "Velocidade Máxima": "130 Km/h",
-            "Potência de recarga": "6,6 /40  AC/DC"
+            "Potência": "197 cv",
+            "Capacidade": "18.03 kWh",
+            "Torque": "30,59 kgfm",
+            "Autonomia": "1.045 Km",
+            "Velocidade Máxima": "180 Km/h",
+            "Potência de recarga": "6,6 AC/DC"
+          },
+          "Motor Combustão": {
+            "Potência": "197 cv",
+            "Torque": "30,59 kgfm"
           }
         },
         "sourceSite": "Canal VE"
       },
       {
-        "id": 224587,
-        "slug": "ic-chevrolet-onix",
-        "name": "Chevrolet Onix 1.0 Turbo Activ",
-        "title": "Chevrolet Onix 1.0 Turbo Activ Auto 2027",
-        "brand": "Chevrolet",
-        "year": "2027",
-        "powertrain": "Combustão (Flex)",
+        "id": 17300,
+        "slug": "ioniq-1-6-hybrid",
+        "name": "Hyundai Ioniq 1.6 Hybrid",
+        "title": "Hyundai Ioniq 1.6 Hybrid",
+        "brand": "Hyundai",
+        "year": "2023",
+        "powertrain": "Híbrido",
         "bodyType": "Hatch",
         "seats": "5",
         "traction": "Dianteira",
-        "transmission": "Automático",
-        "power": "115 cv",
-        "torque": "16,8 kgfm",
-        "range": "8,6 km/l",
-        "battery": "N/I",
-        "topSpeed": "N/I",
-        "weight": "1085 Kg",
-        "trunk": "303 L",
-        "image": "data/images/ic-250196-chevrolet-onix.webp",
-        "sourceImageUrl": "https://img1.icarros.com/dbimg/galeriaimgmodelo/0/155149_1.jpg",
-        "sourceUrl": "https://www.icarros.com.br/catalogo/marcas/chevrolet/onix",
-        "sourceSite": "iCarros",
-        "sections": {}
+        "transmission": "Automatizado (6 marchas)",
+        "power": "44  cv",
+        "torque": "17,3  kgfm",
+        "range": "850 Km",
+        "battery": "1.56 kWh",
+        "topSpeed": "185 Km/h",
+        "weight": "1422 Kg",
+        "trunk": "442 L",
+        "image": "data/images/17300-ioniq-1-6-hybrid.png",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/image-2-e.png",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/hyundai/tudo-sobre-ioniq-1-6-hybrid/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "Hyundai Ioniq 1.6 Hybrid",
+            "Ano": "2023",
+            "Carroceria": "Hatchback",
+            "Motorização": "Híbrido",
+            "Lugares": "5"
+          },
+          "Dimensões": {
+            "Peso": "1422 Kg",
+            "Comprimento": "4470 mm",
+            "Largura": "1820 mm",
+            "Altura": "1465 mm",
+            "Entre-eixos": "2700 mm",
+            "Bitola dianteira": "1549 mm",
+            "Bitola traseira": "1562 mm",
+            "Porta-malas": "442 L"
+          },
+          "Especificações": {
+            "Tração": "Dianteira",
+            "Câmbio": "Automatizado (6 marchas)",
+            "Suspensão Dianteira": "Independente",
+            "Suspensão Traseira": "Independente",
+            "Freio Dianteiro": "Disco ventilado",
+            "Freio Traseiro": "Disco sólido",
+            "Direção": "Elétrica"
+          },
+          "Motor Elétrico": {
+            "Potência": "44  cv",
+            "Capacidade": "1.56 kWh",
+            "Torque": "17,3  kgfm",
+            "Autonomia": "850 Km",
+            "Velocidade Máxima": "185 Km/h"
+          },
+          "Motor Combustão": {
+            "Potência": "105 cv 5700 rpm cv",
+            "Torque": "15 Kgfm 4000 rpm kgfm",
+            "Cilindros": "4 em linha",
+            "Cilindrada": "395",
+            "Aspiração": "Aspirado naturalmente",
+            "Alimentação": "Injeção direta",
+            "Consumo Cidade": "18.9 Km/L",
+            "Consumo Estrada": "19.8 Km/L"
+          }
+        },
+        "sourceSite": "Canal VE"
       },
       {
-        "id": 271947,
-        "slug": "ic-volkswagen-id.4",
-        "name": "Volkswagen ID.4 84kWh Pro",
-        "title": "Volkswagen ID.4 84kWh Pro Auto bev 2027",
-        "brand": "Volkswagen",
-        "year": "2027",
-        "powertrain": "Elétrico",
+        "id": 17346,
+        "slug": "chery-tiggo-8-pro",
+        "name": "CAOA Chery Tiggo 8 Pro",
+        "title": "CAOA Chery Tiggo 8 Pro",
+        "brand": "Caoa Chery",
+        "year": "2025",
+        "powertrain": "Híbrido",
         "bodyType": "SUV",
-        "seats": "5",
+        "seats": "7",
         "traction": "Dianteira",
-        "transmission": "Automático",
-        "power": "286 cv",
-        "torque": "55,6 kgfm",
-        "range": "N/I",
-        "battery": "N/I",
-        "topSpeed": "N/I",
-        "weight": "2120 Kg",
-        "trunk": "533 L",
-        "image": "data/images/ic-263169-volkswagen-id-4.webp",
-        "sourceImageUrl": "https://img1.icarros.com/dbimg/galeriaimgmodelo/0/156323_1.jpg",
-        "sourceUrl": "https://www.icarros.com.br/catalogo/marcas/volkswagen/id.4",
-        "sourceSite": "iCarros",
-        "sections": {}
+        "transmission": "CVT (11 marchas)",
+        "power": "95 /75  cv",
+        "torque": "17,3 /16,8  kgfm",
+        "range": "19.3 Km",
+        "battery": "19.3 kWh",
+        "topSpeed": "180 Km/h",
+        "weight": "1829 Kg",
+        "trunk": "N/I",
+        "image": "data/images/17346-chery-tiggo-8-pro.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/caoca-e.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/caoa-chery/tudo-sobre-chery-tiggo-8-pro/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "CAOA Chery Tiggo 8 Pro",
+            "Ano": "2025",
+            "Carroceria": "SUV",
+            "Lugares": "7",
+            "Plataforma": "T1X"
+          },
+          "Dimensões": {
+            "Peso": "1829 Kg",
+            "Comprimento": "4722 mm",
+            "Largura": "1860 mm",
+            "Altura": "1747 mm",
+            "Entre-eixos": "2710 mm"
+          },
+          "Especificações": {
+            "Tração": "Dianteira",
+            "Câmbio": "CVT (11 marchas)",
+            "Suspensão Dianteira": "Independente",
+            "Suspensão Traseira": "Independente",
+            "Freio Dianteiro": "Disco ventilado",
+            "Freio Traseiro": "Disco sólido",
+            "Direção": "Elétrica"
+          },
+          "Motor Elétrico": {
+            "Potência": "95 /75  cv",
+            "Capacidade": "19.3 kWh",
+            "Torque": "17,3 /16,8  kgfm",
+            "Autonomia": "19.3 Km",
+            "Velocidade Máxima": "180 Km/h"
+          },
+          "Motor Combustão": {
+            "Potência": "147 cv 5500 rpm cv",
+            "Torque": "22,5 Kgfm 1750 rpm kgfm",
+            "Cilindros": "4 em linha",
+            "Cilindrada": "375",
+            "Aspiração": "Turbocompressor",
+            "Alimentação": "Injeção multiponto",
+            "Consumo Cidade": "11 Km/L",
+            "Consumo Estrada": "10.9 Km/L"
+          }
+        },
+        "sourceSite": "Canal VE"
       }
     ],
     "schedule": {
@@ -308,8 +393,8 @@ window.GUESS_THE_CAR_DATA = {
         271947
       ],
       "2026-12-14": [
-        17333,
-        151145,
+        23110,
+        17300,
         17346
       ],
       "2026-12-15": [
@@ -456,6 +541,11 @@ window.GUESS_THE_CAR_DATA = {
         19820,
         17336,
         18303
+      ],
+      "2027-01-13": [
+        151009,
+        17335,
+        20317
       ]
     }
   },
