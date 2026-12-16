@@ -1,201 +1,167 @@
 // Arquivo gerado automaticamente por scripts/daily_shuffle.py
 window.GUESS_THE_CAR_DATA = {
   "daily": {
-    "date": "2026-12-15",
-    "roundNumber": 38,
-    "updatedAt": "2026-12-15T22:49:53",
+    "date": "2026-12-16",
+    "roundNumber": 39,
+    "updatedAt": "2026-12-16T14:05:21",
     "carsPerDay": 3,
     "totalCatalogCars": 102,
-    "remainingInDeck": 9,
+    "remainingInDeck": 3,
     "todayIds": [
-      19693,
-      17323,
-      21722
+      17248,
+      270947,
+      17318
     ],
     "todayCars": [
       {
-        "id": 19693,
-        "slug": "wey-07",
-        "name": "GWM Wey 07",
-        "title": "GWM Wey 07",
-        "brand": "GWM",
-        "year": "2025",
-        "powertrain": "Híbrido Plug-in",
-        "bodyType": "SUV",
-        "seats": "6",
-        "traction": "4x4",
-        "transmission": "Automático",
-        "power": "517 cv cv",
-        "torque": "820 Nm kgfm",
-        "range": "128 Km",
-        "battery": "42.5 kWh",
-        "topSpeed": "190 Km/h",
-        "weight": "3.075 Kg",
-        "trunk": "239 L",
-        "image": "data/images/19693-wey-07.jpg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/10/Ficha-tecnica.jpg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/gwm/tudo-sobre-wey-07/",
-        "sections": {
-          "Identificação": {
-            "Fabricante/Modelo": "GWM Wey 07",
-            "Ano": "2025",
-            "Carroceria": "SUV",
-            "Motorização": "Híbrido Plug-in",
-            "Lugares": "6"
-          },
-          "Dimensões": {
-            "Peso": "3.075 Kg",
-            "Comprimento": "5156 mm",
-            "Largura": "1.980 mm",
-            "Altura": "1.805 mm",
-            "Entre-eixos": "3.050 mm",
-            "Porta-malas": "239 L"
-          },
-          "Especificações": {
-            "Tração": "4x4",
-            "Câmbio": "Automático",
-            "Direção": "Assistida dinâmica"
-          },
-          "Motor Elétrico": {
-            "Potência": "517 cv cv",
-            "Capacidade": "42.5 kWh",
-            "Torque": "820 Nm kgfm",
-            "Autonomia": "128 Km",
-            "Velocidade Máxima": "190 Km/h",
-            "Potência de recarga": "6,6 KW AC e 60 KW DC AC/DC"
-          },
-          "Motor Combustão": {
-            "Potência": "517 cv",
-            "Torque": "820 Nm kgfm",
-            "Cilindros": "4",
-            "Alimentação": "Injeção direta"
-          }
-        },
-        "sourceSite": "Canal VE"
-      },
-      {
-        "id": 17323,
-        "slug": "330e-m-sport-2-0",
-        "name": "BMW 330e M Sport 2.0",
-        "title": "BMW 330e M Sport 2.0",
-        "brand": "BMW",
+        "id": 17248,
+        "slug": "ejs-1",
+        "name": "JAC EJS 1",
+        "title": "JAC EJS 1",
+        "brand": "JAC",
         "year": "2023",
-        "powertrain": "Híbrido Plug-in",
-        "bodyType": "Sedã",
-        "seats": "5",
-        "traction": "Traseira",
-        "transmission": "Automático (8 marchas)",
-        "power": "113  cv",
-        "torque": "27 kgfm",
-        "range": "37 Km",
-        "battery": "12 kWh",
-        "topSpeed": "230 Km/h",
-        "weight": "1740 Kg",
-        "trunk": "375 L",
-        "image": "data/images/17323-330e-m-sport-2-0.webp",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/bmw-e.webp",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/bmw/tudo-sobre-330e-m-sport-2-0/",
-        "sections": {
-          "Identificação": {
-            "Fabricante/Modelo": "BMW 330e M Sport 2.0",
-            "Ano": "2023",
-            "Carroceria": "Sedã",
-            "Motorização": "Híbrido Plug-in",
-            "Lugares": "5",
-            "Plataforma": "CLAR",
-            "Série": "G20"
-          },
-          "Dimensões": {
-            "Peso": "1740 Kg",
-            "Comprimento": "4709 mm",
-            "Largura": "1827 mm",
-            "Altura": "1444 mm",
-            "Entre-eixos": "2851 mm",
-            "Bitola dianteira": "1573 mm",
-            "Bitola traseira": "1569 mm",
-            "Porta-malas": "375 L"
-          },
-          "Especificações": {
-            "Tração": "Traseira",
-            "Câmbio": "Automático (8 marchas)",
-            "Suspensão Dianteira": "Independente",
-            "Suspensão Traseira": "Independente",
-            "Freio Dianteiro": "Disco ventilado",
-            "Freio Traseiro": "Disco ventilado",
-            "Direção": "Elétrica"
-          },
-          "Motor Elétrico": {
-            "Potência": "113  cv",
-            "Capacidade": "12 kWh",
-            "Torque": "27 kgfm",
-            "Autonomia": "37 Km",
-            "Velocidade Máxima": "230 Km/h"
-          },
-          "Motor Combustão": {
-            "Potência": "184 cv 5000 rpm cv",
-            "Torque": "30,6 Kgfm 1350 rpm kgfm",
-            "Cilindros": "4 em linha",
-            "Cilindrada": "500",
-            "Aspiração": "Turbocompressor",
-            "Alimentação": "Injeção direta",
-            "Consumo Cidade": "9.5 Km/L",
-            "Consumo Estrada": "11.2 Km/L"
-          }
-        },
-        "sourceSite": "Canal VE"
-      },
-      {
-        "id": 21722,
-        "slug": "dolphin-se",
-        "name": "BYD Dolphin SE",
-        "title": "BYD Dolphin SE",
-        "brand": "BYD",
-        "year": "2027",
         "powertrain": "Elétrico",
         "bodyType": "Hatch",
         "seats": "5",
         "traction": "Dianteira",
-        "transmission": "Automático",
-        "power": "177 cv",
-        "torque": "29,6 kgfm",
-        "range": "N/I",
-        "battery": "45.12 kWh",
-        "topSpeed": "160 Km/h",
-        "weight": "1.485 Kg",
-        "trunk": "250 L",
-        "image": "data/images/21722-dolphin-se.jpg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/04/dolphin-se.jpg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-dolphin-se/",
+        "transmission": "Automático (1 marcha)",
+        "power": "62  cv",
+        "torque": "15,3  kgfm",
+        "range": "161 Km",
+        "battery": "30.2 kWh",
+        "topSpeed": "110 Km/h",
+        "weight": "1180 Kg",
+        "trunk": "121 L",
+        "image": "data/images/17248-ejs-1.webp",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/JAC-E-JS1-jpg.webp",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/jac/tudo-sobre-ejs-1/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "BYD Dolphin SE",
-            "Ano": "2027",
-            "Carroceria": "Hatch",
+            "Fabricante/Modelo": "JAC EJS 1",
+            "Ano": "2023",
+            "Carroceria": "Hatchback",
             "Motorização": "Elétrico",
             "Lugares": "5"
           },
           "Dimensões": {
-            "Peso": "1.485 Kg",
-            "Comprimento": "4280 mm",
-            "Largura": "1770 mm",
-            "Altura": "1570 mm",
-            "Entre-eixos": "2700 mm",
-            "Porta-malas": "250 L"
+            "Peso": "1180 Kg",
+            "Comprimento": "3650 mm",
+            "Largura": "1670 mm",
+            "Altura": "1540 mm",
+            "Entre-eixos": "2390 mm",
+            "Porta-malas": "121 L"
           },
           "Especificações": {
             "Tração": "Dianteira",
-            "Câmbio": "Automático",
-            "Suspensão Dianteira": "McPherson",
-            "Suspensão Traseira": "Multilink",
+            "Câmbio": "Automático (1 marcha)",
+            "Suspensão Dianteira": "Independente",
+            "Suspensão Traseira": "Eixo de torção",
             "Freio Dianteiro": "Disco ventilado",
-            "Freio Traseiro": "Disco"
+            "Freio Traseiro": "Disco sólido",
+            "Direção": "Elétrica"
           },
           "Motor Elétrico": {
-            "Potência": "177 cv",
-            "Capacidade": "45.12 kWh",
-            "Torque": "29,6 kgfm",
-            "Velocidade Máxima": "160 Km/h",
-            "Potência de recarga": "6,6 kW / 80 kW AC/DC"
+            "Potência": "62  cv",
+            "Capacidade": "30.2 kWh",
+            "Torque": "15,3  kgfm",
+            "Autonomia": "161 Km",
+            "Velocidade Máxima": "110 Km/h",
+            "Potência de recarga": "7 /40  AC/DC"
+          }
+        },
+        "sourceSite": "Canal VE"
+      },
+      {
+        "id": 270947,
+        "slug": "ic-fiat-strada",
+        "name": "Fiat Strada 1.0 T200 Cabine",
+        "title": "Fiat Strada 1.0 T200 Cabine Dupla Ranch AT cvt 2026",
+        "brand": "Fiat",
+        "year": "2026",
+        "powertrain": "Combustão (Flex)",
+        "bodyType": "Picape",
+        "seats": "5",
+        "traction": "Dianteira",
+        "transmission": "Automático",
+        "power": "130 cv",
+        "torque": "20,4 kgfm",
+        "range": "8,3 km/l",
+        "battery": "N/I",
+        "topSpeed": "N/I",
+        "weight": "1235 Kg",
+        "trunk": "N/I",
+        "image": "data/images/ic-203132-fiat-strada.webp",
+        "sourceImageUrl": "https://img1.icarros.com/dbimg/galeriaimgmodelo/0/149257_1.jpg",
+        "sourceUrl": "https://www.icarros.com.br/catalogo/marcas/fiat/strada",
+        "sourceSite": "iCarros",
+        "sections": {}
+      },
+      {
+        "id": 17318,
+        "slug": "rav4-sx-awd",
+        "name": "Toyota RAV4 SX AWD",
+        "title": "Toyota RAV4 SX AWD",
+        "brand": "Toyota",
+        "year": "2024",
+        "powertrain": "Híbrido",
+        "bodyType": "SUV",
+        "seats": "5",
+        "traction": "4x4 integrada",
+        "transmission": "CVT (6 marchas)",
+        "power": "59,5 /54  cv",
+        "torque": "10,3 /12,3  kgfm",
+        "range": "940 Km",
+        "battery": "1.6 kWh",
+        "topSpeed": "180 Km/h",
+        "weight": "1699 Kg",
+        "trunk": "580 L",
+        "image": "data/images/17318-rav4-sx-awd.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/toyota-e.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/toyota/tudo-sobre-rav4-sx-awd/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "Toyota RAV4 SX AWD",
+            "Ano": "2024",
+            "Carroceria": "SUV",
+            "Motorização": "Híbrido",
+            "Lugares": "5",
+            "Plataforma": "TNGA"
+          },
+          "Dimensões": {
+            "Peso": "1699 Kg",
+            "Comprimento": "4683 mm",
+            "Largura": "1855 mm",
+            "Altura": "1685 mm",
+            "Entre-eixos": "2690 mm",
+            "Bitola dianteira": "1600 mm",
+            "Bitola traseira": "1699 mm",
+            "Porta-malas": "580 L"
+          },
+          "Especificações": {
+            "Tração": "4x4 integrada",
+            "Câmbio": "CVT (6 marchas)",
+            "Suspensão Dianteira": "Independente",
+            "Suspensão Traseira": "Independente",
+            "Freio Dianteiro": "Disco ventilado",
+            "Freio Traseiro": "Disco sólido",
+            "Direção": "Elétrica"
+          },
+          "Motor Elétrico": {
+            "Potência": "59,5 /54  cv",
+            "Capacidade": "1.6 kWh",
+            "Torque": "10,3 /12,3  kgfm",
+            "Autonomia": "940 Km",
+            "Velocidade Máxima": "180 Km/h"
+          },
+          "Motor Combustão": {
+            "Potência": "150 cv 5700 rpm cv",
+            "Torque": "22,5 Kgfm 3600 rpm kgfm",
+            "Cilindros": "4 em linha",
+            "Cilindrada": "622",
+            "Aspiração": "Aspirado naturalmente",
+            "Alimentação": "Injeção direta e indireta",
+            "Consumo Cidade": "17.1 Km/L",
+            "Consumo Estrada": "14.5 Km/L"
           }
         },
         "sourceSite": "Canal VE"
@@ -393,9 +359,9 @@ window.GUESS_THE_CAR_DATA = {
         21722
       ],
       "2026-12-16": [
-        20310,
-        21263,
-        17290
+        17248,
+        270947,
+        17318
       ],
       "2026-12-17": [
         17241,
@@ -541,6 +507,11 @@ window.GUESS_THE_CAR_DATA = {
         17324,
         23225,
         21273
+      ],
+      "2027-01-15": [
+        17264,
+        18790,
+        18724
       ]
     }
   },
