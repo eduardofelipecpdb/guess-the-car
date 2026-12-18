@@ -1,146 +1,60 @@
 // Arquivo gerado automaticamente por scripts/daily_shuffle.py
 window.GUESS_THE_CAR_DATA = {
   "daily": {
-    "date": "2026-12-17",
-    "roundNumber": 40,
-    "updatedAt": "2026-12-17T09:27:29",
+    "date": "2026-12-18",
+    "roundNumber": 41,
+    "updatedAt": "2026-12-18T09:18:09",
     "carsPerDay": 3,
     "totalCatalogCars": 102,
-    "remainingInDeck": 99,
+    "remainingInDeck": 93,
     "todayIds": [
-      149021,
-      19956,
-      18670
+      17338,
+      22297,
+      17293
     ],
     "todayCars": [
       {
-        "id": 149021,
-        "slug": "cnw-49021-chevrolet-onix-eco-1-0-turbo-at",
-        "name": "Chevrolet Onix Eco 1.0 Turbo AT",
-        "title": "Chevrolet Onix Eco 1.0 Turbo AT",
-        "brand": "Chevrolet",
-        "year": "2027",
-        "powertrain": "Combustão (Flex)",
-        "bodyType": "Hatch",
+        "id": 17338,
+        "slug": "tank-300-2-0",
+        "name": "GWM Tank 300 2.0",
+        "title": "GWM Tank 300 2.0",
+        "brand": "GWM",
+        "year": "2025",
+        "powertrain": "Híbrido Plug-in",
+        "bodyType": "Jipe",
         "seats": "5",
-        "traction": "Dianteira",
-        "transmission": "Automático",
-        "power": "121 cv",
-        "torque": "18,9 kgfm",
-        "range": "470 km",
-        "battery": "N/I",
-        "topSpeed": "180 km/h",
-        "weight": "1085 Kg",
-        "trunk": "303 L",
-        "image": "data/images/cnw-49021-chevrolet-onix-eco-1-0-turbo-at.jpg",
-        "sourceImageUrl": "https://www.carrosnaweb.com.br/imagensbd007/onix-eco-2027-1.jpg",
-        "sourceUrl": "https://www.carrosnaweb.com.br/fichadetalhe.asp?codigo=49021",
-        "sourceSite": "Carros na Web",
-        "sections": {}
-      },
-      {
-        "id": 19956,
-        "slug": "dolphin-mini-2026",
-        "name": "BYD Dolphin Mini 2026",
-        "title": "BYD Dolphin Mini 2026",
-        "brand": "BYD",
-        "year": "2026",
-        "powertrain": "Elétrico",
-        "bodyType": "Hatch",
-        "seats": "5",
-        "traction": "Dianteira",
-        "transmission": "Automático, 1 marcha",
-        "power": "75 cv",
-        "torque": "13,76 kgfm",
-        "range": "280 Km",
-        "battery": "38 kWh",
-        "topSpeed": "130 Km/h",
-        "weight": "1.665 Kg",
-        "trunk": "230 L",
-        "image": "data/images/19956-dolphin-mini-2026.png",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/11/byd-ficha-tecnica.png",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-dolphin-mini-2026/",
+        "traction": "Integral temporária",
+        "transmission": "Automático (9 marchas)",
+        "power": "163  cv",
+        "torque": "32,6 kgfm",
+        "range": "75 Km",
+        "battery": "37.1 kWh",
+        "topSpeed": "170 Km/h",
+        "weight": "2313 Kg",
+        "trunk": "400 L",
+        "image": "data/images/17338-tank-300-2-0.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/Tank-300.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/gwm/tudo-sobre-tank-300-2-0/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "BYD Dolphin Mini 2026",
-            "Ano": "2026",
-            "Carroceria": "Hatch",
-            "Motorização": "Elétrico",
-            "Lugares": "5"
-          },
-          "Dimensões": {
-            "Peso": "1.665 Kg",
-            "Comprimento": "3780 mm",
-            "Largura": "1715 mm",
-            "Altura": "1580 mm",
-            "Entre-eixos": "2500 mm",
-            "Bitola dianteira": "1500 mm",
-            "Bitola traseira": "1500 mm",
-            "Porta-malas": "230 L"
-          },
-          "Especificações": {
-            "Tração": "Dianteira",
-            "Câmbio": "Automático, 1 marcha",
-            "Suspensão Dianteira": "McPherson",
-            "Suspensão Traseira": "Eixo de torção",
-            "Freio Dianteiro": "Discos ventilados",
-            "Freio Traseiro": "Discos sólidos",
-            "Direção": "Elétrica"
-          },
-          "Motor Elétrico": {
-            "Potência": "75 cv",
-            "Capacidade": "38 kWh",
-            "Torque": "13,76 kgfm",
-            "Autonomia": "280 Km",
-            "Velocidade Máxima": "130 Km/h",
-            "Potência de recarga": "6,6 kW / 40kW AC/DC"
-          }
-        },
-        "sourceSite": "Canal VE"
-      },
-      {
-        "id": 18670,
-        "slug": "ex5-max",
-        "name": "Geely EX5 Max",
-        "title": "Geely EX5 Max",
-        "brand": "Geely",
-        "year": "2026",
-        "powertrain": "Elétrico",
-        "bodyType": "SUV",
-        "seats": "5",
-        "traction": "Dianteira",
-        "transmission": "Automático (1 marcha)",
-        "power": "218 cv",
-        "torque": "32,6 kgfm kgfm",
-        "range": "349 Km",
-        "battery": "60.2 kWh",
-        "topSpeed": "180 Km/h",
-        "weight": "1765 Kg",
-        "trunk": "461 L",
-        "image": "data/images/18670-ex5-max.png",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/08/geely-ex5-max.png",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/geely/tudo-sobre-ex5-max/",
-        "sections": {
-          "Identificação": {
-            "Fabricante/Modelo": "Geely EX5 Max",
-            "Ano": "2026",
-            "Carroceria": "SUV",
+            "Fabricante/Modelo": "GWM Tank 300 2.0",
+            "Ano": "2025",
+            "Carroceria": "Jipe",
+            "Motorização": "Híbrido Plug-in",
             "Lugares": "5",
-            "Plataforma": "GEA"
+            "Plataforma": "Tank"
           },
           "Dimensões": {
-            "Peso": "1765 Kg",
-            "Comprimento": "4615 mm",
-            "Largura": "1901 mm",
-            "Altura": "1670 mm",
+            "Peso": "2313 Kg",
+            "Comprimento": "4760 mm",
+            "Largura": "1930 mm",
+            "Altura": "1903 mm",
             "Entre-eixos": "2750 mm",
-            "Bitola dianteira": "1630 mm",
-            "Bitola traseira": "1621 mm",
-            "Porta-malas": "461 L"
+            "Porta-malas": "400 L"
           },
           "Especificações": {
-            "Tração": "Dianteira",
-            "Câmbio": "Automático (1 marcha)",
+            "Tração": "Integral temporária",
+            "Câmbio": "Automático (9 marchas)",
             "Suspensão Dianteira": "Independente",
             "Suspensão Traseira": "Independente",
             "Freio Dianteiro": "Disco ventilado",
@@ -148,12 +62,147 @@ window.GUESS_THE_CAR_DATA = {
             "Direção": "Elétrica"
           },
           "Motor Elétrico": {
-            "Potência": "218 cv",
-            "Capacidade": "60.2 kWh",
-            "Torque": "32,6 kgfm kgfm",
-            "Autonomia": "349 Km",
-            "Velocidade Máxima": "180 Km/h",
-            "Potência de recarga": "11 kW AC/ 100 kW DC AC/DC"
+            "Potência": "163  cv",
+            "Capacidade": "37.1 kWh",
+            "Torque": "32,6 kgfm",
+            "Autonomia": "75 Km",
+            "Velocidade Máxima": "170 Km/h"
+          },
+          "Motor Combustão": {
+            "Potência": "245 cv 5500 rpm cv",
+            "Torque": "38,7 Kgfm 1700 rpm kgfm",
+            "Cilindros": "4 em linha",
+            "Aspiração": "Turbocompressor",
+            "Alimentação": "Injeção direta",
+            "Consumo Cidade": "10.4 Km/L"
+          }
+        },
+        "sourceSite": "Canal VE"
+      },
+      {
+        "id": 22297,
+        "slug": "sealion-7",
+        "name": "BYD Sealion 7",
+        "title": "BYD Sealion 7",
+        "brand": "BYD",
+        "year": "2027",
+        "powertrain": "Elétrico",
+        "bodyType": "SUV",
+        "seats": "5",
+        "traction": "Integral",
+        "transmission": "Automático",
+        "power": "531 cv",
+        "torque": "70 kgfm",
+        "range": "360 Km",
+        "battery": "82.5 kWh",
+        "topSpeed": "215 Km/h",
+        "weight": "2.750 Kg",
+        "trunk": "500 L",
+        "image": "data/images/22297-sealion-7.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/05/BYD-SEALION-7-costas.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-sealion-7/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "BYD Sealion 7",
+            "Ano": "2027",
+            "Carroceria": "SUV",
+            "Motorização": "Elétrico",
+            "Lugares": "5"
+          },
+          "Dimensões": {
+            "Peso": "2.750 Kg",
+            "Comprimento": "4830 mm",
+            "Largura": "1920 mm",
+            "Altura": "1620 mm",
+            "Entre-eixos": "2930 mm",
+            "Porta-malas": "500 L"
+          },
+          "Especificações": {
+            "Tração": "Integral",
+            "Câmbio": "Automático",
+            "Suspensão Dianteira": "Double Wishbone",
+            "Suspensão Traseira": "Multilink",
+            "Freio Dianteiro": "Disco ventilado / Perfurado",
+            "Freio Traseiro": "Disco ventilado",
+            "Direção": "C-EPS"
+          },
+          "Motor Elétrico": {
+            "Potência": "531 cv",
+            "Capacidade": "82.5 kWh",
+            "Torque": "70 kgfm",
+            "Autonomia": "360 Km",
+            "Velocidade Máxima": "215 Km/h",
+            "Potência de recarga": "11 kW / 150 kW AC/DC"
+          }
+        },
+        "sourceSite": "Canal VE"
+      },
+      {
+        "id": 17293,
+        "slug": "cr-v-advanced-hybrid-2-0",
+        "name": "Honda CR-V Advanced Hybrid 2.0",
+        "title": "Honda CR-V Advanced Hybrid 2.0",
+        "brand": "Honda",
+        "year": "2024",
+        "powertrain": "Híbrido",
+        "bodyType": "SUV",
+        "seats": "5",
+        "traction": "Integral sob demanda",
+        "transmission": "CVT (2 marcha)",
+        "power": "184  cv",
+        "torque": "34,2  kgfm",
+        "range": "752 Km",
+        "battery": "N/I",
+        "topSpeed": "194 Km/h",
+        "weight": "1819 Kg",
+        "trunk": "581 L",
+        "image": "data/images/17293-cr-v-advanced-hybrid-2-0.webp",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/honda-cr-v-hibrido-jpg.webp",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/honda/tudo-sobre-cr-v-advanced-hybrid-2-0/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "Honda CR-V Advanced Hybrid 2.0",
+            "Ano": "2024",
+            "Carroceria": "SUV",
+            "Motorização": "Híbrido",
+            "Lugares": "5",
+            "Plataforma": "Honda Architecture",
+            "Série": "RS"
+          },
+          "Dimensões": {
+            "Peso": "1819 Kg",
+            "Comprimento": "4706 mm",
+            "Largura": "1866 mm",
+            "Altura": "1691 mm",
+            "Entre-eixos": "2700 mm",
+            "Bitola dianteira": "1612 mm",
+            "Bitola traseira": "1638 mm",
+            "Porta-malas": "581 L"
+          },
+          "Especificações": {
+            "Tração": "Integral sob demanda",
+            "Câmbio": "CVT (2 marcha)",
+            "Suspensão Dianteira": "Independente",
+            "Suspensão Traseira": "Independente",
+            "Freio Dianteiro": "Disco ventilado",
+            "Freio Traseiro": "Disco sólido",
+            "Direção": "Elétrica"
+          },
+          "Motor Elétrico": {
+            "Potência": "184  cv",
+            "Torque": "34,2  kgfm",
+            "Autonomia": "752 Km",
+            "Velocidade Máxima": "194 Km/h"
+          },
+          "Motor Combustão": {
+            "Potência": "147 cv 6100 rpm cv",
+            "Torque": "19,4 Kgfm 4500 rpm kgfm",
+            "Cilindros": "4 em linha",
+            "Cilindrada": "498",
+            "Aspiração": "Aspirado naturalmente",
+            "Alimentação": "Injeção direta",
+            "Consumo Cidade": "14.2 Km/L",
+            "Consumo Estrada": "11.6 Km/L"
           }
         },
         "sourceSite": "Canal VE"
@@ -361,9 +410,9 @@ window.GUESS_THE_CAR_DATA = {
         18670
       ],
       "2026-12-18": [
-        17300,
-        19744,
-        147777
+        17338,
+        22297,
+        17293
       ],
       "2026-12-19": [
         23122,
@@ -509,6 +558,11 @@ window.GUESS_THE_CAR_DATA = {
         17247,
         18333,
         19359
+      ],
+      "2027-01-17": [
+        271947,
+        277887,
+        23213
       ]
     }
   },
