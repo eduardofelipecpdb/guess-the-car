@@ -1,209 +1,90 @@
 {
-  "date": "2026-12-18",
-  "roundNumber": 41,
-  "updatedAt": "2026-12-18T09:18:09",
+  "date": "2026-12-19",
+  "roundNumber": 42,
+  "updatedAt": "2026-12-19T08:58:39",
   "carsPerDay": 3,
   "totalCatalogCars": 102,
-  "remainingInDeck": 93,
+  "remainingInDeck": 87,
   "todayIds": [
-    17338,
-    22297,
-    17293
+    147777,
+    151919,
+    233798
   ],
   "todayCars": [
     {
-      "id": 17338,
-      "slug": "tank-300-2-0",
-      "name": "GWM Tank 300 2.0",
-      "title": "GWM Tank 300 2.0",
-      "brand": "GWM",
-      "year": "2025",
-      "powertrain": "Híbrido Plug-in",
-      "bodyType": "Jipe",
-      "seats": "5",
-      "traction": "Integral temporária",
-      "transmission": "Automático (9 marchas)",
-      "power": "163  cv",
-      "torque": "32,6 kgfm",
-      "range": "75 Km",
-      "battery": "37.1 kWh",
-      "topSpeed": "170 Km/h",
-      "weight": "2313 Kg",
-      "trunk": "400 L",
-      "image": "data/images/17338-tank-300-2-0.jpg",
-      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/Tank-300.jpg",
-      "sourceUrl": "https://canalve.com.br/ficha-tecnica/gwm/tudo-sobre-tank-300-2-0/",
-      "sections": {
-        "Identificação": {
-          "Fabricante/Modelo": "GWM Tank 300 2.0",
-          "Ano": "2025",
-          "Carroceria": "Jipe",
-          "Motorização": "Híbrido Plug-in",
-          "Lugares": "5",
-          "Plataforma": "Tank"
-        },
-        "Dimensões": {
-          "Peso": "2313 Kg",
-          "Comprimento": "4760 mm",
-          "Largura": "1930 mm",
-          "Altura": "1903 mm",
-          "Entre-eixos": "2750 mm",
-          "Porta-malas": "400 L"
-        },
-        "Especificações": {
-          "Tração": "Integral temporária",
-          "Câmbio": "Automático (9 marchas)",
-          "Suspensão Dianteira": "Independente",
-          "Suspensão Traseira": "Independente",
-          "Freio Dianteiro": "Disco ventilado",
-          "Freio Traseiro": "Disco sólido",
-          "Direção": "Elétrica"
-        },
-        "Motor Elétrico": {
-          "Potência": "163  cv",
-          "Capacidade": "37.1 kWh",
-          "Torque": "32,6 kgfm",
-          "Autonomia": "75 Km",
-          "Velocidade Máxima": "170 Km/h"
-        },
-        "Motor Combustão": {
-          "Potência": "245 cv 5500 rpm cv",
-          "Torque": "38,7 Kgfm 1700 rpm kgfm",
-          "Cilindros": "4 em linha",
-          "Aspiração": "Turbocompressor",
-          "Alimentação": "Injeção direta",
-          "Consumo Cidade": "10.4 Km/L"
-        }
-      },
-      "sourceSite": "Canal VE"
-    },
-    {
-      "id": 22297,
-      "slug": "sealion-7",
-      "name": "BYD Sealion 7",
-      "title": "BYD Sealion 7",
-      "brand": "BYD",
+      "id": 147777,
+      "slug": "cnw-47777-dongfeng-vigo-urban-plus",
+      "name": "Dongfeng Vigo Urban Plus",
+      "title": "Dongfeng Vigo Urban Plus",
+      "brand": "Dongfeng",
       "year": "2027",
       "powertrain": "Elétrico",
       "bodyType": "SUV",
       "seats": "5",
-      "traction": "Integral",
+      "traction": "Dianteira",
       "transmission": "Automático",
-      "power": "531 cv",
-      "torque": "70 kgfm",
-      "range": "360 Km",
-      "battery": "82.5 kWh",
-      "topSpeed": "215 Km/h",
-      "weight": "2.750 Kg",
-      "trunk": "500 L",
-      "image": "data/images/22297-sealion-7.jpg",
-      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/05/BYD-SEALION-7-costas.jpg",
-      "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-sealion-7/",
-      "sections": {
-        "Identificação": {
-          "Fabricante/Modelo": "BYD Sealion 7",
-          "Ano": "2027",
-          "Carroceria": "SUV",
-          "Motorização": "Elétrico",
-          "Lugares": "5"
-        },
-        "Dimensões": {
-          "Peso": "2.750 Kg",
-          "Comprimento": "4830 mm",
-          "Largura": "1920 mm",
-          "Altura": "1620 mm",
-          "Entre-eixos": "2930 mm",
-          "Porta-malas": "500 L"
-        },
-        "Especificações": {
-          "Tração": "Integral",
-          "Câmbio": "Automático",
-          "Suspensão Dianteira": "Double Wishbone",
-          "Suspensão Traseira": "Multilink",
-          "Freio Dianteiro": "Disco ventilado / Perfurado",
-          "Freio Traseiro": "Disco ventilado",
-          "Direção": "C-EPS"
-        },
-        "Motor Elétrico": {
-          "Potência": "531 cv",
-          "Capacidade": "82.5 kWh",
-          "Torque": "70 kgfm",
-          "Autonomia": "360 Km",
-          "Velocidade Máxima": "215 Km/h",
-          "Potência de recarga": "11 kW / 150 kW AC/DC"
-        }
-      },
-      "sourceSite": "Canal VE"
+      "power": "95 cv",
+      "torque": "16,3 kgfm",
+      "range": "300 km",
+      "battery": "42 kWh",
+      "topSpeed": "140 km/h",
+      "weight": "1380 Kg",
+      "trunk": "326 L",
+      "image": "data/images/cnw-47777-dongfeng-vigo-urban-plus.jpg",
+      "sourceImageUrl": "https://www.carrosnaweb.com.br/imagensbd007/Vigo-2026-1.jpg",
+      "sourceUrl": "https://www.carrosnaweb.com.br/fichadetalhe.asp?codigo=47777",
+      "sourceSite": "Carros na Web",
+      "sections": {}
     },
     {
-      "id": 17293,
-      "slug": "cr-v-advanced-hybrid-2-0",
-      "name": "Honda CR-V Advanced Hybrid 2.0",
-      "title": "Honda CR-V Advanced Hybrid 2.0",
-      "brand": "Honda",
-      "year": "2024",
-      "powertrain": "Híbrido",
-      "bodyType": "SUV",
+      "id": 151919,
+      "slug": "cnw-51919-omoda-qq-ev",
+      "name": "Omoda QQ EV",
+      "title": "Omoda QQ EV",
+      "brand": "Omoda",
+      "year": "2027",
+      "powertrain": "Elétrico",
+      "bodyType": "Hatch",
+      "seats": "4",
+      "traction": "Traseira",
+      "transmission": "Automático",
+      "power": "75 cv",
+      "torque": "15,3 kgfm",
+      "range": "250 km",
+      "battery": "30 kWh",
+      "topSpeed": "120 km/h",
+      "weight": "1120 Kg",
+      "trunk": "220 L",
+      "image": "data/images/cnw-51919-omoda-qq-ev.jpg",
+      "sourceImageUrl": "https://www.carrosnaweb.com.br/imagensbd007/qq-ev-2027-1.jpg",
+      "sourceUrl": "https://www.carrosnaweb.com.br/fichadetalhe.asp?codigo=51919",
+      "sourceSite": "Carros na Web",
+      "sections": {}
+    },
+    {
+      "id": 233798,
+      "slug": "ic-volkswagen-golf",
+      "name": "Volkswagen Golf 2.0 TSI GTI",
+      "title": "Volkswagen Golf 2.0 TSI GTI DSG 2026",
+      "brand": "Volkswagen",
+      "year": "2026",
+      "powertrain": "Combustão (Gasolina)",
+      "bodyType": "Hatch",
       "seats": "5",
-      "traction": "Integral sob demanda",
-      "transmission": "CVT (2 marcha)",
-      "power": "184  cv",
-      "torque": "34,2  kgfm",
-      "range": "752 Km",
+      "traction": "Dianteira",
+      "transmission": "Automático",
+      "power": "245 cv",
+      "torque": "37,7 kgfm",
+      "range": "N/I",
       "battery": "N/I",
-      "topSpeed": "194 Km/h",
-      "weight": "1819 Kg",
-      "trunk": "581 L",
-      "image": "data/images/17293-cr-v-advanced-hybrid-2-0.webp",
-      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/honda-cr-v-hibrido-jpg.webp",
-      "sourceUrl": "https://canalve.com.br/ficha-tecnica/honda/tudo-sobre-cr-v-advanced-hybrid-2-0/",
-      "sections": {
-        "Identificação": {
-          "Fabricante/Modelo": "Honda CR-V Advanced Hybrid 2.0",
-          "Ano": "2024",
-          "Carroceria": "SUV",
-          "Motorização": "Híbrido",
-          "Lugares": "5",
-          "Plataforma": "Honda Architecture",
-          "Série": "RS"
-        },
-        "Dimensões": {
-          "Peso": "1819 Kg",
-          "Comprimento": "4706 mm",
-          "Largura": "1866 mm",
-          "Altura": "1691 mm",
-          "Entre-eixos": "2700 mm",
-          "Bitola dianteira": "1612 mm",
-          "Bitola traseira": "1638 mm",
-          "Porta-malas": "581 L"
-        },
-        "Especificações": {
-          "Tração": "Integral sob demanda",
-          "Câmbio": "CVT (2 marcha)",
-          "Suspensão Dianteira": "Independente",
-          "Suspensão Traseira": "Independente",
-          "Freio Dianteiro": "Disco ventilado",
-          "Freio Traseiro": "Disco sólido",
-          "Direção": "Elétrica"
-        },
-        "Motor Elétrico": {
-          "Potência": "184  cv",
-          "Torque": "34,2  kgfm",
-          "Autonomia": "752 Km",
-          "Velocidade Máxima": "194 Km/h"
-        },
-        "Motor Combustão": {
-          "Potência": "147 cv 6100 rpm cv",
-          "Torque": "19,4 Kgfm 4500 rpm kgfm",
-          "Cilindros": "4 em linha",
-          "Cilindrada": "498",
-          "Aspiração": "Aspirado naturalmente",
-          "Alimentação": "Injeção direta",
-          "Consumo Cidade": "14.2 Km/L",
-          "Consumo Estrada": "11.6 Km/L"
-        }
-      },
-      "sourceSite": "Canal VE"
+      "topSpeed": "N/I",
+      "weight": "1460 Kg",
+      "trunk": "374 L",
+      "image": "data/images/ic-235198-volkswagen-golf.webp",
+      "sourceImageUrl": "https://img1.icarros.com/dbimg/galeriaimgmodelo/0/151536_1.jpg",
+      "sourceUrl": "https://www.icarros.com.br/catalogo/marcas/volkswagen/golf",
+      "sourceSite": "iCarros",
+      "sections": {}
     }
   ],
   "schedule": {
@@ -413,9 +294,9 @@
       17293
     ],
     "2026-12-19": [
-      23122,
-      17325,
-      147796
+      147777,
+      151919,
+      233798
     ],
     "2026-12-20": [
       23213,
@@ -561,6 +442,11 @@
       271947,
       277887,
       23213
+    ],
+    "2027-01-18": [
+      18790,
+      17313,
+      18781
     ]
   }
 }
