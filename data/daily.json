@@ -1,90 +1,162 @@
 {
-  "date": "2026-12-19",
-  "roundNumber": 42,
-  "updatedAt": "2026-12-19T08:58:39",
+  "date": "2026-12-20",
+  "roundNumber": 43,
+  "updatedAt": "2026-12-20T09:08:53",
   "carsPerDay": 3,
   "totalCatalogCars": 102,
-  "remainingInDeck": 87,
+  "remainingInDeck": 81,
   "todayIds": [
-    147777,
-    151919,
-    233798
+    151009,
+    20313,
+    17300
   ],
   "todayCars": [
     {
-      "id": 147777,
-      "slug": "cnw-47777-dongfeng-vigo-urban-plus",
-      "name": "Dongfeng Vigo Urban Plus",
-      "title": "Dongfeng Vigo Urban Plus",
-      "brand": "Dongfeng",
-      "year": "2027",
-      "powertrain": "Elétrico",
-      "bodyType": "SUV",
-      "seats": "5",
-      "traction": "Dianteira",
-      "transmission": "Automático",
-      "power": "95 cv",
-      "torque": "16,3 kgfm",
-      "range": "300 km",
-      "battery": "42 kWh",
-      "topSpeed": "140 km/h",
-      "weight": "1380 Kg",
-      "trunk": "326 L",
-      "image": "data/images/cnw-47777-dongfeng-vigo-urban-plus.jpg",
-      "sourceImageUrl": "https://www.carrosnaweb.com.br/imagensbd007/Vigo-2026-1.jpg",
-      "sourceUrl": "https://www.carrosnaweb.com.br/fichadetalhe.asp?codigo=47777",
-      "sourceSite": "Carros na Web",
-      "sections": {}
-    },
-    {
-      "id": 151919,
-      "slug": "cnw-51919-omoda-qq-ev",
-      "name": "Omoda QQ EV",
-      "title": "Omoda QQ EV",
-      "brand": "Omoda",
+      "id": 151009,
+      "slug": "cnw-51009-leapmotor-b05-bev",
+      "name": "Leapmotor B05 BEV",
+      "title": "Leapmotor B05 BEV",
+      "brand": "Leapmotor",
       "year": "2027",
       "powertrain": "Elétrico",
       "bodyType": "Hatch",
-      "seats": "4",
+      "seats": "5",
       "traction": "Traseira",
       "transmission": "Automático",
-      "power": "75 cv",
-      "torque": "15,3 kgfm",
-      "range": "250 km",
-      "battery": "30 kWh",
-      "topSpeed": "120 km/h",
-      "weight": "1120 Kg",
-      "trunk": "220 L",
-      "image": "data/images/cnw-51919-omoda-qq-ev.jpg",
-      "sourceImageUrl": "https://www.carrosnaweb.com.br/imagensbd007/qq-ev-2027-1.jpg",
-      "sourceUrl": "https://www.carrosnaweb.com.br/fichadetalhe.asp?codigo=51919",
+      "power": "218 cv",
+      "torque": "24,5 kgfm",
+      "range": "420 km",
+      "battery": "56 kWh",
+      "topSpeed": "170 km/h",
+      "weight": "1615 Kg",
+      "trunk": "410 L",
+      "image": "data/images/cnw-51009-leapmotor-b05-bev.jpg",
+      "sourceImageUrl": "https://www.carrosnaweb.com.br/imagensbd007/b05-2027-1.jpg",
+      "sourceUrl": "https://www.carrosnaweb.com.br/fichadetalhe.asp?codigo=51009",
       "sourceSite": "Carros na Web",
       "sections": {}
     },
     {
-      "id": 233798,
-      "slug": "ic-volkswagen-golf",
-      "name": "Volkswagen Golf 2.0 TSI GTI",
-      "title": "Volkswagen Golf 2.0 TSI GTI DSG 2026",
-      "brand": "Volkswagen",
-      "year": "2026",
-      "powertrain": "Combustão (Gasolina)",
+      "id": 20313,
+      "slug": "cyberster",
+      "name": "MG Cyberster",
+      "title": "MG Cyberster",
+      "brand": "MG Motors",
+      "year": "2025",
+      "powertrain": "Elétrico",
+      "bodyType": "Roadster",
+      "seats": "2",
+      "traction": "Integral sob demanda",
+      "transmission": "Automático",
+      "power": "510 cv",
+      "torque": "74 kgfm",
+      "range": "342 Km",
+      "battery": "77 kWh",
+      "topSpeed": "200 Km/h",
+      "weight": "N/I",
+      "trunk": "N/I",
+      "image": "data/images/20313-cyberster.jpg",
+      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/11/mg-cyberster-doors-1.jpg",
+      "sourceUrl": "https://canalve.com.br/ficha-tecnica/mg-motors/tudo-sobre-cyberster/",
+      "sections": {
+        "Identificação": {
+          "Fabricante/Modelo": "MG Cyberster",
+          "Ano": "2025",
+          "Carroceria": "Roadster",
+          "Motorização": "Elétrico",
+          "Lugares": "2"
+        },
+        "Dimensões": {
+          "Comprimento": "4535 mm",
+          "Largura": "1913 mm",
+          "Altura": "1329 mm",
+          "Entre-eixos": "2690 mm"
+        },
+        "Especificações": {
+          "Tração": "Integral sob demanda",
+          "Câmbio": "Automático",
+          "Freio Dianteiro": "Brembo",
+          "Freio Traseiro": "Brembo"
+        },
+        "Motor Elétrico": {
+          "Potência": "510 cv",
+          "Capacidade": "77 kWh",
+          "Torque": "74 kgfm",
+          "Autonomia": "342 Km",
+          "Velocidade Máxima": "200 Km/h",
+          "Potência de recarga": "11 / 150 AC/DC"
+        }
+      },
+      "sourceSite": "Canal VE"
+    },
+    {
+      "id": 17300,
+      "slug": "ioniq-1-6-hybrid",
+      "name": "Hyundai Ioniq 1.6 Hybrid",
+      "title": "Hyundai Ioniq 1.6 Hybrid",
+      "brand": "Hyundai",
+      "year": "2023",
+      "powertrain": "Híbrido",
       "bodyType": "Hatch",
       "seats": "5",
       "traction": "Dianteira",
-      "transmission": "Automático",
-      "power": "245 cv",
-      "torque": "37,7 kgfm",
-      "range": "N/I",
-      "battery": "N/I",
-      "topSpeed": "N/I",
-      "weight": "1460 Kg",
-      "trunk": "374 L",
-      "image": "data/images/ic-235198-volkswagen-golf.webp",
-      "sourceImageUrl": "https://img1.icarros.com/dbimg/galeriaimgmodelo/0/151536_1.jpg",
-      "sourceUrl": "https://www.icarros.com.br/catalogo/marcas/volkswagen/golf",
-      "sourceSite": "iCarros",
-      "sections": {}
+      "transmission": "Automatizado (6 marchas)",
+      "power": "44  cv",
+      "torque": "17,3  kgfm",
+      "range": "850 Km",
+      "battery": "1.56 kWh",
+      "topSpeed": "185 Km/h",
+      "weight": "1422 Kg",
+      "trunk": "442 L",
+      "image": "data/images/17300-ioniq-1-6-hybrid.png",
+      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/image-2-e.png",
+      "sourceUrl": "https://canalve.com.br/ficha-tecnica/hyundai/tudo-sobre-ioniq-1-6-hybrid/",
+      "sections": {
+        "Identificação": {
+          "Fabricante/Modelo": "Hyundai Ioniq 1.6 Hybrid",
+          "Ano": "2023",
+          "Carroceria": "Hatchback",
+          "Motorização": "Híbrido",
+          "Lugares": "5"
+        },
+        "Dimensões": {
+          "Peso": "1422 Kg",
+          "Comprimento": "4470 mm",
+          "Largura": "1820 mm",
+          "Altura": "1465 mm",
+          "Entre-eixos": "2700 mm",
+          "Bitola dianteira": "1549 mm",
+          "Bitola traseira": "1562 mm",
+          "Porta-malas": "442 L"
+        },
+        "Especificações": {
+          "Tração": "Dianteira",
+          "Câmbio": "Automatizado (6 marchas)",
+          "Suspensão Dianteira": "Independente",
+          "Suspensão Traseira": "Independente",
+          "Freio Dianteiro": "Disco ventilado",
+          "Freio Traseiro": "Disco sólido",
+          "Direção": "Elétrica"
+        },
+        "Motor Elétrico": {
+          "Potência": "44  cv",
+          "Capacidade": "1.56 kWh",
+          "Torque": "17,3  kgfm",
+          "Autonomia": "850 Km",
+          "Velocidade Máxima": "185 Km/h"
+        },
+        "Motor Combustão": {
+          "Potência": "105 cv 5700 rpm cv",
+          "Torque": "15 Kgfm 4000 rpm kgfm",
+          "Cilindros": "4 em linha",
+          "Cilindrada": "395",
+          "Aspiração": "Aspirado naturalmente",
+          "Alimentação": "Injeção direta",
+          "Consumo Cidade": "18.9 Km/L",
+          "Consumo Estrada": "19.8 Km/L"
+        }
+      },
+      "sourceSite": "Canal VE"
     }
   ],
   "schedule": {
@@ -299,9 +371,9 @@
       233798
     ],
     "2026-12-20": [
-      23213,
-      19359,
-      17343
+      151009,
+      20313,
+      17300
     ],
     "2026-12-21": [
       18726,
@@ -447,6 +519,11 @@
       18790,
       17313,
       18781
+    ],
+    "2027-01-19": [
+      17316,
+      224587,
+      17290
     ]
   }
 }
