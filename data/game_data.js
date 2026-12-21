@@ -1,161 +1,171 @@
 // Arquivo gerado automaticamente por scripts/daily_shuffle.py
 window.GUESS_THE_CAR_DATA = {
   "daily": {
-    "date": "2026-12-20",
-    "roundNumber": 43,
-    "updatedAt": "2026-12-20T09:08:53",
+    "date": "2026-12-21",
+    "roundNumber": 44,
+    "updatedAt": "2026-12-21T10:16:40",
     "carsPerDay": 3,
     "totalCatalogCars": 102,
-    "remainingInDeck": 81,
+    "remainingInDeck": 75,
     "todayIds": [
-      151009,
-      20313,
-      17300
+      21724,
+      21273,
+      20317
     ],
     "todayCars": [
       {
-        "id": 151009,
-        "slug": "cnw-51009-leapmotor-b05-bev",
-        "name": "Leapmotor B05 BEV",
-        "title": "Leapmotor B05 BEV",
-        "brand": "Leapmotor",
+        "id": 21724,
+        "slug": "yuan-plus-2027",
+        "name": "BYD Yuan Plus 2027",
+        "title": "BYD Yuan Plus 2027",
+        "brand": "BYD",
         "year": "2027",
         "powertrain": "Elétrico",
-        "bodyType": "Hatch",
+        "bodyType": "SUV",
         "seats": "5",
-        "traction": "Traseira",
+        "traction": "Integral (AWD)",
         "transmission": "Automático",
-        "power": "218 cv",
-        "torque": "24,5 kgfm",
-        "range": "420 km",
-        "battery": "56 kWh",
-        "topSpeed": "170 km/h",
-        "weight": "1615 Kg",
-        "trunk": "410 L",
-        "image": "data/images/cnw-51009-leapmotor-b05-bev.jpg",
-        "sourceImageUrl": "https://www.carrosnaweb.com.br/imagensbd007/b05-2027-1.jpg",
-        "sourceUrl": "https://www.carrosnaweb.com.br/fichadetalhe.asp?codigo=51009",
-        "sourceSite": "Carros na Web",
-        "sections": {}
-      },
-      {
-        "id": 20313,
-        "slug": "cyberster",
-        "name": "MG Cyberster",
-        "title": "MG Cyberster",
-        "brand": "MG Motors",
-        "year": "2025",
-        "powertrain": "Elétrico",
-        "bodyType": "Roadster",
-        "seats": "2",
-        "traction": "Integral sob demanda",
-        "transmission": "Automático",
-        "power": "510 cv",
-        "torque": "74 kgfm",
-        "range": "342 Km",
-        "battery": "77 kWh",
+        "power": "449 cv",
+        "torque": "57,1 kgfm",
+        "range": "N/I",
+        "battery": "74.88 kWh",
         "topSpeed": "200 Km/h",
-        "weight": "N/I",
-        "trunk": "N/I",
-        "image": "data/images/20313-cyberster.jpg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/11/mg-cyberster-doors-1.jpg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/mg-motors/tudo-sobre-cyberster/",
+        "weight": "2520 Kg",
+        "trunk": "490 L",
+        "image": "data/images/21724-yuan-plus-2027.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/04/yp27.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-yuan-plus-2027/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "MG Cyberster",
-            "Ano": "2025",
-            "Carroceria": "Roadster",
+            "Fabricante/Modelo": "BYD Yuan Plus 2027",
+            "Ano": "2027",
+            "Carroceria": "SUV",
             "Motorização": "Elétrico",
-            "Lugares": "2"
+            "Lugares": "5"
           },
           "Dimensões": {
-            "Comprimento": "4535 mm",
-            "Largura": "1913 mm",
-            "Altura": "1329 mm",
-            "Entre-eixos": "2690 mm"
+            "Peso": "2520 Kg",
+            "Comprimento": "4455 mm",
+            "Largura": "1875 mm",
+            "Altura": "1615 mm",
+            "Entre-eixos": "2720 mm",
+            "Porta-malas": "490 L"
           },
           "Especificações": {
-            "Tração": "Integral sob demanda",
-            "Câmbio": "Automático",
-            "Freio Dianteiro": "Brembo",
-            "Freio Traseiro": "Brembo"
+            "Tração": "Integral (AWD)",
+            "Suspensão Dianteira": "McPherson",
+            "Suspensão Traseira": "Multi-link",
+            "Freio Dianteiro": "Disco ventilado",
+            "Freio Traseiro": "Disco ventilado"
           },
           "Motor Elétrico": {
-            "Potência": "510 cv",
-            "Capacidade": "77 kWh",
-            "Torque": "74 kgfm",
-            "Autonomia": "342 Km",
+            "Potência": "449 cv",
+            "Capacidade": "74.88 kWh",
+            "Torque": "57,1 kgfm",
             "Velocidade Máxima": "200 Km/h",
-            "Potência de recarga": "11 / 150 AC/DC"
+            "Potência de recarga": "11 kW / 205 kW AC/DC"
           }
         },
         "sourceSite": "Canal VE"
       },
       {
-        "id": 17300,
-        "slug": "ioniq-1-6-hybrid",
-        "name": "Hyundai Ioniq 1.6 Hybrid",
-        "title": "Hyundai Ioniq 1.6 Hybrid",
-        "brand": "Hyundai",
-        "year": "2023",
-        "powertrain": "Híbrido",
-        "bodyType": "Hatch",
+        "id": 21273,
+        "slug": "e5",
+        "name": "Omoda-Jaecoo Omoda E5",
+        "title": "Omoda E5",
+        "brand": "Omoda-Jaecoo",
+        "year": "2026",
+        "powertrain": "Elétrico",
+        "bodyType": "SUV",
         "seats": "5",
         "traction": "Dianteira",
-        "transmission": "Automatizado (6 marchas)",
-        "power": "44  cv",
-        "torque": "17,3  kgfm",
-        "range": "850 Km",
-        "battery": "1.56 kWh",
-        "topSpeed": "185 Km/h",
-        "weight": "1422 Kg",
-        "trunk": "442 L",
-        "image": "data/images/17300-ioniq-1-6-hybrid.png",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/image-2-e.png",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/hyundai/tudo-sobre-ioniq-1-6-hybrid/",
+        "transmission": "Automático",
+        "power": "204 cv",
+        "torque": "34,67 kgfm",
+        "range": "345 Km",
+        "battery": "61.1 kWh",
+        "topSpeed": "N/I",
+        "weight": "N/I",
+        "trunk": "340 L",
+        "image": "data/images/21273-e5.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/02/1097263943-60381364-img-potencia.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/omoda-jaecoo/tudo-sobre-e5/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "Hyundai Ioniq 1.6 Hybrid",
-            "Ano": "2023",
-            "Carroceria": "Hatchback",
-            "Motorização": "Híbrido",
+            "Fabricante/Modelo": "Omoda E5",
+            "Ano": "2026",
+            "Carroceria": "SUV",
+            "Motorização": "Elétrico",
             "Lugares": "5"
           },
           "Dimensões": {
-            "Peso": "1422 Kg",
-            "Comprimento": "4470 mm",
-            "Largura": "1820 mm",
-            "Altura": "1465 mm",
-            "Entre-eixos": "2700 mm",
-            "Bitola dianteira": "1549 mm",
-            "Bitola traseira": "1562 mm",
-            "Porta-malas": "442 L"
+            "Comprimento": "4424 mm",
+            "Largura": "1.830 mm",
+            "Altura": "1.588 mm",
+            "Entre-eixos": "2.630 mm",
+            "Porta-malas": "340 L"
           },
           "Especificações": {
             "Tração": "Dianteira",
-            "Câmbio": "Automatizado (6 marchas)",
-            "Suspensão Dianteira": "Independente",
-            "Suspensão Traseira": "Independente",
-            "Freio Dianteiro": "Disco ventilado",
-            "Freio Traseiro": "Disco sólido",
-            "Direção": "Elétrica"
+            "Câmbio": "Automático"
           },
           "Motor Elétrico": {
-            "Potência": "44  cv",
-            "Capacidade": "1.56 kWh",
-            "Torque": "17,3  kgfm",
-            "Autonomia": "850 Km",
-            "Velocidade Máxima": "185 Km/h"
+            "Potência": "204 cv",
+            "Capacidade": "61.1 kWh",
+            "Torque": "34,67 kgfm",
+            "Autonomia": "345 Km",
+            "Potência de recarga": "9,9 kW / 80kW AC/DC"
+          }
+        },
+        "sourceSite": "Canal VE"
+      },
+      {
+        "id": 20317,
+        "slug": "20317",
+        "name": "MGS5",
+        "title": "MGS5",
+        "brand": "MG Motors",
+        "year": "2025",
+        "powertrain": "Elétrico",
+        "bodyType": "SUV",
+        "seats": "5",
+        "traction": "Traseira",
+        "transmission": "Automático",
+        "power": "305 cv",
+        "torque": "35,6 kgfm",
+        "range": "351 Km",
+        "battery": "62 kWh",
+        "topSpeed": "N/I",
+        "weight": "N/I",
+        "trunk": "453 L",
+        "image": "data/images/20317-20317.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/11/MGS5.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/mg-motors/tudo-sobre/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "MGS5",
+            "Ano": "2025",
+            "Carroceria": "SUV",
+            "Motorização": "Elétrico",
+            "Lugares": "5"
           },
-          "Motor Combustão": {
-            "Potência": "105 cv 5700 rpm cv",
-            "Torque": "15 Kgfm 4000 rpm kgfm",
-            "Cilindros": "4 em linha",
-            "Cilindrada": "395",
-            "Aspiração": "Aspirado naturalmente",
-            "Alimentação": "Injeção direta",
-            "Consumo Cidade": "18.9 Km/L",
-            "Consumo Estrada": "19.8 Km/L"
+          "Dimensões": {
+            "Comprimento": "4476 mm",
+            "Largura": "1849 mm",
+            "Altura": "1621 mm",
+            "Entre-eixos": "2730 mm",
+            "Porta-malas": "453 L"
+          },
+          "Especificações": {
+            "Tração": "Traseira",
+            "Câmbio": "Automático"
+          },
+          "Motor Elétrico": {
+            "Potência": "305 cv",
+            "Capacidade": "62 kWh",
+            "Torque": "35,6 kgfm",
+            "Autonomia": "351 Km",
+            "Potência de recarga": "150 DC AC/DC"
           }
         },
         "sourceSite": "Canal VE"
@@ -378,9 +388,9 @@ window.GUESS_THE_CAR_DATA = {
         17300
       ],
       "2026-12-21": [
-        18726,
-        20313,
-        277887
+        21724,
+        21273,
+        20317
       ],
       "2026-12-22": [
         19830,
@@ -526,6 +536,11 @@ window.GUESS_THE_CAR_DATA = {
         17316,
         224587,
         17290
+      ],
+      "2027-01-20": [
+        17321,
+        19905,
+        17340
       ]
     }
   },
