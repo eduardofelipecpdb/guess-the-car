@@ -1,172 +1,176 @@
 {
-  "date": "2026-12-21",
-  "roundNumber": 44,
-  "updatedAt": "2026-12-21T10:16:40",
+  "date": "2026-12-22",
+  "roundNumber": 45,
+  "updatedAt": "2026-12-22T09:57:00",
   "carsPerDay": 3,
   "totalCatalogCars": 102,
-  "remainingInDeck": 75,
+  "remainingInDeck": 69,
   "todayIds": [
-    21724,
-    21273,
-    20317
+    18726,
+    17319,
+    151145
   ],
   "todayCars": [
     {
-      "id": 21724,
-      "slug": "yuan-plus-2027",
-      "name": "BYD Yuan Plus 2027",
-      "title": "BYD Yuan Plus 2027",
-      "brand": "BYD",
-      "year": "2027",
-      "powertrain": "Elétrico",
+      "id": 18726,
+      "slug": "8-pro-phev",
+      "name": "Caoa Chery Tiggo 8 Pro PHEV",
+      "title": "Tiggo 8 Pro PHEV",
+      "brand": "Caoa Chery",
+      "year": "2025",
+      "powertrain": "Híbrido Plug-in",
       "bodyType": "SUV",
-      "seats": "5",
-      "traction": "Integral (AWD)",
-      "transmission": "Automático",
-      "power": "449 cv",
-      "torque": "57,1 kgfm",
-      "range": "N/I",
-      "battery": "74.88 kWh",
-      "topSpeed": "200 Km/h",
-      "weight": "2520 Kg",
-      "trunk": "490 L",
-      "image": "data/images/21724-yuan-plus-2027.jpg",
-      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/04/yp27.jpg",
-      "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-yuan-plus-2027/",
-      "sections": {
-        "Identificação": {
-          "Fabricante/Modelo": "BYD Yuan Plus 2027",
-          "Ano": "2027",
-          "Carroceria": "SUV",
-          "Motorização": "Elétrico",
-          "Lugares": "5"
-        },
-        "Dimensões": {
-          "Peso": "2520 Kg",
-          "Comprimento": "4455 mm",
-          "Largura": "1875 mm",
-          "Altura": "1615 mm",
-          "Entre-eixos": "2720 mm",
-          "Porta-malas": "490 L"
-        },
-        "Especificações": {
-          "Tração": "Integral (AWD)",
-          "Suspensão Dianteira": "McPherson",
-          "Suspensão Traseira": "Multi-link",
-          "Freio Dianteiro": "Disco ventilado",
-          "Freio Traseiro": "Disco ventilado"
-        },
-        "Motor Elétrico": {
-          "Potência": "449 cv",
-          "Capacidade": "74.88 kWh",
-          "Torque": "57,1 kgfm",
-          "Velocidade Máxima": "200 Km/h",
-          "Potência de recarga": "11 kW / 205 kW AC/DC"
-        }
-      },
-      "sourceSite": "Canal VE"
-    },
-    {
-      "id": 21273,
-      "slug": "e5",
-      "name": "Omoda-Jaecoo Omoda E5",
-      "title": "Omoda E5",
-      "brand": "Omoda-Jaecoo",
-      "year": "2026",
-      "powertrain": "Elétrico",
-      "bodyType": "SUV",
-      "seats": "5",
+      "seats": "7",
       "traction": "Dianteira",
-      "transmission": "Automático",
-      "power": "204 cv",
-      "torque": "34,67 kgfm",
-      "range": "345 Km",
-      "battery": "61.1 kWh",
-      "topSpeed": "N/I",
-      "weight": "N/I",
-      "trunk": "340 L",
-      "image": "data/images/21273-e5.jpg",
-      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/02/1097263943-60381364-img-potencia.jpg",
-      "sourceUrl": "https://canalve.com.br/ficha-tecnica/omoda-jaecoo/tudo-sobre-e5/",
+      "transmission": "CVT de 1 marcha",
+      "power": "317 cv",
+      "torque": "56,6 kgfm kgfm",
+      "range": "54 Km",
+      "battery": "19.3 kWh",
+      "topSpeed": "180 Km/h",
+      "weight": "1829 Kg",
+      "trunk": "889 L",
+      "image": "data/images/18726-8-pro-phev.jpg",
+      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/08/tiggo-8-pro-phev.jpg",
+      "sourceUrl": "https://canalve.com.br/ficha-tecnica/caoa-chery/tudo-sobre-8-pro-phev/",
       "sections": {
         "Identificação": {
-          "Fabricante/Modelo": "Omoda E5",
-          "Ano": "2026",
+          "Fabricante/Modelo": "Tiggo 8 Pro PHEV",
+          "Ano": "2025",
           "Carroceria": "SUV",
-          "Motorização": "Elétrico",
-          "Lugares": "5"
+          "Lugares": "7",
+          "Plataforma": "T1X"
         },
         "Dimensões": {
-          "Comprimento": "4424 mm",
-          "Largura": "1.830 mm",
-          "Altura": "1.588 mm",
-          "Entre-eixos": "2.630 mm",
-          "Porta-malas": "340 L"
+          "Peso": "1829 Kg",
+          "Comprimento": "4722 mm",
+          "Largura": "1860 mm",
+          "Altura": "1747 mm",
+          "Entre-eixos": "2710 mm",
+          "Porta-malas": "889 L"
         },
         "Especificações": {
           "Tração": "Dianteira",
-          "Câmbio": "Automático"
+          "Câmbio": "CVT de 1 marcha",
+          "Suspensão Dianteira": "Independente, McPherson",
+          "Suspensão Traseira": "Independente,  multibraço",
+          "Freio Dianteiro": "Disco ventilado",
+          "Freio Traseiro": "Disco sólido",
+          "Direção": "Elétrica"
         },
         "Motor Elétrico": {
-          "Potência": "204 cv",
-          "Capacidade": "61.1 kWh",
-          "Torque": "34,67 kgfm",
-          "Autonomia": "345 Km",
-          "Potência de recarga": "9,9 kW / 80kW AC/DC"
+          "Potência": "317 cv",
+          "Capacidade": "19.3 kWh",
+          "Torque": "56,6 kgfm kgfm",
+          "Autonomia": "54 Km",
+          "Velocidade Máxima": "180 Km/h"
+        },
+        "Motor Combustão": {
+          "Potência": "147 cv",
+          "Torque": "22,5 kgfm kgfm",
+          "Cilindros": "4 em linha",
+          "Cilindrada": "375",
+          "Aspiração": "Turbocompressor",
+          "Alimentação": "Injeção multiponto",
+          "Consumo Cidade": "11 Km/L",
+          "Consumo Estrada": "10.9 Km/L"
         }
       },
       "sourceSite": "Canal VE"
     },
     {
-      "id": 20317,
-      "slug": "20317",
-      "name": "MGS5",
-      "title": "MGS5",
-      "brand": "MG Motors",
-      "year": "2025",
-      "powertrain": "Elétrico",
+      "id": 17319,
+      "slug": "rav4-sx-connect-hybrid-2-5",
+      "name": "Toyota RAV4 SX Connect Hybrid 2.5",
+      "title": "Toyota RAV4 SX Connect Hybrid 2.5",
+      "brand": "Toyota",
+      "year": "2022",
+      "powertrain": "Híbrido",
       "bodyType": "SUV",
       "seats": "5",
-      "traction": "Traseira",
-      "transmission": "Automático",
-      "power": "305 cv",
-      "torque": "35,6 kgfm",
-      "range": "351 Km",
-      "battery": "62 kWh",
-      "topSpeed": "N/I",
-      "weight": "N/I",
-      "trunk": "453 L",
-      "image": "data/images/20317-20317.jpg",
-      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/11/MGS5.jpg",
-      "sourceUrl": "https://canalve.com.br/ficha-tecnica/mg-motors/tudo-sobre/",
+      "traction": "Integral sob demanda",
+      "transmission": "CVT (6 marchas)",
+      "power": "59,5 /54  cv",
+      "torque": "10,3 /12,3  kgfm",
+      "range": "941 Km",
+      "battery": "1.6 kWh",
+      "topSpeed": "180 Km/h",
+      "weight": "1730 Kg",
+      "trunk": "580 L",
+      "image": "data/images/17319-rav4-sx-connect-hybrid-2-5.webp",
+      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/toyota-e.webp",
+      "sourceUrl": "https://canalve.com.br/ficha-tecnica/toyota/tudo-sobre-rav4-sx-connect-hybrid-2-5/",
       "sections": {
         "Identificação": {
-          "Fabricante/Modelo": "MGS5",
-          "Ano": "2025",
+          "Fabricante/Modelo": "Toyota RAV4 SX Connect Hybrid 2.5",
+          "Ano": "2022",
           "Carroceria": "SUV",
-          "Motorização": "Elétrico",
-          "Lugares": "5"
+          "Lugares": "5",
+          "Plataforma": "TNGA"
         },
         "Dimensões": {
-          "Comprimento": "4476 mm",
-          "Largura": "1849 mm",
-          "Altura": "1621 mm",
-          "Entre-eixos": "2730 mm",
-          "Porta-malas": "453 L"
+          "Peso": "1730 Kg",
+          "Comprimento": "4600 mm",
+          "Largura": "1855 mm",
+          "Altura": "1685 mm",
+          "Entre-eixos": "2690 mm",
+          "Bitola dianteira": "1600 mm",
+          "Bitola traseira": "1619 mm",
+          "Porta-malas": "580 L"
         },
         "Especificações": {
-          "Tração": "Traseira",
-          "Câmbio": "Automático"
+          "Tração": "Integral sob demanda",
+          "Câmbio": "CVT (6 marchas)",
+          "Suspensão Dianteira": "Independente",
+          "Suspensão Traseira": "Independente",
+          "Freio Dianteiro": "Disco ventilado",
+          "Freio Traseiro": "Disco sólido",
+          "Direção": "Elétrica"
         },
         "Motor Elétrico": {
-          "Potência": "305 cv",
-          "Capacidade": "62 kWh",
-          "Torque": "35,6 kgfm",
-          "Autonomia": "351 Km",
-          "Potência de recarga": "150 DC AC/DC"
+          "Potência": "59,5 /54  cv",
+          "Capacidade": "1.6 kWh",
+          "Torque": "10,3 /12,3  kgfm",
+          "Autonomia": "941 Km",
+          "Velocidade Máxima": "180 Km/h"
+        },
+        "Motor Combustão": {
+          "Potência": "178 cv 5700 rpm cv",
+          "Torque": "22,5 Kgfm 3600 rpm kgfm",
+          "Cilindros": "4 em linha",
+          "Cilindrada": "622",
+          "Aspiração": "Aspirado naturalmente",
+          "Alimentação": "Injeção direta e indireta",
+          "Consumo Cidade": "17.1 Km/L",
+          "Consumo Estrada": "14.5 Km/L"
         }
       },
       "sourceSite": "Canal VE"
+    },
+    {
+      "id": 151145,
+      "slug": "cnw-51145-renault-kardian-vibe-1-0",
+      "name": "Renault Kardian Vibe 1.0",
+      "title": "Renault Kardian Vibe 1.0",
+      "brand": "Renault",
+      "year": "2027",
+      "powertrain": "Combustão (Flex)",
+      "bodyType": "SUV",
+      "seats": "5",
+      "traction": "Dianteira",
+      "transmission": "Manual",
+      "power": "125 cv",
+      "torque": "22,4 kgfm",
+      "range": "450 km",
+      "battery": "N/I",
+      "topSpeed": "180 km/h",
+      "weight": "1186 Kg",
+      "trunk": "358 L",
+      "image": "data/images/cnw-51145-renault-kardian-vibe-1-0.jpg",
+      "sourceImageUrl": "https://www.carrosnaweb.com.br/imagensbd007/kardian-vibe-2026-1.jpg",
+      "sourceUrl": "https://www.carrosnaweb.com.br/fichadetalhe.asp?codigo=51145",
+      "sourceSite": "Carros na Web",
+      "sections": {}
     }
   ],
   "schedule": {
@@ -391,9 +395,9 @@
       20317
     ],
     "2026-12-22": [
-      19830,
-      17291,
-      18668
+      18726,
+      17319,
+      151145
     ],
     "2026-12-23": [
       20322,
@@ -539,6 +543,11 @@
       17321,
       19905,
       17340
+    ],
+    "2027-01-21": [
+      20322,
+      239652,
+      208408
     ]
   }
 }
