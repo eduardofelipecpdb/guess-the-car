@@ -1,120 +1,62 @@
 // Arquivo gerado automaticamente por scripts/daily_shuffle.py
 window.GUESS_THE_CAR_DATA = {
   "daily": {
-    "date": "2026-12-23",
-    "roundNumber": 46,
-    "updatedAt": "2026-12-23T09:42:37",
+    "date": "2026-12-24",
+    "roundNumber": 47,
+    "updatedAt": "2026-12-24T09:58:53",
     "carsPerDay": 3,
     "totalCatalogCars": 102,
-    "remainingInDeck": 63,
+    "remainingInDeck": 57,
     "todayIds": [
-      17273,
-      18074,
-      17259
+      17323,
+      149021,
+      20318
     ],
     "todayCars": [
       {
-        "id": 17273,
-        "slug": "kwid-e-tech-intense",
-        "name": "Renault Kwid E-Tech Intense",
-        "title": "Renault Kwid E-Tech Intense",
-        "brand": "Renault",
+        "id": 17323,
+        "slug": "330e-m-sport-2-0",
+        "name": "BMW 330e M Sport 2.0",
+        "title": "BMW 330e M Sport 2.0",
+        "brand": "BMW",
         "year": "2023",
-        "powertrain": "Elétrico",
-        "bodyType": "Hatch",
-        "seats": "4",
-        "traction": "Dianteira",
-        "transmission": "Automático (1 marcha)",
-        "power": "65  cv",
-        "torque": "11,5  kgfm",
-        "range": "186 Km",
-        "battery": "26.8 kWh",
-        "topSpeed": "130 Km/h",
-        "weight": "977 Kg",
-        "trunk": "290 L",
-        "image": "data/images/17273-kwid-e-tech-intense.webp",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/renault-kwid-e-tech-c-jpg.webp",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/renault/tudo-sobre-kwid-e-tech-intense/",
-        "sections": {
-          "Identificação": {
-            "Fabricante/Modelo": "Renault Kwid E-Tech Intense",
-            "Ano": "2023",
-            "Carroceria": "Hatchback",
-            "Motorização": "Elétrico",
-            "Lugares": "4",
-            "Plataforma": "CMF-A"
-          },
-          "Dimensões": {
-            "Peso": "977 Kg",
-            "Comprimento": "3734 mm",
-            "Largura": "1579 mm",
-            "Altura": "1500 mm",
-            "Entre-eixos": "2423 mm",
-            "Porta-malas": "290 L"
-          },
-          "Especificações": {
-            "Tração": "Dianteira",
-            "Câmbio": "Automático (1 marcha)",
-            "Suspensão Dianteira": "Independente",
-            "Suspensão Traseira": "Eixo de torção",
-            "Freio Dianteiro": "Disco ventilado",
-            "Freio Traseiro": "Tambor",
-            "Direção": "Elétrica"
-          },
-          "Motor Elétrico": {
-            "Potência": "65  cv",
-            "Capacidade": "26.8 kWh",
-            "Torque": "11,5  kgfm",
-            "Autonomia": "186 Km",
-            "Velocidade Máxima": "130 Km/h",
-            "Potência de recarga": "7 /30  AC/DC"
-          }
-        },
-        "sourceSite": "Canal VE"
-      },
-      {
-        "id": 18074,
-        "slug": "xc90-ultimate-t8",
-        "name": "Volvo XC90 Ultimate T8",
-        "title": "Volvo XC90 Ultimate T8",
-        "brand": "Volvo",
-        "year": "2024",
         "powertrain": "Híbrido Plug-in",
-        "bodyType": "SUV",
-        "seats": "7",
-        "traction": "Integral sob demanda",
+        "bodyType": "Sedã",
+        "seats": "5",
+        "traction": "Traseira",
         "transmission": "Automático (8 marchas)",
-        "power": "145  cv",
-        "torque": "31,5 kgfm",
-        "range": "49 Km",
-        "battery": "18.8 kWh",
-        "topSpeed": "180 Km/h",
-        "weight": "2354 Kg",
-        "trunk": "500 L",
-        "image": "data/images/18074-xc90-ultimate-t8.webp",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/volvo-e.webp",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/volvo/tudo-sobre-xc90-ultimate-t8/",
+        "power": "113  cv",
+        "torque": "27 kgfm",
+        "range": "37 Km",
+        "battery": "12 kWh",
+        "topSpeed": "230 Km/h",
+        "weight": "1740 Kg",
+        "trunk": "375 L",
+        "image": "data/images/17323-330e-m-sport-2-0.webp",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/bmw-e.webp",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/bmw/tudo-sobre-330e-m-sport-2-0/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "Volvo XC90 Ultimate T8",
-            "Ano": "2024",
-            "Carroceria": "SUV",
+            "Fabricante/Modelo": "BMW 330e M Sport 2.0",
+            "Ano": "2023",
+            "Carroceria": "Sedã",
             "Motorização": "Híbrido Plug-in",
-            "Lugares": "7",
-            "Plataforma": "SPA"
+            "Lugares": "5",
+            "Plataforma": "CLAR",
+            "Série": "G20"
           },
           "Dimensões": {
-            "Peso": "2354 Kg",
-            "Comprimento": "4953 mm",
-            "Largura": "1923 mm",
-            "Altura": "1767 mm",
-            "Entre-eixos": "2984 mm",
-            "Bitola dianteira": "1664 mm",
-            "Bitola traseira": "1667 mm",
-            "Porta-malas": "500 L"
+            "Peso": "1740 Kg",
+            "Comprimento": "4709 mm",
+            "Largura": "1827 mm",
+            "Altura": "1444 mm",
+            "Entre-eixos": "2851 mm",
+            "Bitola dianteira": "1573 mm",
+            "Bitola traseira": "1569 mm",
+            "Porta-malas": "375 L"
           },
           "Especificações": {
-            "Tração": "Integral sob demanda",
+            "Tração": "Traseira",
             "Câmbio": "Automático (8 marchas)",
             "Suspensão Dianteira": "Independente",
             "Suspensão Traseira": "Independente",
@@ -123,83 +65,97 @@ window.GUESS_THE_CAR_DATA = {
             "Direção": "Elétrica"
           },
           "Motor Elétrico": {
-            "Potência": "145  cv",
-            "Capacidade": "18.8 kWh",
-            "Torque": "31,5 kgfm",
-            "Autonomia": "49 Km",
-            "Velocidade Máxima": "180 Km/h"
+            "Potência": "113  cv",
+            "Capacidade": "12 kWh",
+            "Torque": "27 kgfm",
+            "Autonomia": "37 Km",
+            "Velocidade Máxima": "230 Km/h"
           },
           "Motor Combustão": {
-            "Potência": "310 cv 6000 rpm cv",
-            "Torque": "40,8 Kgfm 2200 rpm kgfm",
+            "Potência": "184 cv 5000 rpm cv",
+            "Torque": "30,6 Kgfm 1350 rpm kgfm",
             "Cilindros": "4 em linha",
-            "Cilindrada": "492",
+            "Cilindrada": "500",
             "Aspiração": "Turbocompressor",
             "Alimentação": "Injeção direta",
-            "Consumo Cidade": "10.3 Km/L",
-            "Consumo Estrada": "10.3 Km/L"
+            "Consumo Cidade": "9.5 Km/L",
+            "Consumo Estrada": "11.2 Km/L"
           }
         },
         "sourceSite": "Canal VE"
       },
       {
-        "id": 17259,
-        "slug": "03-gt-bev-63",
-        "name": "ORA 03 GT BEV 63",
-        "title": "ORA 03 GT BEV 63",
-        "brand": "ORA",
-        "year": "2024",
-        "powertrain": "Elétrico",
+        "id": 149021,
+        "slug": "cnw-49021-chevrolet-onix-eco-1-0-turbo-at",
+        "name": "Chevrolet Onix Eco 1.0 Turbo AT",
+        "title": "Chevrolet Onix Eco 1.0 Turbo AT",
+        "brand": "Chevrolet",
+        "year": "2027",
+        "powertrain": "Combustão (Flex)",
         "bodyType": "Hatch",
         "seats": "5",
         "traction": "Dianteira",
-        "transmission": "Automático (1 marcha)",
-        "power": "171  cv",
-        "torque": "25,5  kgfm",
-        "range": "319 Km",
-        "battery": "63 kWh",
-        "topSpeed": "160 Km/h",
-        "weight": "1591 Kg",
-        "trunk": "228 L",
-        "image": "data/images/17259-03-gt-bev-63.jpg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/ora-e.jpg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/ora/tudo-sobre-03-gt-bev-63/",
+        "transmission": "Automático",
+        "power": "121 cv",
+        "torque": "18,9 kgfm",
+        "range": "470 km",
+        "battery": "N/I",
+        "topSpeed": "180 km/h",
+        "weight": "1085 Kg",
+        "trunk": "303 L",
+        "image": "data/images/cnw-49021-chevrolet-onix-eco-1-0-turbo-at.jpg",
+        "sourceImageUrl": "https://www.carrosnaweb.com.br/imagensbd007/onix-eco-2027-1.jpg",
+        "sourceUrl": "https://www.carrosnaweb.com.br/fichadetalhe.asp?codigo=49021",
+        "sourceSite": "Carros na Web",
+        "sections": {}
+      },
+      {
+        "id": 20318,
+        "slug": "xpower",
+        "name": "MG4 XPower",
+        "title": "MG4 XPower",
+        "brand": "MG Motors",
+        "year": "2027",
+        "powertrain": "Elétrico",
+        "bodyType": "Hatch",
+        "seats": "5",
+        "traction": "AWD",
+        "transmission": "Automático",
+        "power": "425 cv",
+        "torque": "61 kgfm",
+        "range": "279 Km",
+        "battery": "62 kWh",
+        "topSpeed": "N/I",
+        "weight": "N/I",
+        "trunk": "350 L",
+        "image": "data/images/20318-xpower.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/11/MG4.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/mg-motors/tudo-sobre-xpower/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "ORA 03 GT BEV 63",
-            "Ano": "2024",
-            "Carroceria": "Hatchback",
+            "Fabricante/Modelo": "MG4 XPower",
+            "Ano": "2027",
+            "Carroceria": "Hatch",
             "Motorização": "Elétrico",
-            "Lugares": "5",
-            "Plataforma": "LEMON",
-            "Série": "ES11"
+            "Lugares": "5"
           },
           "Dimensões": {
-            "Peso": "1591 Kg",
-            "Comprimento": "4254 mm",
-            "Largura": "1848 mm",
-            "Altura": "1603 mm",
-            "Entre-eixos": "2650 mm",
-            "Bitola dianteira": "1593 mm",
-            "Bitola traseira": "1573 mm",
-            "Porta-malas": "228 L"
+            "Comprimento": "4287 mm",
+            "Largura": "1836 mm",
+            "Altura": "1504 mm",
+            "Entre-eixos": "2705 mm",
+            "Porta-malas": "350 L"
           },
           "Especificações": {
-            "Tração": "Dianteira",
-            "Câmbio": "Automático (1 marcha)",
-            "Suspensão Dianteira": "Independente",
-            "Suspensão Traseira": "Eixo de torção",
-            "Freio Dianteiro": "Disco ventilado",
-            "Freio Traseiro": "Disco sólido",
-            "Direção": "Elétrica"
+            "Tração": "AWD",
+            "Câmbio": "Automático"
           },
           "Motor Elétrico": {
-            "Potência": "171  cv",
-            "Capacidade": "63 kWh",
-            "Torque": "25,5  kgfm",
-            "Autonomia": "319 Km",
-            "Velocidade Máxima": "160 Km/h",
-            "Potência de recarga": "11/67  AC/DC"
+            "Potência": "425 cv",
+            "Capacidade": "62 kWh",
+            "Torque": "61 kgfm",
+            "Autonomia": "279 Km",
+            "Potência de recarga": "150 DC AC/DC"
           }
         },
         "sourceSite": "Canal VE"
@@ -437,9 +393,9 @@ window.GUESS_THE_CAR_DATA = {
         17259
       ],
       "2026-12-24": [
-        17242,
-        205486,
-        18732
+        17323,
+        149021,
+        20318
       ],
       "2026-12-25": [
         18827,
@@ -585,6 +541,11 @@ window.GUESS_THE_CAR_DATA = {
         205486,
         18668,
         17301
+      ],
+      "2027-01-23": [
+        17318,
+        17291,
+        17336
       ]
     }
   },
