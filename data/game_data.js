@@ -1,62 +1,61 @@
 // Arquivo gerado automaticamente por scripts/daily_shuffle.py
 window.GUESS_THE_CAR_DATA = {
   "daily": {
-    "date": "2026-12-24",
-    "roundNumber": 47,
-    "updatedAt": "2026-12-24T09:58:53",
+    "date": "2026-12-25",
+    "roundNumber": 48,
+    "updatedAt": "2026-12-25T10:02:06",
     "carsPerDay": 3,
     "totalCatalogCars": 102,
-    "remainingInDeck": 57,
+    "remainingInDeck": 51,
     "todayIds": [
-      17323,
-      149021,
-      20318
+      17344,
+      17346,
+      19956
     ],
     "todayCars": [
       {
-        "id": 17323,
-        "slug": "330e-m-sport-2-0",
-        "name": "BMW 330e M Sport 2.0",
-        "title": "BMW 330e M Sport 2.0",
-        "brand": "BMW",
-        "year": "2023",
+        "id": 17344,
+        "slug": "xc60-ultimate-dark-t8-2-0",
+        "name": "Volvo XC60 Ultimate Dark T8 2.0",
+        "title": "Volvo XC60 Ultimate Dark T8 2.0",
+        "brand": "Volvo",
+        "year": "2024",
         "powertrain": "Híbrido Plug-in",
-        "bodyType": "Sedã",
+        "bodyType": "SUV",
         "seats": "5",
-        "traction": "Traseira",
+        "traction": "Integral sob demanda",
         "transmission": "Automático (8 marchas)",
-        "power": "113  cv",
-        "torque": "27 kgfm",
-        "range": "37 Km",
-        "battery": "12 kWh",
-        "topSpeed": "230 Km/h",
-        "weight": "1740 Kg",
-        "trunk": "375 L",
-        "image": "data/images/17323-330e-m-sport-2-0.webp",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/bmw-e.webp",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/bmw/tudo-sobre-330e-m-sport-2-0/",
+        "power": "145  cv",
+        "torque": "31,5 kgfm",
+        "range": "55 Km",
+        "battery": "18.8 kWh",
+        "topSpeed": "180 Km/h",
+        "weight": "2174 Kg",
+        "trunk": "468 L",
+        "image": "data/images/17344-xc60-ultimate-dark-t8-2-0.png",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/volvaralhasther-1.png",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/volvo/tudo-sobre-xc60-ultimate-dark-t8-2-0/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "BMW 330e M Sport 2.0",
-            "Ano": "2023",
-            "Carroceria": "Sedã",
+            "Fabricante/Modelo": "Volvo XC60 Ultimate Dark T8 2.0",
+            "Ano": "2024",
+            "Carroceria": "SUV",
             "Motorização": "Híbrido Plug-in",
             "Lugares": "5",
-            "Plataforma": "CLAR",
-            "Série": "G20"
+            "Plataforma": "SPA"
           },
           "Dimensões": {
-            "Peso": "1740 Kg",
-            "Comprimento": "4709 mm",
-            "Largura": "1827 mm",
-            "Altura": "1444 mm",
-            "Entre-eixos": "2851 mm",
-            "Bitola dianteira": "1573 mm",
-            "Bitola traseira": "1569 mm",
-            "Porta-malas": "375 L"
+            "Peso": "2174 Kg",
+            "Comprimento": "4708 mm",
+            "Largura": "1902 mm",
+            "Altura": "1651 mm",
+            "Entre-eixos": "2865 mm",
+            "Bitola dianteira": "1655 mm",
+            "Bitola traseira": "1659 mm",
+            "Porta-malas": "468 L"
           },
           "Especificações": {
-            "Tração": "Traseira",
+            "Tração": "Integral sob demanda",
             "Câmbio": "Automático (8 marchas)",
             "Suspensão Dianteira": "Independente",
             "Suspensão Traseira": "Independente",
@@ -65,97 +64,147 @@ window.GUESS_THE_CAR_DATA = {
             "Direção": "Elétrica"
           },
           "Motor Elétrico": {
-            "Potência": "113  cv",
-            "Capacidade": "12 kWh",
-            "Torque": "27 kgfm",
-            "Autonomia": "37 Km",
-            "Velocidade Máxima": "230 Km/h"
+            "Potência": "145  cv",
+            "Capacidade": "18.8 kWh",
+            "Torque": "31,5 kgfm",
+            "Autonomia": "55 Km",
+            "Velocidade Máxima": "180 Km/h"
           },
           "Motor Combustão": {
-            "Potência": "184 cv 5000 rpm cv",
-            "Torque": "30,6 Kgfm 1350 rpm kgfm",
+            "Potência": "310 cv 6000 rpm cv",
+            "Torque": "310 cv 6000 rpm kgfm",
             "Cilindros": "4 em linha",
-            "Cilindrada": "500",
+            "Cilindrada": "493",
             "Aspiração": "Turbocompressor",
             "Alimentação": "Injeção direta",
-            "Consumo Cidade": "9.5 Km/L",
+            "Consumo Cidade": "10.1 Km/L",
             "Consumo Estrada": "11.2 Km/L"
           }
         },
         "sourceSite": "Canal VE"
       },
       {
-        "id": 149021,
-        "slug": "cnw-49021-chevrolet-onix-eco-1-0-turbo-at",
-        "name": "Chevrolet Onix Eco 1.0 Turbo AT",
-        "title": "Chevrolet Onix Eco 1.0 Turbo AT",
-        "brand": "Chevrolet",
-        "year": "2027",
-        "powertrain": "Combustão (Flex)",
-        "bodyType": "Hatch",
-        "seats": "5",
+        "id": 17346,
+        "slug": "chery-tiggo-8-pro",
+        "name": "CAOA Chery Tiggo 8 Pro",
+        "title": "CAOA Chery Tiggo 8 Pro",
+        "brand": "Caoa Chery",
+        "year": "2025",
+        "powertrain": "Híbrido",
+        "bodyType": "SUV",
+        "seats": "7",
         "traction": "Dianteira",
-        "transmission": "Automático",
-        "power": "121 cv",
-        "torque": "18,9 kgfm",
-        "range": "470 km",
-        "battery": "N/I",
-        "topSpeed": "180 km/h",
-        "weight": "1085 Kg",
-        "trunk": "303 L",
-        "image": "data/images/cnw-49021-chevrolet-onix-eco-1-0-turbo-at.jpg",
-        "sourceImageUrl": "https://www.carrosnaweb.com.br/imagensbd007/onix-eco-2027-1.jpg",
-        "sourceUrl": "https://www.carrosnaweb.com.br/fichadetalhe.asp?codigo=49021",
-        "sourceSite": "Carros na Web",
-        "sections": {}
+        "transmission": "CVT (11 marchas)",
+        "power": "95 /75  cv",
+        "torque": "17,3 /16,8  kgfm",
+        "range": "19.3 Km",
+        "battery": "19.3 kWh",
+        "topSpeed": "180 Km/h",
+        "weight": "1829 Kg",
+        "trunk": "N/I",
+        "image": "data/images/17346-chery-tiggo-8-pro.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/caoca-e.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/caoa-chery/tudo-sobre-chery-tiggo-8-pro/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "CAOA Chery Tiggo 8 Pro",
+            "Ano": "2025",
+            "Carroceria": "SUV",
+            "Lugares": "7",
+            "Plataforma": "T1X"
+          },
+          "Dimensões": {
+            "Peso": "1829 Kg",
+            "Comprimento": "4722 mm",
+            "Largura": "1860 mm",
+            "Altura": "1747 mm",
+            "Entre-eixos": "2710 mm"
+          },
+          "Especificações": {
+            "Tração": "Dianteira",
+            "Câmbio": "CVT (11 marchas)",
+            "Suspensão Dianteira": "Independente",
+            "Suspensão Traseira": "Independente",
+            "Freio Dianteiro": "Disco ventilado",
+            "Freio Traseiro": "Disco sólido",
+            "Direção": "Elétrica"
+          },
+          "Motor Elétrico": {
+            "Potência": "95 /75  cv",
+            "Capacidade": "19.3 kWh",
+            "Torque": "17,3 /16,8  kgfm",
+            "Autonomia": "19.3 Km",
+            "Velocidade Máxima": "180 Km/h"
+          },
+          "Motor Combustão": {
+            "Potência": "147 cv 5500 rpm cv",
+            "Torque": "22,5 Kgfm 1750 rpm kgfm",
+            "Cilindros": "4 em linha",
+            "Cilindrada": "375",
+            "Aspiração": "Turbocompressor",
+            "Alimentação": "Injeção multiponto",
+            "Consumo Cidade": "11 Km/L",
+            "Consumo Estrada": "10.9 Km/L"
+          }
+        },
+        "sourceSite": "Canal VE"
       },
       {
-        "id": 20318,
-        "slug": "xpower",
-        "name": "MG4 XPower",
-        "title": "MG4 XPower",
-        "brand": "MG Motors",
-        "year": "2027",
+        "id": 19956,
+        "slug": "dolphin-mini-2026",
+        "name": "BYD Dolphin Mini 2026",
+        "title": "BYD Dolphin Mini 2026",
+        "brand": "BYD",
+        "year": "2026",
         "powertrain": "Elétrico",
         "bodyType": "Hatch",
         "seats": "5",
-        "traction": "AWD",
-        "transmission": "Automático",
-        "power": "425 cv",
-        "torque": "61 kgfm",
-        "range": "279 Km",
-        "battery": "62 kWh",
-        "topSpeed": "N/I",
-        "weight": "N/I",
-        "trunk": "350 L",
-        "image": "data/images/20318-xpower.jpg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/11/MG4.jpg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/mg-motors/tudo-sobre-xpower/",
+        "traction": "Dianteira",
+        "transmission": "Automático, 1 marcha",
+        "power": "75 cv",
+        "torque": "13,76 kgfm",
+        "range": "280 Km",
+        "battery": "38 kWh",
+        "topSpeed": "130 Km/h",
+        "weight": "1.665 Kg",
+        "trunk": "230 L",
+        "image": "data/images/19956-dolphin-mini-2026.png",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/11/byd-ficha-tecnica.png",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-dolphin-mini-2026/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "MG4 XPower",
-            "Ano": "2027",
+            "Fabricante/Modelo": "BYD Dolphin Mini 2026",
+            "Ano": "2026",
             "Carroceria": "Hatch",
             "Motorização": "Elétrico",
             "Lugares": "5"
           },
           "Dimensões": {
-            "Comprimento": "4287 mm",
-            "Largura": "1836 mm",
-            "Altura": "1504 mm",
-            "Entre-eixos": "2705 mm",
-            "Porta-malas": "350 L"
+            "Peso": "1.665 Kg",
+            "Comprimento": "3780 mm",
+            "Largura": "1715 mm",
+            "Altura": "1580 mm",
+            "Entre-eixos": "2500 mm",
+            "Bitola dianteira": "1500 mm",
+            "Bitola traseira": "1500 mm",
+            "Porta-malas": "230 L"
           },
           "Especificações": {
-            "Tração": "AWD",
-            "Câmbio": "Automático"
+            "Tração": "Dianteira",
+            "Câmbio": "Automático, 1 marcha",
+            "Suspensão Dianteira": "McPherson",
+            "Suspensão Traseira": "Eixo de torção",
+            "Freio Dianteiro": "Discos ventilados",
+            "Freio Traseiro": "Discos sólidos",
+            "Direção": "Elétrica"
           },
           "Motor Elétrico": {
-            "Potência": "425 cv",
-            "Capacidade": "62 kWh",
-            "Torque": "61 kgfm",
-            "Autonomia": "279 Km",
-            "Potência de recarga": "150 DC AC/DC"
+            "Potência": "75 cv",
+            "Capacidade": "38 kWh",
+            "Torque": "13,76 kgfm",
+            "Autonomia": "280 Km",
+            "Velocidade Máxima": "130 Km/h",
+            "Potência de recarga": "6,6 kW / 40kW AC/DC"
           }
         },
         "sourceSite": "Canal VE"
@@ -398,9 +447,9 @@ window.GUESS_THE_CAR_DATA = {
         20318
       ],
       "2026-12-25": [
-        18827,
-        17315,
-        17323
+        17344,
+        17346,
+        19956
       ],
       "2026-12-26": [
         21221,
@@ -546,6 +595,11 @@ window.GUESS_THE_CAR_DATA = {
         17318,
         17291,
         17336
+      ],
+      "2027-01-24": [
+        148669,
+        17330,
+        17317
       ]
     }
   },
