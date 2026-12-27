@@ -1,196 +1,196 @@
 // Arquivo gerado automaticamente por scripts/daily_shuffle.py
 window.GUESS_THE_CAR_DATA = {
   "daily": {
-    "date": "2026-12-26",
-    "roundNumber": 49,
-    "updatedAt": "2026-12-26T09:35:41",
+    "date": "2026-12-27",
+    "roundNumber": 50,
+    "updatedAt": "2026-12-27T09:57:38",
     "carsPerDay": 3,
     "totalCatalogCars": 102,
-    "remainingInDeck": 45,
+    "remainingInDeck": 39,
     "todayIds": [
-      21263,
-      17325,
-      17235
+      19830,
+      19693,
+      23112
     ],
     "todayCars": [
       {
-        "id": 21263,
-        "slug": "captiva-ev",
-        "name": "Chevrolet Captiva EV",
-        "title": "Chevrolet Captiva EV",
-        "brand": "Chevrolet",
-        "year": "2026",
-        "powertrain": "Elétrico",
+        "id": 19830,
+        "slug": "7-phev",
+        "name": "Omoda-Jaecoo Omoda 7 PHEV",
+        "title": "Omoda 7 PHEV",
+        "brand": "Omoda-Jaecoo",
+        "year": "2025",
+        "powertrain": "Híbrido Plug-in",
         "bodyType": "SUV",
         "seats": "5",
         "traction": "Dianteira",
         "transmission": "Automático",
-        "power": "201 cv",
-        "torque": "31,6 kgfm",
-        "range": "304 Km",
-        "battery": "60 kWh",
-        "topSpeed": "N/I",
-        "weight": "N/I",
-        "trunk": "400 L",
-        "image": "data/images/21263-captiva-ev.jpg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/02/GM_CaptivaEV_04_0004.jpg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/chevrolet/tudo-sobre-captiva-ev/",
+        "power": "204  cv",
+        "torque": "31,6  kgfm",
+        "range": "1.200 Km",
+        "battery": "18.4 kWh",
+        "topSpeed": "180 Km/h",
+        "weight": "2.362 Kg",
+        "trunk": "590 L",
+        "image": "data/images/19830-7-phev.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/11/Omoda7_1920x1080_FotoAutonomia.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/omoda-jaecoo/tudo-sobre-7-phev/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "Chevrolet Captiva EV",
-            "Ano": "2026",
+            "Fabricante/Modelo": "Omoda 7 PHEV",
+            "Ano": "2025",
             "Carroceria": "SUV",
+            "Motorização": "Híbrido Plug-in",
+            "Lugares": "5"
+          },
+          "Dimensões": {
+            "Peso": "2.362 Kg",
+            "Comprimento": "4660 mm",
+            "Largura": "1875 mm",
+            "Altura": "1670 mm",
+            "Entre-eixos": "2720 mm",
+            "Porta-malas": "590 L"
+          },
+          "Especificações": {
+            "Tração": "Dianteira",
+            "Câmbio": "Automático",
+            "Suspensão Dianteira": "McPherson",
+            "Suspensão Traseira": "Multi-link",
+            "Direção": "Assistência elétrica"
+          },
+          "Motor Elétrico": {
+            "Potência": "204  cv",
+            "Capacidade": "18.4 kWh",
+            "Torque": "31,6  kgfm",
+            "Autonomia": "1.200 Km",
+            "Velocidade Máxima": "180 Km/h",
+            "Potência de recarga": "6,6 KW AC e 40 KW DC AC/DC"
+          },
+          "Motor Combustão": {
+            "Potência": "135  cv",
+            "Torque": "20,4  kgfm",
+            "Cilindros": "4",
+            "Alimentação": "Injeção direta",
+            "Consumo Cidade": "14 Km/L",
+            "Consumo Estrada": "11.9 Km/L"
+          }
+        },
+        "sourceSite": "Canal VE"
+      },
+      {
+        "id": 19693,
+        "slug": "wey-07",
+        "name": "GWM Wey 07",
+        "title": "GWM Wey 07",
+        "brand": "GWM",
+        "year": "2025",
+        "powertrain": "Híbrido Plug-in",
+        "bodyType": "SUV",
+        "seats": "6",
+        "traction": "4x4",
+        "transmission": "Automático",
+        "power": "517 cv cv",
+        "torque": "820 Nm kgfm",
+        "range": "128 Km",
+        "battery": "42.5 kWh",
+        "topSpeed": "190 Km/h",
+        "weight": "3.075 Kg",
+        "trunk": "239 L",
+        "image": "data/images/19693-wey-07.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/10/Ficha-tecnica.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/gwm/tudo-sobre-wey-07/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "GWM Wey 07",
+            "Ano": "2025",
+            "Carroceria": "SUV",
+            "Motorização": "Híbrido Plug-in",
+            "Lugares": "6"
+          },
+          "Dimensões": {
+            "Peso": "3.075 Kg",
+            "Comprimento": "5156 mm",
+            "Largura": "1.980 mm",
+            "Altura": "1.805 mm",
+            "Entre-eixos": "3.050 mm",
+            "Porta-malas": "239 L"
+          },
+          "Especificações": {
+            "Tração": "4x4",
+            "Câmbio": "Automático",
+            "Direção": "Assistida dinâmica"
+          },
+          "Motor Elétrico": {
+            "Potência": "517 cv cv",
+            "Capacidade": "42.5 kWh",
+            "Torque": "820 Nm kgfm",
+            "Autonomia": "128 Km",
+            "Velocidade Máxima": "190 Km/h",
+            "Potência de recarga": "6,6 KW AC e 60 KW DC AC/DC"
+          },
+          "Motor Combustão": {
+            "Potência": "517 cv",
+            "Torque": "820 Nm kgfm",
+            "Cilindros": "4",
+            "Alimentação": "Injeção direta"
+          }
+        },
+        "sourceSite": "Canal VE"
+      },
+      {
+        "id": 23112,
+        "slug": "urban-comfort-43-kwh",
+        "name": "MG4 Urban Comfort 43 kWh",
+        "title": "MG4 Urban Comfort 43 kWh",
+        "brand": "MG Motors",
+        "year": "2027",
+        "powertrain": "Elétrico",
+        "bodyType": "Hatch",
+        "seats": "5",
+        "traction": "Dianteira",
+        "transmission": "Automático",
+        "power": "150 cv",
+        "torque": "25,5 kgfm",
+        "range": "299 Km",
+        "battery": "42.8 kWh",
+        "topSpeed": "160 Km/h",
+        "weight": "1.422 Kg",
+        "trunk": "577 L",
+        "image": "data/images/23112-urban-comfort-43-kwh.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/08/PRATA_CYAN_repositioned.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/mg-motors/tudo-sobre-urban-comfort-43-kwh/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "MG4 Urban Comfort 43 kWh",
+            "Ano": "2027",
+            "Carroceria": "Hatch",
             "Motorização": "Elétrico",
             "Lugares": "5"
           },
           "Dimensões": {
-            "Comprimento": "4740 mm",
-            "Largura": "1.980 mm",
-            "Altura": "1.650 mm",
-            "Entre-eixos": "2.800 mm",
-            "Porta-malas": "400 L"
+            "Peso": "1.422 Kg",
+            "Comprimento": "4395 mm",
+            "Largura": "1842 mm",
+            "Altura": "1549 mm",
+            "Entre-eixos": "2750 mm",
+            "Porta-malas": "577 L"
           },
           "Especificações": {
             "Tração": "Dianteira",
-            "Câmbio": "Automático"
+            "Câmbio": "Automático",
+            "Suspensão Dianteira": "Independente McPherson",
+            "Suspensão Traseira": "Barra de torção",
+            "Freio Dianteiro": "a disco",
+            "Freio Traseiro": "a disco",
+            "Direção": "C-EPS"
           },
           "Motor Elétrico": {
-            "Potência": "201 cv",
-            "Capacidade": "60 kWh",
-            "Torque": "31,6 kgfm",
-            "Autonomia": "304 Km",
-            "Potência de recarga": "6,6 kW / 120 kW AC/DC"
-          }
-        },
-        "sourceSite": "Canal VE"
-      },
-      {
-        "id": 17325,
-        "slug": "x6-xdrive-40i-m-sport-3-0",
-        "name": "BMW X6 xDrive 40i M Sport 3.0",
-        "title": "BMW X6 xDrive 40i M Sport 3.0",
-        "brand": "BMW",
-        "year": "2024",
-        "powertrain": "Híbrido",
-        "bodyType": "SUV",
-        "seats": "5",
-        "traction": "Integral sob demanda",
-        "transmission": "Automático (8 marchas)",
-        "power": "12  cv",
-        "torque": "20,4  kgfm",
-        "range": "N/I",
-        "battery": "0.96 kWh",
-        "topSpeed": "250 Km/h",
-        "weight": "2165 Kg",
-        "trunk": "580 L",
-        "image": "data/images/17325-x6-xdrive-40i-m-sport-3-0.webp",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/bmw-e-1.webp",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/bmw/tudo-sobre-x6-xdrive-40i-m-sport-3-0/",
-        "sections": {
-          "Identificação": {
-            "Fabricante/Modelo": "BMW X6 xDrive 40i M Sport 3.0",
-            "Ano": "2024",
-            "Carroceria": "SUV",
-            "Lugares": "5",
-            "Plataforma": "CLAR",
-            "Série": "G06"
-          },
-          "Dimensões": {
-            "Peso": "2165 Kg",
-            "Comprimento": "4960 mm",
-            "Largura": "2004 mm",
-            "Altura": "1700 mm",
-            "Entre-eixos": "2975 mm",
-            "Bitola dianteira": "1678 mm",
-            "Bitola traseira": "1688 mm",
-            "Porta-malas": "580 L"
-          },
-          "Especificações": {
-            "Tração": "Integral sob demanda",
-            "Câmbio": "Automático (8 marchas)",
-            "Suspensão Dianteira": "Independente",
-            "Suspensão Traseira": "Independente",
-            "Freio Dianteiro": "Disco ventilado",
-            "Freio Traseiro": "Disco ventilado",
-            "Direção": "Elétrica"
-          },
-          "Motor Elétrico": {
-            "Potência": "12  cv",
-            "Capacidade": "0.96 kWh",
-            "Torque": "20,4  kgfm",
-            "Velocidade Máxima": "250 Km/h"
-          },
-          "Motor Combustão": {
-            "Potência": "369 cv 5200 rpm cv",
-            "Torque": "53 Kgfm 1850 rpm kgfm",
-            "Cilindros": "6 em linha",
-            "Cilindrada": "500",
-            "Aspiração": "Turbocompressor",
-            "Alimentação": "Injeção direta",
-            "Consumo Cidade": "9 Km/L",
-            "Consumo Estrada": "9.7 Km/L"
-          }
-        },
-        "sourceSite": "Canal VE"
-      },
-      {
-        "id": 17235,
-        "slug": "dolphin-gs-180",
-        "name": "BYD Dolphin GS 180",
-        "title": "BYD Dolphin GS 180",
-        "brand": "BYD",
-        "year": "2024",
-        "powertrain": "Elétrico",
-        "bodyType": "Hatch",
-        "seats": "4",
-        "traction": "Dianteira",
-        "transmission": "Automático (1 marcha)",
-        "power": "95 cv",
-        "torque": "18,3 kgfm",
-        "range": "291 Km",
-        "battery": "44.9 kWh",
-        "topSpeed": "160 Km/h",
-        "weight": "1405 Kg",
-        "trunk": "250 L",
-        "image": "data/images/17235-dolphin-gs-180.webp",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/byd-dolphin-1-jpg.webp",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-dolphin-gs-180/",
-        "sections": {
-          "Identificação": {
-            "Fabricante/Modelo": "BYD Dolphin GS 180",
-            "Ano": "2024",
-            "Carroceria": "Hatchback",
-            "Motorização": "Elétrico",
-            "Lugares": "4",
-            "Plataforma": "e-Platform 3.0",
-            "Série": "Ocean"
-          },
-          "Dimensões": {
-            "Peso": "1405 Kg",
-            "Comprimento": "4125 mm",
-            "Largura": "1770 mm",
-            "Altura": "1570 mm",
-            "Entre-eixos": "2700 mm",
-            "Bitola dianteira": "1530 mm",
-            "Bitola traseira": "1530 mm",
-            "Porta-malas": "250 L"
-          },
-          "Especificações": {
-            "Tração": "Dianteira",
-            "Câmbio": "Automático (1 marcha)",
-            "Suspensão Dianteira": "Independente",
-            "Suspensão Traseira": "Eixo de torção",
-            "Freio Dianteiro": "Disco ventilado",
-            "Freio Traseiro": "Disco sólido",
-            "Direção": "Elétrica"
-          },
-          "Motor Elétrico": {
-            "Potência": "95 cv",
-            "Capacidade": "44.9 kWh",
-            "Torque": "18,3 kgfm",
-            "Autonomia": "291 Km",
+            "Potência": "150 cv",
+            "Capacidade": "42.8 kWh",
+            "Torque": "25,5 kgfm",
+            "Autonomia": "299 Km",
             "Velocidade Máxima": "160 Km/h",
-            "Potência de recarga": "6,6 / 60  AC/DC"
+            "Potência de recarga": "11 kW / 82 kW  AC/DC"
           }
         },
         "sourceSite": "Canal VE"
@@ -443,9 +443,9 @@ window.GUESS_THE_CAR_DATA = {
         17235
       ],
       "2026-12-27": [
-        19905,
-        239652,
-        17331
+        19830,
+        19693,
+        23112
       ],
       "2026-12-28": [
         18670,
@@ -591,6 +591,11 @@ window.GUESS_THE_CAR_DATA = {
         222257,
         17331,
         18676
+      ],
+      "2027-01-26": [
+        17332,
+        23122,
+        17315
       ]
     }
   },
