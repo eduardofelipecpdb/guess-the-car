@@ -1,53 +1,123 @@
 {
-  "date": "2026-12-27",
-  "roundNumber": 50,
-  "updatedAt": "2026-12-27T09:57:38",
+  "date": "2026-12-28",
+  "roundNumber": 51,
+  "updatedAt": "2026-12-28T11:00:23",
   "carsPerDay": 3,
   "totalCatalogCars": 102,
-  "remainingInDeck": 39,
+  "remainingInDeck": 33,
   "todayIds": [
-    19830,
-    19693,
-    23112
+    18827,
+    19820,
+    17279
   ],
   "todayCars": [
     {
-      "id": 19830,
-      "slug": "7-phev",
-      "name": "Omoda-Jaecoo Omoda 7 PHEV",
-      "title": "Omoda 7 PHEV",
-      "brand": "Omoda-Jaecoo",
+      "id": 18827,
+      "slug": "haval-h6-1-5-phev19",
+      "name": "GWM Haval H6 1.5 PHEV19",
+      "title": "GWM Haval H6 1.5 PHEV19",
+      "brand": "GWM",
       "year": "2025",
       "powertrain": "Híbrido Plug-in",
       "bodyType": "SUV",
       "seats": "5",
       "traction": "Dianteira",
-      "transmission": "Automático",
-      "power": "204  cv",
-      "torque": "31,6  kgfm",
-      "range": "1.200 Km",
-      "battery": "18.4 kWh",
+      "transmission": "Automatizado (2 marchas)",
+      "power": "177 cv",
+      "torque": "30,6 kgfm",
+      "range": "74 Km",
+      "battery": "19 kWh",
       "topSpeed": "180 Km/h",
-      "weight": "2.362 Kg",
-      "trunk": "590 L",
-      "image": "data/images/19830-7-phev.jpg",
-      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/11/Omoda7_1920x1080_FotoAutonomia.jpg",
-      "sourceUrl": "https://canalve.com.br/ficha-tecnica/omoda-jaecoo/tudo-sobre-7-phev/",
+      "weight": "1890 Kg",
+      "trunk": "560 L",
+      "image": "data/images/18827-haval-h6-1-5-phev19.png",
+      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/08/haval-h6-phev19-aaa.png",
+      "sourceUrl": "https://canalve.com.br/ficha-tecnica/gwm/tudo-sobre-haval-h6-1-5-phev19/",
       "sections": {
         "Identificação": {
-          "Fabricante/Modelo": "Omoda 7 PHEV",
+          "Fabricante/Modelo": "GWM Haval H6 1.5 PHEV19",
           "Ano": "2025",
           "Carroceria": "SUV",
-          "Motorização": "Híbrido Plug-in",
+          "Lugares": "5",
+          "Plataforma": "Lemon"
+        },
+        "Dimensões": {
+          "Peso": "1890 Kg",
+          "Comprimento": "4683 mm",
+          "Largura": "1886 mm",
+          "Altura": "1730 mm",
+          "Entre-eixos": "2738 mm",
+          "Bitola dianteira": "1631 mm",
+          "Bitola traseira": "1640 mm",
+          "Porta-malas": "560 L"
+        },
+        "Especificações": {
+          "Tração": "Dianteira",
+          "Câmbio": "Automatizado (2 marchas)",
+          "Suspensão Dianteira": "Independente, McPherson",
+          "Suspensão Traseira": "Independente, multibraço",
+          "Freio Dianteiro": "Disco ventilado",
+          "Freio Traseiro": "Disco sólido",
+          "Direção": "Elétrica"
+        },
+        "Motor Elétrico": {
+          "Potência": "177 cv",
+          "Capacidade": "19 kWh",
+          "Torque": "30,6 kgfm",
+          "Autonomia": "74 Km",
+          "Velocidade Máxima": "180 Km/h",
+          "Potência de recarga": "6,6 kW AC/ 33 kW DC AC/DC"
+        },
+        "Motor Combustão": {
+          "Potência": "177 cv",
+          "Torque": "30,6 kgfm",
+          "Cilindros": "4 em linha",
+          "Cilindrada": "375",
+          "Aspiração": "Turbocompressor",
+          "Alimentação": "Injeção direta",
+          "Consumo Cidade": "13.6 Km/L",
+          "Consumo Estrada": "12.3 Km/L"
+        }
+      },
+      "sourceSite": "Canal VE"
+    },
+    {
+      "id": 19820,
+      "slug": "5-hev",
+      "name": "Omoda-Jaecoo Omoda 5 HEV",
+      "title": "Omoda 5 HEV",
+      "brand": "Omoda-Jaecoo",
+      "year": "2025",
+      "powertrain": "Híbrido",
+      "bodyType": "SUV",
+      "seats": "5",
+      "traction": "Dianteira",
+      "transmission": "Automático",
+      "power": "204  cv",
+      "torque": "31,6 kgfm",
+      "range": "1000 Km",
+      "battery": "1.83 kWh",
+      "topSpeed": "174 Km/h",
+      "weight": "2.052 Kg",
+      "trunk": "372 L",
+      "image": "data/images/19820-5-hev.jpg",
+      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/11/O5_EXTERNA2.jpg",
+      "sourceUrl": "https://canalve.com.br/ficha-tecnica/omoda-jaecoo/tudo-sobre-5-hev/",
+      "sections": {
+        "Identificação": {
+          "Fabricante/Modelo": "Omoda 5 HEV",
+          "Ano": "2025",
+          "Carroceria": "SUV",
+          "Motorização": "Híbrido",
           "Lugares": "5"
         },
         "Dimensões": {
-          "Peso": "2.362 Kg",
-          "Comprimento": "4660 mm",
-          "Largura": "1875 mm",
-          "Altura": "1670 mm",
-          "Entre-eixos": "2720 mm",
-          "Porta-malas": "590 L"
+          "Peso": "2.052 Kg",
+          "Comprimento": "4447 mm",
+          "Largura": "1824 mm",
+          "Altura": "1588 mm",
+          "Entre-eixos": "2610 mm",
+          "Porta-malas": "372 L"
         },
         "Especificações": {
           "Tração": "Dianteira",
@@ -58,137 +128,79 @@
         },
         "Motor Elétrico": {
           "Potência": "204  cv",
-          "Capacidade": "18.4 kWh",
-          "Torque": "31,6  kgfm",
-          "Autonomia": "1.200 Km",
-          "Velocidade Máxima": "180 Km/h",
-          "Potência de recarga": "6,6 KW AC e 40 KW DC AC/DC"
+          "Capacidade": "1.83 kWh",
+          "Torque": "31,6 kgfm",
+          "Autonomia": "1000 Km",
+          "Velocidade Máxima": "174 Km/h"
         },
         "Motor Combustão": {
           "Potência": "135  cv",
-          "Torque": "20,4  kgfm",
+          "Torque": "20,4 kgfm",
           "Cilindros": "4",
           "Alimentação": "Injeção direta",
-          "Consumo Cidade": "14 Km/L",
-          "Consumo Estrada": "11.9 Km/L"
+          "Consumo Cidade": "15.1 Km/L",
+          "Consumo Estrada": "13.2 Km/L"
         }
       },
       "sourceSite": "Canal VE"
     },
     {
-      "id": 19693,
-      "slug": "wey-07",
-      "name": "GWM Wey 07",
-      "title": "GWM Wey 07",
-      "brand": "GWM",
-      "year": "2025",
-      "powertrain": "Híbrido Plug-in",
+      "id": 17279,
+      "slug": "c40-8-ultimate",
+      "name": "Volvo C40 8 Ultimate",
+      "title": "Volvo C40 8 Ultimate",
+      "brand": "Volvo",
+      "year": "2023",
+      "powertrain": "Elétrico",
       "bodyType": "SUV",
-      "seats": "6",
+      "seats": "5",
       "traction": "4x4",
-      "transmission": "Automático",
-      "power": "517 cv cv",
-      "torque": "820 Nm kgfm",
-      "range": "128 Km",
-      "battery": "42.5 kWh",
-      "topSpeed": "190 Km/h",
-      "weight": "3.075 Kg",
-      "trunk": "239 L",
-      "image": "data/images/19693-wey-07.jpg",
-      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/10/Ficha-tecnica.jpg",
-      "sourceUrl": "https://canalve.com.br/ficha-tecnica/gwm/tudo-sobre-wey-07/",
+      "transmission": "Automático (1 marcha)",
+      "power": "204  cv",
+      "torque": "33,6  kgfm",
+      "range": "247 Km",
+      "battery": "78 kWh",
+      "topSpeed": "180 Km/h",
+      "weight": "2185 Kg",
+      "trunk": "414 L",
+      "image": "data/images/17279-c40-8-ultimate.webp",
+      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/volvo-c40-jpg.webp",
+      "sourceUrl": "https://canalve.com.br/ficha-tecnica/volvo/tudo-sobre-c40-8-ultimate/",
       "sections": {
         "Identificação": {
-          "Fabricante/Modelo": "GWM Wey 07",
-          "Ano": "2025",
+          "Fabricante/Modelo": "Volvo C40 8 Ultimate",
+          "Ano": "2023",
           "Carroceria": "SUV",
-          "Motorização": "Híbrido Plug-in",
-          "Lugares": "6"
+          "Motorização": "Elétrico",
+          "Lugares": "5",
+          "Plataforma": "CMA"
         },
         "Dimensões": {
-          "Peso": "3.075 Kg",
-          "Comprimento": "5156 mm",
-          "Largura": "1.980 mm",
-          "Altura": "1.805 mm",
-          "Entre-eixos": "3.050 mm",
-          "Porta-malas": "239 L"
+          "Peso": "2185 Kg",
+          "Comprimento": "4431 mm",
+          "Largura": "1850 mm",
+          "Altura": "1581 mm",
+          "Entre-eixos": "2702 mm",
+          "Bitola dianteira": "1598 mm",
+          "Bitola traseira": "1623 mm",
+          "Porta-malas": "414 L"
         },
         "Especificações": {
           "Tração": "4x4",
-          "Câmbio": "Automático",
-          "Direção": "Assistida dinâmica"
+          "Câmbio": "Automático (1 marcha)",
+          "Suspensão Dianteira": "Independente",
+          "Suspensão Traseira": "Independente",
+          "Freio Dianteiro": "Disco ventilado",
+          "Freio Traseiro": "Disco sólido",
+          "Direção": "Elétrica"
         },
         "Motor Elétrico": {
-          "Potência": "517 cv cv",
-          "Capacidade": "42.5 kWh",
-          "Torque": "820 Nm kgfm",
-          "Autonomia": "128 Km",
-          "Velocidade Máxima": "190 Km/h",
-          "Potência de recarga": "6,6 KW AC e 60 KW DC AC/DC"
-        },
-        "Motor Combustão": {
-          "Potência": "517 cv",
-          "Torque": "820 Nm kgfm",
-          "Cilindros": "4",
-          "Alimentação": "Injeção direta"
-        }
-      },
-      "sourceSite": "Canal VE"
-    },
-    {
-      "id": 23112,
-      "slug": "urban-comfort-43-kwh",
-      "name": "MG4 Urban Comfort 43 kWh",
-      "title": "MG4 Urban Comfort 43 kWh",
-      "brand": "MG Motors",
-      "year": "2027",
-      "powertrain": "Elétrico",
-      "bodyType": "Hatch",
-      "seats": "5",
-      "traction": "Dianteira",
-      "transmission": "Automático",
-      "power": "150 cv",
-      "torque": "25,5 kgfm",
-      "range": "299 Km",
-      "battery": "42.8 kWh",
-      "topSpeed": "160 Km/h",
-      "weight": "1.422 Kg",
-      "trunk": "577 L",
-      "image": "data/images/23112-urban-comfort-43-kwh.jpg",
-      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/08/PRATA_CYAN_repositioned.jpg",
-      "sourceUrl": "https://canalve.com.br/ficha-tecnica/mg-motors/tudo-sobre-urban-comfort-43-kwh/",
-      "sections": {
-        "Identificação": {
-          "Fabricante/Modelo": "MG4 Urban Comfort 43 kWh",
-          "Ano": "2027",
-          "Carroceria": "Hatch",
-          "Motorização": "Elétrico",
-          "Lugares": "5"
-        },
-        "Dimensões": {
-          "Peso": "1.422 Kg",
-          "Comprimento": "4395 mm",
-          "Largura": "1842 mm",
-          "Altura": "1549 mm",
-          "Entre-eixos": "2750 mm",
-          "Porta-malas": "577 L"
-        },
-        "Especificações": {
-          "Tração": "Dianteira",
-          "Câmbio": "Automático",
-          "Suspensão Dianteira": "Independente McPherson",
-          "Suspensão Traseira": "Barra de torção",
-          "Freio Dianteiro": "a disco",
-          "Freio Traseiro": "a disco",
-          "Direção": "C-EPS"
-        },
-        "Motor Elétrico": {
-          "Potência": "150 cv",
-          "Capacidade": "42.8 kWh",
-          "Torque": "25,5 kgfm",
-          "Autonomia": "299 Km",
-          "Velocidade Máxima": "160 Km/h",
-          "Potência de recarga": "11 kW / 82 kW  AC/DC"
+          "Potência": "204  cv",
+          "Capacidade": "78 kWh",
+          "Torque": "33,6  kgfm",
+          "Autonomia": "247 Km",
+          "Velocidade Máxima": "180 Km/h",
+          "Potência de recarga": "11 /150  AC/DC"
         }
       },
       "sourceSite": "Canal VE"
@@ -446,9 +458,9 @@
       23112
     ],
     "2026-12-28": [
-      18670,
-      21724,
-      17292
+      18827,
+      19820,
+      17279
     ],
     "2026-12-29": [
       18790,
@@ -594,6 +606,11 @@
       17332,
       23122,
       17315
+    ],
+    "2027-01-27": [
+      19937,
+      18724,
+      17241
     ]
   }
 }
