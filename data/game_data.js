@@ -1,161 +1,189 @@
 // Arquivo gerado automaticamente por scripts/daily_shuffle.py
 window.GUESS_THE_CAR_DATA = {
   "daily": {
-    "date": "2026-12-29",
-    "roundNumber": 52,
-    "updatedAt": "2026-12-29T10:38:01",
+    "date": "2026-12-30",
+    "roundNumber": 53,
+    "updatedAt": "2026-12-30T10:27:00",
     "carsPerDay": 3,
     "totalCatalogCars": 102,
-    "remainingInDeck": 27,
+    "remainingInDeck": 21,
     "todayIds": [
-      18670,
-      149061,
-      23110
+      17246,
+      21221,
+      17248
     ],
     "todayCars": [
       {
-        "id": 18670,
-        "slug": "ex5-max",
-        "name": "Geely EX5 Max",
-        "title": "Geely EX5 Max",
-        "brand": "Geely",
-        "year": "2026",
+        "id": 17246,
+        "slug": "yuan-pro-gs",
+        "name": "BYD Yuan Pro GS",
+        "title": "BYD Yuan Pro GS",
+        "brand": "BYD",
+        "year": "2025",
         "powertrain": "Elétrico",
         "bodyType": "SUV",
         "seats": "5",
         "traction": "Dianteira",
         "transmission": "Automático (1 marcha)",
-        "power": "218 cv",
-        "torque": "32,6 kgfm kgfm",
-        "range": "349 Km",
-        "battery": "60.2 kWh",
-        "topSpeed": "180 Km/h",
-        "weight": "1765 Kg",
-        "trunk": "461 L",
-        "image": "data/images/18670-ex5-max.png",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/08/geely-ex5-max.png",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/geely/tudo-sobre-ex5-max/",
+        "power": "177  cv",
+        "torque": "29,6 kgfm",
+        "range": "250 Km",
+        "battery": "45.1 kWh",
+        "topSpeed": "160 Km/h",
+        "weight": "1550 Kg",
+        "trunk": "265 L",
+        "image": "data/images/17246-yuan-pro-gs.webp",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/byd-yuan-pro-jpg.webp",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-yuan-pro-gs/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "Geely EX5 Max",
-            "Ano": "2026",
+            "Fabricante/Modelo": "BYD Yuan Pro GS",
+            "Ano": "2025",
             "Carroceria": "SUV",
+            "Motorização": "Elétrico",
             "Lugares": "5",
-            "Plataforma": "GEA"
+            "Plataforma": "e-Platform 3.0",
+            "Série": "Dynasty"
           },
           "Dimensões": {
-            "Peso": "1765 Kg",
-            "Comprimento": "4615 mm",
-            "Largura": "1901 mm",
-            "Altura": "1670 mm",
-            "Entre-eixos": "2750 mm",
-            "Bitola dianteira": "1630 mm",
-            "Bitola traseira": "1621 mm",
-            "Porta-malas": "461 L"
+            "Peso": "1550 Kg",
+            "Comprimento": "4310 mm",
+            "Largura": "1830 mm",
+            "Altura": "1675 mm",
+            "Entre-eixos": "2620 mm",
+            "Porta-malas": "265 L"
           },
           "Especificações": {
             "Tração": "Dianteira",
             "Câmbio": "Automático (1 marcha)",
             "Suspensão Dianteira": "Independente",
-            "Suspensão Traseira": "Independente",
+            "Suspensão Traseira": "Eixo de torção",
             "Freio Dianteiro": "Disco ventilado",
             "Freio Traseiro": "Disco sólido",
             "Direção": "Elétrica"
           },
           "Motor Elétrico": {
-            "Potência": "218 cv",
-            "Capacidade": "60.2 kWh",
-            "Torque": "32,6 kgfm kgfm",
-            "Autonomia": "349 Km",
-            "Velocidade Máxima": "180 Km/h",
-            "Potência de recarga": "11 kW AC/ 100 kW DC AC/DC"
+            "Potência": "177  cv",
+            "Capacidade": "45.1 kWh",
+            "Torque": "29,6 kgfm",
+            "Autonomia": "250 Km",
+            "Velocidade Máxima": "160 Km/h"
           }
         },
         "sourceSite": "Canal VE"
       },
       {
-        "id": 149061,
-        "slug": "cnw-49061-chevrolet-onix-sedan-eco-1-0-turbo-at",
-        "name": "Chevrolet Onix Sedan Eco 1.0 Turbo AT",
-        "title": "Chevrolet Onix Sedan Eco 1.0 Turbo AT",
-        "brand": "Chevrolet",
-        "year": "2027",
-        "powertrain": "Combustão (Flex)",
-        "bodyType": "Sedã",
-        "seats": "5",
-        "traction": "Dianteira",
-        "transmission": "Automático",
-        "power": "121 cv",
-        "torque": "18,9 kgfm",
-        "range": "488 km",
-        "battery": "N/I",
-        "topSpeed": "180 km/h",
-        "weight": "1102 Kg",
-        "trunk": "500 L",
-        "image": "data/images/cnw-49061-chevrolet-onix-sedan-eco-1-0-turbo-at.jpg",
-        "sourceImageUrl": "https://www.carrosnaweb.com.br/imagensbd007/Onix-Sedan-Turbo-AT-2026-1.jpg",
-        "sourceUrl": "https://www.carrosnaweb.com.br/fichadetalhe.asp?codigo=49061",
-        "sourceSite": "Carros na Web",
-        "sections": {}
-      },
-      {
-        "id": 23110,
-        "slug": "atto-2-gs",
-        "name": "BYD Atto 2 GS",
-        "title": "BYD Atto 2 GS",
-        "brand": "BYD",
-        "year": "2027",
-        "powertrain": "Híbrido Plug-in flex",
+        "id": 21221,
+        "slug": "7-shs-p",
+        "name": "Omoda-Jaecoo Jaecoo 7 SHS-P",
+        "title": "Jaecoo 7 SHS-P",
+        "brand": "Omoda-Jaecoo",
+        "year": "2025",
+        "powertrain": "Híbrido Plug-in",
         "bodyType": "SUV",
         "seats": "5",
         "traction": "Dianteira",
         "transmission": "Automático",
-        "power": "197 cv",
-        "torque": "30,59 kgfm",
-        "range": "1.045 Km",
-        "battery": "18.03 kWh",
-        "topSpeed": "180 Km/h",
-        "weight": "2.110 Kg",
-        "trunk": "455 L",
-        "image": "data/images/23110-atto-2-gs.jpg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/08/banner-2-atto2-dm-i-pc2.jpg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-atto-2-gs/",
+        "power": "204 cv",
+        "torque": "31,6 kgfm",
+        "range": "1.200 Km",
+        "battery": "18.3 kWh",
+        "topSpeed": "N/I",
+        "weight": "N/I",
+        "trunk": "500 L",
+        "image": "data/images/21221-7-shs-p.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/02/j7shsp.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/omoda-jaecoo/tudo-sobre-7-shs-p/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "BYD Atto 2 GS",
-            "Ano": "2027",
+            "Fabricante/Modelo": "Jaecoo 7 SHS-P",
+            "Ano": "2025",
             "Carroceria": "SUV",
-            "Motorização": "Híbrido Plug-in flex",
+            "Motorização": "Híbrido Plug-in",
             "Lugares": "5"
           },
           "Dimensões": {
-            "Peso": "2.110 Kg",
-            "Comprimento": "4330 mm",
-            "Largura": "1830 mm",
-            "Altura": "1670 mm",
-            "Entre-eixos": "2620 mm",
-            "Porta-malas": "455 L"
+            "Comprimento": "4500 mm",
+            "Largura": "1.865 mm",
+            "Altura": "1.670 mm",
+            "Entre-eixos": "2.672 mm",
+            "Porta-malas": "500 L"
           },
           "Especificações": {
             "Tração": "Dianteira",
-            "Câmbio": "Automático",
-            "Suspensão Dianteira": "McPherson",
+            "Câmbio": "Automático"
+          },
+          "Motor Elétrico": {
+            "Potência": "204 cv",
+            "Capacidade": "18.3 kWh",
+            "Torque": "31,6 kgfm",
+            "Autonomia": "1.200 Km",
+            "Potência de recarga": "6,6 kW / 40 kW AC/DC"
+          },
+          "Motor Combustão": {
+            "Potência": "135 cv",
+            "Torque": "20,4 kgfm",
+            "Alimentação": "Injeção direta",
+            "Transmissão": "DHT",
+            "Consumo Cidade": "15.1 Km/L"
+          }
+        },
+        "sourceSite": "Canal VE"
+      },
+      {
+        "id": 17248,
+        "slug": "ejs-1",
+        "name": "JAC EJS 1",
+        "title": "JAC EJS 1",
+        "brand": "JAC",
+        "year": "2023",
+        "powertrain": "Elétrico",
+        "bodyType": "Hatch",
+        "seats": "5",
+        "traction": "Dianteira",
+        "transmission": "Automático (1 marcha)",
+        "power": "62  cv",
+        "torque": "15,3  kgfm",
+        "range": "161 Km",
+        "battery": "30.2 kWh",
+        "topSpeed": "110 Km/h",
+        "weight": "1180 Kg",
+        "trunk": "121 L",
+        "image": "data/images/17248-ejs-1.webp",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/JAC-E-JS1-jpg.webp",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/jac/tudo-sobre-ejs-1/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "JAC EJS 1",
+            "Ano": "2023",
+            "Carroceria": "Hatchback",
+            "Motorização": "Elétrico",
+            "Lugares": "5"
+          },
+          "Dimensões": {
+            "Peso": "1180 Kg",
+            "Comprimento": "3650 mm",
+            "Largura": "1670 mm",
+            "Altura": "1540 mm",
+            "Entre-eixos": "2390 mm",
+            "Porta-malas": "121 L"
+          },
+          "Especificações": {
+            "Tração": "Dianteira",
+            "Câmbio": "Automático (1 marcha)",
+            "Suspensão Dianteira": "Independente",
             "Suspensão Traseira": "Eixo de torção",
             "Freio Dianteiro": "Disco ventilado",
             "Freio Traseiro": "Disco sólido",
-            "Direção": "C-EPS"
+            "Direção": "Elétrica"
           },
           "Motor Elétrico": {
-            "Potência": "197 cv",
-            "Capacidade": "18.03 kWh",
-            "Torque": "30,59 kgfm",
-            "Autonomia": "1.045 Km",
-            "Velocidade Máxima": "180 Km/h",
-            "Potência de recarga": "6,6 AC/DC"
-          },
-          "Motor Combustão": {
-            "Potência": "197 cv",
-            "Torque": "30,59 kgfm"
+            "Potência": "62  cv",
+            "Capacidade": "30.2 kWh",
+            "Torque": "15,3  kgfm",
+            "Autonomia": "161 Km",
+            "Velocidade Máxima": "110 Km/h",
+            "Potência de recarga": "7 /40  AC/DC"
           }
         },
         "sourceSite": "Canal VE"
@@ -423,9 +451,9 @@ window.GUESS_THE_CAR_DATA = {
         23110
       ],
       "2026-12-30": [
-        17331,
-        17344,
-        20318
+        17246,
+        21221,
+        17248
       ],
       "2026-12-31": [
         19937,
@@ -571,6 +599,11 @@ window.GUESS_THE_CAR_DATA = {
         17333,
         22666,
         23225
+      ],
+      "2027-01-29": [
+        20310,
+        17322,
+        17335
       ]
     }
   },
