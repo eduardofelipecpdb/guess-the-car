@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-30",
-  "roundNumber": 53,
-  "updatedAt": "2026-12-30T10:27:00",
+  "date": "2026-12-31",
+  "roundNumber": 54,
+  "updatedAt": "2026-12-31T10:25:44",
   "carsPerDay": 3,
   "totalCatalogCars": 102,
-  "remainingInDeck": 21,
+  "remainingInDeck": 15,
   "todayIds": [
-    17246,
-    21221,
-    17248
+    17244,
+    18732,
+    17264
   ],
   "todayCars": [
     {
-      "id": 17246,
-      "slug": "yuan-pro-gs",
-      "name": "BYD Yuan Pro GS",
-      "title": "BYD Yuan Pro GS",
+      "id": 17244,
+      "slug": "yuan-plus-gl-310",
+      "name": "BYD Yuan Plus GL 310",
+      "title": "BYD Yuan Plus GL 310",
       "brand": "BYD",
-      "year": "2025",
+      "year": "2024",
       "powertrain": "Elétrico",
       "bodyType": "SUV",
       "seats": "5",
-      "traction": "Dianteira",
-      "transmission": "Automático (1 marcha)",
-      "power": "177  cv",
-      "torque": "29,6 kgfm",
-      "range": "250 Km",
-      "battery": "45.1 kWh",
-      "topSpeed": "160 Km/h",
-      "weight": "1550 Kg",
-      "trunk": "265 L",
-      "image": "data/images/17246-yuan-pro-gs.webp",
-      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/byd-yuan-pro-jpg.webp",
-      "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-yuan-pro-gs/",
+      "traction": "N/I",
+      "transmission": "Automático",
+      "power": "N/I",
+      "torque": "N/I",
+      "range": "N/I",
+      "battery": "N/I",
+      "topSpeed": "N/I",
+      "weight": "1700 Kg",
+      "trunk": "440 L",
+      "image": "data/images/17244-yuan-plus-gl-310.webp",
+      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/byd-yuan-plus-jpg.webp",
+      "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-yuan-plus-gl-310/",
       "sections": {
         "Identificação": {
-          "Fabricante/Modelo": "BYD Yuan Pro GS",
-          "Ano": "2025",
+          "Fabricante/Modelo": "BYD Yuan Plus GL 310",
+          "Ano": "2024",
           "Carroceria": "SUV",
           "Motorização": "Elétrico",
           "Lugares": "5",
@@ -44,127 +44,115 @@
           "Série": "Dynasty"
         },
         "Dimensões": {
-          "Peso": "1550 Kg",
-          "Comprimento": "4310 mm",
-          "Largura": "1830 mm",
-          "Altura": "1675 mm",
-          "Entre-eixos": "2620 mm",
-          "Porta-malas": "265 L"
+          "Peso": "1700 Kg",
+          "Comprimento": "4455 mm",
+          "Largura": "1875 mm",
+          "Altura": "1615 mm",
+          "Entre-eixos": "2720 mm",
+          "Porta-malas": "440 L"
+        }
+      },
+      "sourceSite": "Canal VE"
+    },
+    {
+      "id": 18732,
+      "slug": "aion-es-plus",
+      "name": "GAC Aion ES Plus",
+      "title": "GAC Aion ES Plus",
+      "brand": "GAC",
+      "year": "2025",
+      "powertrain": "Elétrico",
+      "bodyType": "Sedã",
+      "seats": "5",
+      "traction": "Dianteira",
+      "transmission": "Automático (1 marcha)",
+      "power": "136 cv",
+      "torque": "22,9 kgfm",
+      "range": "314 Km",
+      "battery": "55.2 kWh",
+      "topSpeed": "130 Km/h",
+      "weight": "1658 Kg",
+      "trunk": "453 L",
+      "image": "data/images/18732-aion-es-plus.png",
+      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/08/GAC-Aion.png",
+      "sourceUrl": "https://canalve.com.br/ficha-tecnica/gac/tudo-sobre-aion-es-plus/",
+      "sections": {
+        "Identificação": {
+          "Fabricante/Modelo": "GAC Aion ES Plus",
+          "Ano": "2025",
+          "Carroceria": "Sedã",
+          "Lugares": "5",
+          "Plataforma": "GEP 2.0"
+        },
+        "Dimensões": {
+          "Peso": "1658 Kg",
+          "Comprimento": "4810 mm",
+          "Largura": "1880 mm",
+          "Altura": "1545 mm",
+          "Entre-eixos": "2750 mm",
+          "Porta-malas": "453 L"
         },
         "Especificações": {
           "Tração": "Dianteira",
           "Câmbio": "Automático (1 marcha)",
-          "Suspensão Dianteira": "Independente",
+          "Suspensão Dianteira": "Independente, McPherson",
           "Suspensão Traseira": "Eixo de torção",
           "Freio Dianteiro": "Disco ventilado",
           "Freio Traseiro": "Disco sólido",
           "Direção": "Elétrica"
         },
         "Motor Elétrico": {
-          "Potência": "177  cv",
-          "Capacidade": "45.1 kWh",
-          "Torque": "29,6 kgfm",
-          "Autonomia": "250 Km",
-          "Velocidade Máxima": "160 Km/h"
+          "Potência": "136 cv",
+          "Capacidade": "55.2 kWh",
+          "Torque": "22,9 kgfm",
+          "Autonomia": "314 Km",
+          "Velocidade Máxima": "130 Km/h",
+          "Potência de recarga": "6,6 kW AC/ 68 kW DC AC/DC"
         }
       },
       "sourceSite": "Canal VE"
     },
     {
-      "id": 21221,
-      "slug": "7-shs-p",
-      "name": "Omoda-Jaecoo Jaecoo 7 SHS-P",
-      "title": "Jaecoo 7 SHS-P",
-      "brand": "Omoda-Jaecoo",
-      "year": "2025",
-      "powertrain": "Híbrido Plug-in",
-      "bodyType": "SUV",
-      "seats": "5",
-      "traction": "Dianteira",
-      "transmission": "Automático",
-      "power": "204 cv",
-      "torque": "31,6 kgfm",
-      "range": "1.200 Km",
-      "battery": "18.3 kWh",
-      "topSpeed": "N/I",
-      "weight": "N/I",
-      "trunk": "500 L",
-      "image": "data/images/21221-7-shs-p.jpg",
-      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2026/02/j7shsp.jpg",
-      "sourceUrl": "https://canalve.com.br/ficha-tecnica/omoda-jaecoo/tudo-sobre-7-shs-p/",
-      "sections": {
-        "Identificação": {
-          "Fabricante/Modelo": "Jaecoo 7 SHS-P",
-          "Ano": "2025",
-          "Carroceria": "SUV",
-          "Motorização": "Híbrido Plug-in",
-          "Lugares": "5"
-        },
-        "Dimensões": {
-          "Comprimento": "4500 mm",
-          "Largura": "1.865 mm",
-          "Altura": "1.670 mm",
-          "Entre-eixos": "2.672 mm",
-          "Porta-malas": "500 L"
-        },
-        "Especificações": {
-          "Tração": "Dianteira",
-          "Câmbio": "Automático"
-        },
-        "Motor Elétrico": {
-          "Potência": "204 cv",
-          "Capacidade": "18.3 kWh",
-          "Torque": "31,6 kgfm",
-          "Autonomia": "1.200 Km",
-          "Potência de recarga": "6,6 kW / 40 kW AC/DC"
-        },
-        "Motor Combustão": {
-          "Potência": "135 cv",
-          "Torque": "20,4 kgfm",
-          "Alimentação": "Injeção direta",
-          "Transmissão": "DHT",
-          "Consumo Cidade": "15.1 Km/L"
-        }
-      },
-      "sourceSite": "Canal VE"
-    },
-    {
-      "id": 17248,
-      "slug": "ejs-1",
-      "name": "JAC EJS 1",
-      "title": "JAC EJS 1",
-      "brand": "JAC",
-      "year": "2023",
+      "id": 17264,
+      "slug": "03-skin-bev-48",
+      "name": "ORA 03 Skin BEV 48",
+      "title": "ORA 03 Skin BEV 48",
+      "brand": "ORA",
+      "year": "2024",
       "powertrain": "Elétrico",
       "bodyType": "Hatch",
       "seats": "5",
       "traction": "Dianteira",
       "transmission": "Automático (1 marcha)",
-      "power": "62  cv",
-      "torque": "15,3  kgfm",
-      "range": "161 Km",
-      "battery": "30.2 kWh",
-      "topSpeed": "110 Km/h",
-      "weight": "1180 Kg",
-      "trunk": "121 L",
-      "image": "data/images/17248-ejs-1.webp",
-      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/JAC-E-JS1-jpg.webp",
-      "sourceUrl": "https://canalve.com.br/ficha-tecnica/jac/tudo-sobre-ejs-1/",
+      "power": "171  cv",
+      "torque": "25,5  kgfm",
+      "range": "232 Km",
+      "battery": "48 kWh",
+      "topSpeed": "160 Km/h",
+      "weight": "1586 Kg",
+      "trunk": "228 L",
+      "image": "data/images/17264-03-skin-bev-48.webp",
+      "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/gwm-ora-3-jpg-1.webp",
+      "sourceUrl": "https://canalve.com.br/ficha-tecnica/ora/tudo-sobre-03-skin-bev-48/",
       "sections": {
         "Identificação": {
-          "Fabricante/Modelo": "JAC EJS 1",
-          "Ano": "2023",
+          "Fabricante/Modelo": "ORA 03 Skin BEV 48",
+          "Ano": "2024",
           "Carroceria": "Hatchback",
           "Motorização": "Elétrico",
-          "Lugares": "5"
+          "Lugares": "5",
+          "Plataforma": "LEMON",
+          "Série": "ES11"
         },
         "Dimensões": {
-          "Peso": "1180 Kg",
-          "Comprimento": "3650 mm",
-          "Largura": "1670 mm",
-          "Altura": "1540 mm",
-          "Entre-eixos": "2390 mm",
-          "Porta-malas": "121 L"
+          "Peso": "1586 Kg",
+          "Comprimento": "4235 mm",
+          "Largura": "1825 mm",
+          "Altura": "1603 mm",
+          "Entre-eixos": "2650 mm",
+          "Bitola dianteira": "1577 mm",
+          "Bitola traseira": "1577 mm",
+          "Porta-malas": "228 L"
         },
         "Especificações": {
           "Tração": "Dianteira",
@@ -176,12 +164,12 @@
           "Direção": "Elétrica"
         },
         "Motor Elétrico": {
-          "Potência": "62  cv",
-          "Capacidade": "30.2 kWh",
-          "Torque": "15,3  kgfm",
-          "Autonomia": "161 Km",
-          "Velocidade Máxima": "110 Km/h",
-          "Potência de recarga": "7 /40  AC/DC"
+          "Potência": "171  cv",
+          "Capacidade": "48 kWh",
+          "Torque": "25,5  kgfm",
+          "Autonomia": "232 Km",
+          "Velocidade Máxima": "160 Km/h",
+          "Potência de recarga": "11 /64  AC/DC"
         }
       },
       "sourceSite": "Canal VE"
@@ -454,9 +442,9 @@
       17248
     ],
     "2026-12-31": [
-      19937,
-      208408,
-      151919
+      17244,
+      18732,
+      17264
     ],
     "2027-01-01": [
       17332,
@@ -602,6 +590,11 @@
       20310,
       17322,
       17335
+    ],
+    "2027-01-30": [
+      17242,
+      17292,
+      147796
     ]
   }
 }
