@@ -1,83 +1,23 @@
 // Arquivo gerado automaticamente por scripts/daily_shuffle.py
 window.GUESS_THE_CAR_DATA = {
   "daily": {
-    "date": "2027-01-01",
-    "roundNumber": 55,
-    "updatedAt": "2027-01-01T10:50:12",
+    "date": "2027-01-02",
+    "roundNumber": 56,
+    "updatedAt": "2027-01-02T10:02:44",
     "carsPerDay": 3,
     "totalCatalogCars": 102,
-    "remainingInDeck": 9,
+    "remainingInDeck": 3,
     "todayIds": [
-      19958,
-      17281,
-      152317
+      17280,
+      18705,
+      17324
     ],
     "todayCars": [
       {
-        "id": 19958,
-        "slug": "dolphin-gs-2026",
-        "name": "BYD Dolphin GS 2026",
-        "title": "BYD Dolphin GS 2026",
-        "brand": "BYD",
-        "year": "2026",
-        "powertrain": "Elétrico",
-        "bodyType": "Hatch",
-        "seats": "5",
-        "traction": "Dianteira",
-        "transmission": "Automático",
-        "power": "95 cv",
-        "torque": "18,36 kgfm",
-        "range": "291 Km",
-        "battery": "44.9 kWh",
-        "topSpeed": "158 Km/h",
-        "weight": "1.815 Kg",
-        "trunk": "375 L",
-        "image": "data/images/19958-dolphin-gs-2026.jpg",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/11/GS-1.jpg",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/byd/tudo-sobre-dolphin-gs-2026/",
-        "sections": {
-          "Identificação": {
-            "Fabricante/Modelo": "BYD Dolphin GS 2026",
-            "Ano": "2026",
-            "Carroceria": "Hatch",
-            "Motorização": "Elétrico",
-            "Lugares": "5"
-          },
-          "Dimensões": {
-            "Peso": "1.815 Kg",
-            "Comprimento": "4125 mm",
-            "Largura": "1770 mm",
-            "Altura": "1570 mm",
-            "Entre-eixos": "2700 mm",
-            "Bitola dianteira": "1350 mm",
-            "Bitola traseira": "1350 mm",
-            "Porta-malas": "375 L"
-          },
-          "Especificações": {
-            "Tração": "Dianteira",
-            "Câmbio": "Automático",
-            "Suspensão Dianteira": "McPherson",
-            "Suspensão Traseira": "Eixo de torção",
-            "Freio Dianteiro": "Discos ventilados",
-            "Freio Traseiro": "Discos sólidos",
-            "Direção": "Elétrica"
-          },
-          "Motor Elétrico": {
-            "Potência": "95 cv",
-            "Capacidade": "44.9 kWh",
-            "Torque": "18,36 kgfm",
-            "Autonomia": "291 Km",
-            "Velocidade Máxima": "158 Km/h",
-            "Potência de recarga": "6,6 KW / 60 KW  AC/DC"
-          }
-        },
-        "sourceSite": "Canal VE"
-      },
-      {
-        "id": 17281,
-        "slug": "ex30-e60-ultra",
-        "name": "Volvo EX30 E60 Ultra",
-        "title": "Volvo EX30 E60 Ultra",
+        "id": 17280,
+        "slug": "ec40-6-plus",
+        "name": "Volvo EC40 6 Plus",
+        "title": "Volvo EC40 6 Plus",
         "brand": "Volvo",
         "year": "2024",
         "powertrain": "Elétrico",
@@ -85,34 +25,34 @@ window.GUESS_THE_CAR_DATA = {
         "seats": "5",
         "traction": "Traseira",
         "transmission": "Automático (1 marcha)",
-        "power": "272  cv",
-        "torque": "35  kgfm",
-        "range": "338 Km",
-        "battery": "69 kWh",
+        "power": "238  cv",
+        "torque": "42,8  kgfm",
+        "range": "367 Km",
+        "battery": "68 kWh",
         "topSpeed": "180 Km/h",
-        "weight": "1850 Kg",
-        "trunk": "318 L",
-        "image": "data/images/17281-ex30-e60-ultra.webp",
-        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/volvo-ex30-jpg.webp",
-        "sourceUrl": "https://canalve.com.br/ficha-tecnica/volvo/tudo-sobre-ex30-e60-ultra/",
+        "weight": "2030 Kg",
+        "trunk": "419 L",
+        "image": "data/images/17280-ec40-6-plus.webp",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/05/volvo-ec40-jpg.webp",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/volvo/tudo-sobre-ec40-6-plus/",
         "sections": {
           "Identificação": {
-            "Fabricante/Modelo": "Volvo EX30 E60 Ultra",
+            "Fabricante/Modelo": "Volvo EC40 6 Plus",
             "Ano": "2024",
             "Carroceria": "SUV",
             "Motorização": "Elétrico",
             "Lugares": "5",
-            "Plataforma": "SEA"
+            "Plataforma": "CMA"
           },
           "Dimensões": {
-            "Peso": "1850 Kg",
-            "Comprimento": "4233 mm",
-            "Largura": "1836 mm",
-            "Altura": "1555 mm",
-            "Entre-eixos": "2650 mm",
-            "Bitola dianteira": "1590 mm",
-            "Bitola traseira": "1593 mm",
-            "Porta-malas": "318 L"
+            "Peso": "2030 Kg",
+            "Comprimento": "4440 mm",
+            "Largura": "1863 mm",
+            "Altura": "1647 mm",
+            "Entre-eixos": "2701 mm",
+            "Bitola dianteira": "1601 mm",
+            "Bitola traseira": "1610 mm",
+            "Porta-malas": "419 L"
           },
           "Especificações": {
             "Tração": "Traseira",
@@ -124,40 +64,143 @@ window.GUESS_THE_CAR_DATA = {
             "Direção": "Elétrica"
           },
           "Motor Elétrico": {
-            "Potência": "272  cv",
-            "Capacidade": "69 kWh",
-            "Torque": "35  kgfm",
-            "Autonomia": "338 Km",
+            "Potência": "238  cv",
+            "Capacidade": "68 kWh",
+            "Torque": "42,8  kgfm",
+            "Autonomia": "367 Km",
             "Velocidade Máxima": "180 Km/h",
-            "Potência de recarga": "11 /153  AC/DC"
+            "Potência de recarga": "150  AC/DC"
           }
         },
         "sourceSite": "Canal VE"
       },
       {
-        "id": 152317,
-        "slug": "cnw-52317-volkswagen-saveiro-robust-etanol-1-6-cs",
-        "name": "Volkswagen Saveiro Robust Etanol 1.6 CS",
-        "title": "Volkswagen Saveiro Robust Etanol 1.6 CS",
-        "brand": "Volkswagen",
-        "year": "2027",
-        "powertrain": "Combustão (Flex)",
-        "bodyType": "Picape",
-        "seats": "2",
-        "traction": "Dianteira",
-        "transmission": "Manual",
-        "power": "116 cv",
-        "torque": "16,1 kgfm",
-        "range": "490 km",
-        "battery": "N/I",
-        "topSpeed": "181 km/h",
-        "weight": "1075 Kg",
-        "trunk": "924 L",
-        "image": "data/images/cnw-52317-volkswagen-saveiro-robust-etanol-1-6-cs.jpg",
-        "sourceImageUrl": "https://www.carrosnaweb.com.br/imagensbd007/saveiro-robust-cs-2024-1.jpg",
-        "sourceUrl": "https://www.carrosnaweb.com.br/fichadetalhe.asp?codigo=52317",
-        "sourceSite": "Carros na Web",
-        "sections": {}
+        "id": 18705,
+        "slug": "x",
+        "name": "Zeekr X",
+        "title": "Zeekr X",
+        "brand": "Zeekr",
+        "year": "2025",
+        "powertrain": "Elétrico",
+        "bodyType": "SUV",
+        "seats": "5",
+        "traction": "Integral sob demanda",
+        "transmission": "Automático (1 marcha)",
+        "power": "428 cv",
+        "torque": "55 kgfm kgfm",
+        "range": "304 Km",
+        "battery": "66 kWh",
+        "topSpeed": "190 Km/h",
+        "weight": "1960 Kg",
+        "trunk": "362 L",
+        "image": "data/images/18705-x.jpg",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/08/Zeekr-X.jpg",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/zeekr/tudo-sobre-x/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "Zeekr X",
+            "Ano": "2025",
+            "Carroceria": "SUV",
+            "Lugares": "5",
+            "Plataforma": "SEA"
+          },
+          "Dimensões": {
+            "Peso": "1960 Kg",
+            "Comprimento": "4432 mm",
+            "Largura": "1836 mm",
+            "Altura": "1566 mm",
+            "Entre-eixos": "2750 mm",
+            "Porta-malas": "362 L"
+          },
+          "Especificações": {
+            "Tração": "Integral sob demanda",
+            "Câmbio": "Automático (1 marcha)",
+            "Suspensão Dianteira": "Independente",
+            "Suspensão Traseira": "Independente",
+            "Freio Dianteiro": "Disco ventilado",
+            "Freio Traseiro": "Disco ventilado",
+            "Direção": "Elétrica"
+          },
+          "Motor Elétrico": {
+            "Potência": "428 cv",
+            "Capacidade": "66 kWh",
+            "Torque": "55 kgfm kgfm",
+            "Autonomia": "304 Km",
+            "Velocidade Máxima": "190 Km/h",
+            "Potência de recarga": "22 kW AC/ 153 kW DC AC/DC"
+          }
+        },
+        "sourceSite": "Canal VE"
+      },
+      {
+        "id": 17324,
+        "slug": "x3-xdrive-30e",
+        "name": "BMW X3 xDrive 30e",
+        "title": "BMW X3 xDrive 30e",
+        "brand": "BMW",
+        "year": "2023",
+        "powertrain": "Híbrido Plug-in",
+        "bodyType": "SUV",
+        "seats": "5",
+        "traction": "Integral sob demanda",
+        "transmission": "Automático (8 marchas)",
+        "power": "109  cv",
+        "torque": "10,7 kgfm",
+        "range": "31 Km",
+        "battery": "11 kWh",
+        "topSpeed": "210 Km/h",
+        "weight": "1990 Kg",
+        "trunk": "450 L",
+        "image": "data/images/17324-x3-xdrive-30e.webp",
+        "sourceImageUrl": "https://canalve.com.br/wp-content/uploads/2025/06/bmw-e-2.webp",
+        "sourceUrl": "https://canalve.com.br/ficha-tecnica/bmw/tudo-sobre-x3-xdrive-30e/",
+        "sections": {
+          "Identificação": {
+            "Fabricante/Modelo": "BMW X3 xDrive 30e",
+            "Ano": "2023",
+            "Carroceria": "SUV",
+            "Lugares": "5",
+            "Plataforma": "CLAR",
+            "Série": "G01"
+          },
+          "Dimensões": {
+            "Peso": "1990 Kg",
+            "Comprimento": "4708 mm",
+            "Largura": "1891 mm",
+            "Altura": "1676 mm",
+            "Entre-eixos": "2864 mm",
+            "Bitola dianteira": "1620 mm",
+            "Bitola traseira": "1636 mm",
+            "Porta-malas": "450 L"
+          },
+          "Especificações": {
+            "Tração": "Integral sob demanda",
+            "Câmbio": "Automático (8 marchas)",
+            "Suspensão Dianteira": "Independente",
+            "Suspensão Traseira": "Independente",
+            "Freio Dianteiro": "Disco ventilado",
+            "Freio Traseiro": "Disco ventilado",
+            "Direção": "Elétrica"
+          },
+          "Motor Elétrico": {
+            "Potência": "109  cv",
+            "Capacidade": "11 kWh",
+            "Torque": "10,7 kgfm",
+            "Autonomia": "31 Km",
+            "Velocidade Máxima": "210 Km/h"
+          },
+          "Motor Combustão": {
+            "Potência": "184 cv 5000 rpm cv",
+            "Torque": "30,6 Kgfm 1350 rpm kgfm",
+            "Cilindros": "4 em linha",
+            "Cilindrada": "500",
+            "Aspiração": "Turbocompressor",
+            "Alimentação": "Injeção direta",
+            "Consumo Cidade": "8.1 Km/L",
+            "Consumo Estrada": "9.6 Km/L"
+          }
+        },
+        "sourceSite": "Canal VE"
       }
     ],
     "schedule": {
@@ -437,9 +480,9 @@ window.GUESS_THE_CAR_DATA = {
         152317
       ],
       "2027-01-02": [
-        17333,
-        17291,
-        17317
+        17280,
+        18705,
+        17324
       ],
       "2027-01-03": [
         18668,
@@ -585,6 +628,11 @@ window.GUESS_THE_CAR_DATA = {
         17343,
         17302,
         17243
+      ],
+      "2027-02-01": [
+        17303,
+        21722,
+        18751
       ]
     }
   },
